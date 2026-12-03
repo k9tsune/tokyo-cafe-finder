@@ -16,9 +16,10 @@
     "priceBand": "¥",
     "description": "A roomy two-floor Tully's built directly into the Shapo Loco mall at Hirai Station, noted for free Wi-Fi and USB/outlet-equipped seating that makes it comfortable for laptop work.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://tabelog.com/tokyo/A1312/A131202/13219592/"
+      "https://tabelog.com/tokyo/A1312/A131202/13219592/",
+      "https://selectra.jp/telecom/portable-wifi/tullys-wifi"
     ]
   },
   {
@@ -38,9 +39,10 @@
     "priceBand": "¥",
     "description": "A 53-seat, fully non-smoking Doutor just off the south exit of JR Koiwa that lists both free Wi-Fi and power outlets in its official features, a practical short-work stop.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://shop.doutor.co.jp/map/1012283"
+      "https://shop.doutor.co.jp/map/1012283",
+      "https://selectra.jp/telecom/portable-wifi/doutor-wifi"
     ]
   },
   {
@@ -82,9 +84,10 @@
     "priceBand": "¥¥",
     "description": "A spacious 71-seat Komeda about five minutes from Kasai Station with its own Komeda Wi-Fi and outlet-equipped seating, with long hours and roomy booths good for sustained work.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://tabelog.com/en/tokyo/A1313/A131305/13230082/"
+      "https://tabelog.com/en/tokyo/A1313/A131305/13230082/",
+      "https://selectra.jp/telecom/portable-wifi/komeda-wifi"
     ]
   },
   {
