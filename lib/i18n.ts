@@ -33,6 +33,8 @@ type Dict = {
     needWifi: string;
     openLate: string;
     hint: string;
+    /** Labels for the kind of place in a search suggestion. */
+    types: { city: string; station: string; area: string };
   };
   filters: { wifi: string; power: string; openLate: string; count: (n: number) => string };
   card: {
@@ -93,6 +95,7 @@ const en: Dict = {
     needWifi: "Wi-Fi",
     openLate: "Open late / 24h",
     hint: "2. Then search a station or area below to see matching cafes:",
+    types: { city: "City", station: "Station", area: "Area" },
   },
   filters: {
     wifi: "Wi-Fi",
@@ -189,6 +192,7 @@ const ja: Dict = {
     needWifi: "Wi-Fi",
     openLate: "深夜・24時間",
     hint: "2. 下で駅かエリアを検索してみてください:",
+    types: { city: "都市", station: "駅", area: "エリア" },
   },
   filters: {
     wifi: "Wi-Fi",
