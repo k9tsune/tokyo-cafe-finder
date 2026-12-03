@@ -45,7 +45,7 @@ export default function CityHub({ params }: { params: { city: string } }) {
       <div className="card-grid">
         {areas.map((a) => (
           <Link key={a.slug} href={`/${c.slug}/${a.slug}`} className="has-cover" prefetch={false}>
-            <AreaCover slug={a.slug} name={a.name} photo={areaPhotoSrc(a.slug)} photoRef={a.photoRef} />
+            <AreaCover slug={a.slug} name={a.name} photo={areaPhotoSrc(a.slug)} photoRef={a.photoRef} city={c.name} />
             <div className="cover-text">
               <strong>{a.name}</strong>
               <div className="muted" style={{ fontSize: ".82rem" }}>Cafes with Wi-Fi &amp; outlets</div>

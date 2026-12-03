@@ -61,7 +61,7 @@ export default function StationPageJa({ params }: { params: { city: string; stat
       </p>
       {(stationPhotoSrc(s.slug) || s.photoRef) && (
         <>
-          <AreaCover slug={s.slug} name={nm} photo={stationPhotoSrc(s.slug)} photoRef={s.photoRef} banner />
+          <AreaCover slug={s.slug} name={nm} photo={stationPhotoSrc(s.slug)} photoRef={s.photoRef} city={cty.nameJa} banner />
           {m && <p className="page-photo-credit">写真：{m.title}</p>}
         </>
       )}

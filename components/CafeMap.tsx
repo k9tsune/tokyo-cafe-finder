@@ -9,7 +9,9 @@ const KEY = process.env.NEXT_PUBLIC_GMAPS_EMBED_KEY || "";
 // Map + on-page directions. Clicking "Get directions" gets the user's location
 // and swaps the embed into walking-directions mode *inside this box* — so people
 // stay on the site. An "Open in Google Maps" link is kept for live turn-by-turn.
-export default function CafeMap({ v, locale = "en" }: { v: Venue; locale?: Locale }) {
+// `city` is the cafe's own city (English name) so the map and directions search
+// the right place; it defaults to the flagship for older callers.
+export default function CafeMap({ v, locale = "en", city = "Tokyo" }: { v: Venue; locale?: Locale; city?: string }) {
   const m = t(locale).map;
   const [origin, setOrigin] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -18,7 +20,7 @@ export default function CafeMap({ v, locale = "en" }: { v: Venue; locale?: Local
   const [denied, setDenied] = useState(false);
 
   const dest = encodeURIComponent(
-    [v.name, v.address || v.nearestStation, "Tokyo, Japan"].filter(Boolean).join(", ")
+    [v.name, v.address || v.nearestStation, `${city}, Japan`].filter(Boolean).join(", ")
   );
   const externalDir = `https://www.google.com/maps/dir/?api=1&destination=${dest}`;
 

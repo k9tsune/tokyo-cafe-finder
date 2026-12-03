@@ -87,6 +87,39 @@ const STATIONS = {
   "Jimbocho":             { slug: "jimbocho",             lat: 35.6959, lng: 139.7576, area: "chiyoda",  lines: ["Toei Mita", "Toei Shinjuku", "Hanzomon"] },
   "Tennozu Isle":         { slug: "tennozu-isle",         lat: 35.6222, lng: 139.7503, area: "shinagawa", lines: ["Tokyo Monorail", "Rinkai"] },
   "Shinagawa Seaside":    { slug: "shinagawa-seaside",    lat: 35.6093, lng: 139.7503, area: "shinagawa", lines: ["Rinkai"] },
+
+  // ---- Osaka ----------------------------------------------------------------
+  // Station-level approximations, same accuracy as the Tokyo set above.
+  "Umeda":                { slug: "umeda",                lat: 34.7025, lng: 135.4959, area: "kita-osaka",  lines: ["JR Osaka", "Midosuji", "Hankyu", "Hanshin"] },
+  "Higashi-Umeda":        { slug: "higashi-umeda",        lat: 34.7016, lng: 135.5010, area: "kita-osaka",  lines: ["Tanimachi"] },
+  "Nishi-Umeda":          { slug: "nishi-umeda",          lat: 34.6998, lng: 135.4936, area: "kita-osaka",  lines: ["Yotsubashi"] },
+  "Minami-morimachi":     { slug: "minami-morimachi",     lat: 34.6964, lng: 135.5106, area: "kita-osaka",  lines: ["Tanimachi", "Sakaisuji"] },
+  "Nakazakicho":          { slug: "nakazakicho",          lat: 34.7074, lng: 135.5063, area: "kita-osaka",  lines: ["Tanimachi"] },
+  "Temma":                { slug: "temma",                lat: 34.7025, lng: 135.5122, area: "kita-osaka",  lines: ["JR Osaka Loop"] },
+  "Shinsaibashi":         { slug: "shinsaibashi",         lat: 34.6738, lng: 135.5008, area: "chuo-osaka",  lines: ["Midosuji", "Nagahori Tsurumi-ryokuchi"] },
+  "Yodoyabashi":          { slug: "yodoyabashi",          lat: 34.6927, lng: 135.5013, area: "chuo-osaka",  lines: ["Midosuji", "Keihan"] },
+  "Honmachi":             { slug: "honmachi",             lat: 34.6829, lng: 135.4998, area: "chuo-osaka",  lines: ["Midosuji", "Chuo", "Yotsubashi"] },
+  "Sakaisuji-Honmachi":   { slug: "sakaisuji-honmachi",   lat: 34.6829, lng: 135.5066, area: "chuo-osaka",  lines: ["Sakaisuji", "Chuo"] },
+  "Kitahama":             { slug: "kitahama",             lat: 34.6918, lng: 135.5065, area: "chuo-osaka",  lines: ["Sakaisuji", "Keihan"] },
+  "Tenmabashi":           { slug: "tenmabashi",           lat: 34.6878, lng: 135.5157, area: "chuo-osaka",  lines: ["Tanimachi", "Keihan"] },
+  "Tanimachi 4-chome":    { slug: "tanimachi-4-chome",    lat: 34.6826, lng: 135.5147, area: "chuo-osaka",  lines: ["Tanimachi", "Chuo"] },
+  "Tanimachi 9-chome":    { slug: "tanimachi-9-chome",    lat: 34.6657, lng: 135.5168, area: "chuo-osaka",  lines: ["Tanimachi", "Sennichimae", "Kintetsu"] },
+  "Tamatsukuri":          { slug: "tamatsukuri",          lat: 34.6766, lng: 135.5302, area: "chuo-osaka",  lines: ["JR Osaka Loop", "Nagahori Tsurumi-ryokuchi"] },
+  "Namba":                { slug: "namba",                lat: 34.6657, lng: 135.5016, area: "naniwa",      lines: ["Midosuji", "Yotsubashi", "Sennichimae", "Nankai", "Kintetsu"] },
+  "Nipponbashi":          { slug: "nipponbashi",          lat: 34.6650, lng: 135.5064, area: "naniwa",      lines: ["Sennichimae", "Sakaisuji", "Kintetsu"] },
+  "Ebisucho":             { slug: "ebisucho",             lat: 34.6520, lng: 135.5057, area: "naniwa",      lines: ["Sakaisuji"] },
+  "Daikokucho":           { slug: "daikokucho",           lat: 34.6539, lng: 135.4965, area: "naniwa",      lines: ["Midosuji", "Yotsubashi"] },
+  "Imamiya-Ebisu":        { slug: "imamiya-ebisu",        lat: 34.6568, lng: 135.5003, area: "naniwa",      lines: ["Nankai"] },
+  "Sakuragawa":           { slug: "sakuragawa",           lat: 34.6676, lng: 135.4927, area: "naniwa",      lines: ["Sennichimae", "Hanshin Namba"] },
+  "Yotsubashi":           { slug: "yotsubashi",           lat: 34.6739, lng: 135.4975, area: "nishi",       lines: ["Yotsubashi"] },
+  "Nishi-Ohashi":         { slug: "nishi-ohashi",         lat: 34.6723, lng: 135.4947, area: "nishi",       lines: ["Nagahori Tsurumi-ryokuchi"] },
+  "Nishi-Nagahori":       { slug: "nishi-nagahori",       lat: 34.6766, lng: 135.4929, area: "nishi",       lines: ["Sennichimae", "Nagahori Tsurumi-ryokuchi"] },
+  "Tennoji":              { slug: "tennoji",              lat: 34.6464, lng: 135.5135, area: "tennoji",     lines: ["JR Osaka Loop", "Midosuji", "Tanimachi"] },
+  "Osaka-Abenobashi":     { slug: "osaka-abenobashi",     lat: 34.6457, lng: 135.5136, area: "tennoji",     lines: ["Kintetsu Minami-Osaka"] },
+  "Uehommachi":           { slug: "uehommachi",           lat: 34.6671, lng: 135.5191, area: "tennoji",     lines: ["Kintetsu Osaka", "Sennichimae"] },
+  "Shin-Osaka":           { slug: "shin-osaka",           lat: 34.7338, lng: 135.5003, area: "yodogawa",    lines: ["Tokaido Shinkansen", "JR Kyoto", "Midosuji"] },
+  "Nishinakajima-Minamigata": { slug: "nishinakajima-minamigata", lat: 34.7259, lng: 135.4983, area: "yodogawa", lines: ["Midosuji", "Hankyu Kyoto"] },
+  "Juso":                 { slug: "juso",                 lat: 34.7213, lng: 135.4834, area: "yodogawa",    lines: ["Hankyu Kobe", "Hankyu Takarazuka", "Hankyu Kyoto"] },
 };
 
 // Look up station metadata by canonical name, so both "Shibuya" and
@@ -189,6 +222,33 @@ const AREAS = {
     name: "Edogawa", lat: 35.7067, lng: 139.8683,
     intro: "Edogawa spans Nishi-Kasai, Kasai, Koiwa and Hirai — an easygoing eastern ward where mall and station Doutor/Tully's branches are the main work options. Filter for Wi-Fi, outlets, or both.",
   },
+  // ---- Osaka ----------------------------------------------------------------
+  // Tokyo already uses the slugs "kita" and "chuo", so Osaka's wards of the same
+  // name are slugged kita-osaka / chuo-osaka to keep every area slug unique.
+  "kita-osaka": {
+    name: "Kita", city: "osaka", lat: 34.7055, lng: 135.5020,
+    intro: "Kita ward is Umeda — Osaka's main station district, and the densest place in the city to find a cafe with an outlet. Chains stack up inside the station buildings and the Osaka Ekimae basements, while Nakazakicho and Temma just north are quieter and more independent. Outlets are the variable rather than Wi-Fi, so filter below for the combination you need.",
+  },
+  "chuo-osaka": {
+    name: "Chuo", city: "osaka", lat: 34.6800, lng: 135.5080,
+    intro: "Chuo ward runs from the Kitahama and Yodoyabashi office blocks down through Honmachi to the Shinsaibashi shopping streets. Weekday business cafes here are reliable for both Wi-Fi and outlets, and several branches publish their facilities per store. Filter for Wi-Fi, outlets, or both.",
+  },
+  nishi: {
+    name: "Nishi", city: "osaka", lat: 34.6760, lng: 135.4900,
+    intro: "Nishi ward covers Horie and the streets around Utsubo Park — smaller, more design-led and more independent than the big hubs. Coverage here is thinner than Umeda or Namba, which is honest rather than a gap: fewer cafes in this ward publish their Wi-Fi and outlet details. Filter for Wi-Fi, outlets, or both.",
+  },
+  naniwa: {
+    name: "Naniwa", city: "osaka", lat: 34.6580, lng: 135.4980,
+    intro: "Naniwa ward is Namba and Nipponbashi — busy, late-opening and well supplied with 24-hour options, including manga kissa with private booths. Namba Parks and the station arches hold most of the laptop-friendly chains. Filter for Wi-Fi, outlets, or both.",
+  },
+  tennoji: {
+    name: "Tennoji", city: "osaka", lat: 34.6530, lng: 135.5180,
+    intro: "Tennoji ward centres on the Tennoji and Osaka-Abenobashi station complex, including the cafes inside Abeno Harukas and the Mio and Hoop buildings — a few of which sit just over the line in Abeno ward, and each listing shows its real address. Uehommachi and Tamatsukuri add a quieter handful. Filter for Wi-Fi, outlets, or both.",
+  },
+  yodogawa: {
+    name: "Yodogawa", city: "osaka", lat: 34.7270, lng: 135.4880,
+    intro: "Yodogawa ward is Shin-Osaka — the shinkansen hub, where business-traveller cafes cluster inside and around the station buildings — plus local Juso and Nishinakajima-Minamigata. Good odds of an outlet near the platforms. Filter for Wi-Fi, outlets, or both.",
+  },
 };
 
 function slugify(s) {
@@ -283,7 +343,7 @@ async function main() {
   });
 
   const areas = Object.entries(AREAS).map(([slug, a]) => ({
-    slug, name: a.name, city: "tokyo", introText: a.intro, lat: a.lat, lng: a.lng,
+    slug, name: a.name, city: a.city || "tokyo", introText: a.intro, lat: a.lat, lng: a.lng,
   }));
   const stations = [...usedStations.values()];
 
