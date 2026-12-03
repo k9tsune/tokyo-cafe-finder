@@ -29,7 +29,7 @@ export default function MapPageJa() {
 
   return (
     <div>
-      <p className="breadcrumb"><Link href="/ja">ホーム</Link> / 地図</p>
+      <p className="breadcrumb"><Link prefetch={false} href="/ja">ホーム</Link> / 地図</p>
       <h1>作業できる東京のカフェの地図</h1>
       <p className="lede">
         すべてのカフェを一つの地図に。ピンをタップすると詳細が表示されます。<strong>緑</strong>＝Wi-Fi＋電源、

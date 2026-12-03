@@ -132,10 +132,9 @@ function workScore(v: Venue): number {
   return s;
 }
 
-export function getVenuesByArea(areaSlug: string): Venue[] {
-  // Ward pages have no single "here", so order by how good each cafe is for
-  // working, with walk-time as a tiebreak.
-  return (venuesByAreaSlug.get(areaSlug) ?? [])
+/** Best for working first (workScore), then shorter walk, then name. Returns a new array. */
+export function sortForWork(list: Venue[]): Venue[] {
+  return list
     .slice()
     .sort(
       (a, b) =>
@@ -143,6 +142,12 @@ export function getVenuesByArea(areaSlug: string): Venue[] {
         (a.walkMinutes ?? 99) - (b.walkMinutes ?? 99) ||
         a.name.localeCompare(b.name)
     );
+}
+
+export function getVenuesByArea(areaSlug: string): Venue[] {
+  // Ward pages have no single "here", so order by how good each cafe is for
+  // working, with walk-time as a tiebreak.
+  return sortForWork(venuesByAreaSlug.get(areaSlug) ?? []);
 }
 
 export function getVenuesByStation(stationSlug: string): Venue[] {

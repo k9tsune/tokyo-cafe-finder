@@ -22,7 +22,7 @@ export default function ComparisonTable({ venues, caption }: { venues: Venue[]; 
       <tbody>
         {venues.map((v) => (
           <tr key={v.id}>
-            <td><Link href={`/cafe/${v.slug}`}>{v.name}</Link></td>
+            <td><Link prefetch={false} href={`/cafe/${v.slug}`}>{v.name}</Link></td>
             <td>{v.hasWifi ? (v.wifiType === "free" ? "Free" : "Paid") : "No"}</td>
             <td>{v.hasPower ? (v.powerDensity === "many" ? "Many" : v.powerDensity === "some" ? "Some" : "Counter") : "No"}</td>
             <td>{v.laptopFriendly ? "Yes" : "No"}</td>

@@ -50,7 +50,7 @@ export default function StationPage({ params }: { params: { city: string; statio
       ])} />
       <JsonLd data={stationListJsonLd(s, venues)} />
 
-      <p className="breadcrumb"><Link href="/">Home</Link> / <Link href={`/${cty.slug}`}>{cty.name}</Link> / {s.name}</p>
+      <p className="breadcrumb"><Link prefetch={false} href="/">Home</Link> / <Link prefetch={false} href={`/${cty.slug}`}>{cty.name}</Link> / {s.name}</p>
       {stationPhotoSrc(s.slug) && (
         <>
           <AreaCover slug={s.slug} name={s.name} photo={stationPhotoSrc(s.slug)} city={cty.name} banner />

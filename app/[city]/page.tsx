@@ -36,7 +36,7 @@ export default function CityHub({ params }: { params: { city: string } }) {
   const destinations = getAllDestinations();
   return (
     <div>
-      <p className="breadcrumb"><Link href="/">Home</Link> / {c.name}</p>
+      <p className="breadcrumb"><Link prefetch={false} href="/">Home</Link> / {c.name}</p>
       <h1>Cafes with Wi-Fi &amp; power outlets in {c.name}</h1>
 
       <HomeSearch destinations={destinations} />
@@ -63,9 +63,9 @@ export default function CityHub({ params }: { params: { city: string } }) {
 
       <h2>By feature</h2>
       <div className="card-grid">
-        <Link href={`/${c.slug}/free-wifi-cafes`}><strong>Free Wi-Fi cafes</strong></Link>
-        <Link href={`/${c.slug}/cafes-with-power-outlets`}><strong>Cafes with outlets</strong></Link>
-        <Link href={`/${c.slug}/cafes-with-wifi-and-power`}><strong>Wi-Fi + outlets</strong></Link>
+        <Link prefetch={false} href={`/${c.slug}/free-wifi-cafes`}><strong>Free Wi-Fi cafes</strong></Link>
+        <Link prefetch={false} href={`/${c.slug}/cafes-with-power-outlets`}><strong>Cafes with outlets</strong></Link>
+        <Link prefetch={false} href={`/${c.slug}/cafes-with-wifi-and-power`}><strong>Wi-Fi + outlets</strong></Link>
       </div>
     </div>
   );

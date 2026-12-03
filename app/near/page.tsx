@@ -30,7 +30,7 @@ export default function NearPage({
   return (
     <div>
       <p className="breadcrumb">
-        <Link href="/">Home</Link> / {charge ? "Nearest outlets" : "Near me"}
+        <Link prefetch={false} href="/">Home</Link> / {charge ? "Nearest outlets" : "Near me"}
       </p>
       <h1>{charge ? "Nearest places to charge" : "Cafes near you"}</h1>
 

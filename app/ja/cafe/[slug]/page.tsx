@@ -149,8 +149,8 @@ export default function CafePageJa({ params }: { params: { slug: string } }) {
       <JsonLd data={faqJsonLd(faq)} />
 
       <p className="breadcrumb">
-        <Link href="/ja">{d.page.common.home}</Link> / <Link href={`/ja/${cty.slug}`}>{cty.nameJa}</Link>
-        {area && <> / <Link href={`/ja/${cty.slug}/${area.slug}`}>{areaName}</Link></>} / {name}
+        <Link prefetch={false} href="/ja">{d.page.common.home}</Link> / <Link prefetch={false} href={`/ja/${cty.slug}`}>{cty.nameJa}</Link>
+        {area && <> / <Link prefetch={false} href={`/ja/${cty.slug}/${area.slug}`}>{areaName}</Link></>} / {name}
       </p>
 
       {withGooglePhoto(<>
@@ -299,7 +299,7 @@ export default function CafePageJa({ params }: { params: { slug: string } }) {
 
       {area && (
         <p style={{ marginTop: 24 }}>
-          ← <Link href={`/ja/${cty.slug}/${area.slug}`}>{areaName}のカフェをもっと見る</Link>
+          ← <Link prefetch={false} href={`/ja/${cty.slug}/${area.slug}`}>{areaName}のカフェをもっと見る</Link>
         </p>
       )}
     </div>

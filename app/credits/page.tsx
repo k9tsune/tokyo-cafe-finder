@@ -14,7 +14,7 @@ export default function CreditsPage() {
   return (
     <div>
       <p className="breadcrumb">
-        <Link href="/">Home</Link> / Photo credits
+        <Link prefetch={false} href="/">Home</Link> / Photo credits
       </p>
       <h1>Photo credits</h1>
       <p className="lede">

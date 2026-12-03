@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import FeatureHubPage from "@/components/FeatureHubPage";
-import { getVenuesByCity, getPopulatedCities } from "@/lib/db";
+import { getPopulatedCities } from "@/lib/db";
+import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
 
 export const dynamicParams = false;
@@ -33,7 +34,8 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
 export default function Page({ params }: { params: { city: string } }) {
   const c = getCity(params.city);
   if (!c) notFound();
-  const venues = getVenuesByCity(c.slug).filter((v) => v.hasWifi);
+  // Free Wi-Fi only (paid, carrier-only Wi-Fi isn't "free Wi-Fi"), best for working first.
+  const venues = cityHubVenues(c.slug, "free-wifi");
   const names = venues.map((v) => v.nameJa || v.name);
   return (
     <FeatureHubPage
@@ -44,8 +46,10 @@ export default function Page({ params }: { params: { city: string } }) {
       h1={`無料Wi-Fiのある${c.nameJa}のカフェ`}
       intro={`お客様が無料Wi-Fiを使える、${c.nameJa}のカフェをまとめました。電源もあるお店が多いですが、電源の有無は同じチェーンでも店舗によって異なるので、各ページでご確認ください。`}
       venues={venues}
+      limit={HUB_LIMIT}
+      wards={hubWardLinks(c.slug, "free-wifi", "ja")}
       faq={[
-        { q: `無料Wi-Fiが使える${c.nameJa}のカフェはどこですか？`, a: names.length ? `${names.join("、")}で無料Wi-Fiが使えます。` : "現在、掲載中のカフェはありません。" },
+        { q: `無料Wi-Fiが使える${c.nameJa}のカフェはどこですか？`, a: names.length ? `${namesSentence(names, "ja")}で無料Wi-Fiが使えます。` : "現在、掲載中のカフェはありません。" },
         { q: `${c.nameJa}のカフェはたいてい無料Wi-Fiがありますか？`, a: "スターバックス、タリーズ、ドトールなどの多くのチェーンやスペシャルティカフェで無料Wi-Fiが使えます。ただし一部の個人店や昔ながらの喫茶店では使えないこともあります。" },
       ]}
     />

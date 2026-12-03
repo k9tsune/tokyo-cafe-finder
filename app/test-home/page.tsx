@@ -40,7 +40,7 @@ export default function TestHomePage() {
       <h2><Doodle name="torii" size={24} className="h2-doodle" />Browse areas</h2>
       <div className="card-grid">
         {areas.map((a) => (
-          <Link key={a.slug} href={`/${a.city}/${a.slug}`} className="has-cover">
+          <Link prefetch={false} key={a.slug} href={`/${a.city}/${a.slug}`} className="has-cover">
             <AreaCover slug={a.slug} name={a.name} photo={areaPhotoSrc(a.slug)} />
             <div className="cover-text">
               <strong>{a.name}</strong>
@@ -52,9 +52,9 @@ export default function TestHomePage() {
 
       <h2><Doodle name="cup" size={24} className="h2-doodle" />Popular searches</h2>
       <div className="card-grid">
-        <Link href="/tokyo/free-wifi-cafes"><strong>Free Wi-Fi cafes</strong></Link>
-        <Link href="/tokyo/cafes-with-power-outlets"><strong>Cafes with power outlets</strong></Link>
-        <Link href="/tokyo/cafes-with-wifi-and-power"><strong>Wi-Fi + outlets (work cafes)</strong></Link>
+        <Link prefetch={false} href="/tokyo/free-wifi-cafes"><strong>Free Wi-Fi cafes</strong></Link>
+        <Link prefetch={false} href="/tokyo/cafes-with-power-outlets"><strong>Cafes with power outlets</strong></Link>
+        <Link prefetch={false} href="/tokyo/cafes-with-wifi-and-power"><strong>Wi-Fi + outlets (work cafes)</strong></Link>
       </div>
 
       <h2><Doodle name="sakura" size={24} className="h2-doodle" />About {SITE.name}</h2>

@@ -25,7 +25,7 @@ export default function MapPage() {
 
   return (
     <div>
-      <p className="breadcrumb"><Link href="/">Home</Link> / Map</p>
+      <p className="breadcrumb"><Link prefetch={false} href="/">Home</Link> / Map</p>
       <h1>Map of Tokyo work-friendly cafes</h1>
       <p className="lede">
         Every cafe on one map. Tap a pin for details — <strong>green</strong> = Wi-Fi and power

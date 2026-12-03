@@ -30,7 +30,7 @@ export default function NearPageJa({
   return (
     <div>
       <p className="breadcrumb">
-        <Link href="/ja">ホーム</Link> / {charge ? "近くの電源" : "現在地から探す"}
+        <Link prefetch={false} href="/ja">ホーム</Link> / {charge ? "近くの電源" : "現在地から探す"}
       </p>
       <h1>{charge ? "近くで充電できるカフェ" : "現在地の近くのカフェ"}</h1>
 

@@ -13,7 +13,7 @@ export default function GuidesIndex() {
   return (
     <div>
       <p className="breadcrumb">
-        <Link href="/">Home</Link> / Guides
+        <Link prefetch={false} href="/">Home</Link> / Guides
       </p>
       <h1>Guides</h1>
       <p className="lede">
@@ -22,7 +22,7 @@ export default function GuidesIndex() {
 
       <div className="guide-list">
         {GUIDES.map((g) => (
-          <Link key={g.slug} href={`/guides/${g.slug}`} className="guide-card">
+          <Link prefetch={false} key={g.slug} href={`/guides/${g.slug}`} className="guide-card">
             <h2>{g.title}</h2>
             <p>{g.blurb}</p>
           </Link>

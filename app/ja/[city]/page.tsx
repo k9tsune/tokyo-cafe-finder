@@ -58,7 +58,7 @@ export default function CityHubJa({ params }: { params: { city: string } }) {
   const destinations = getAllDestinations();
   return (
     <div>
-      <p className="breadcrumb"><Link href="/ja">{d.page.common.home}</Link> / {c.nameJa}</p>
+      <p className="breadcrumb"><Link prefetch={false} href="/ja">{d.page.common.home}</Link> / {c.nameJa}</p>
       <h1>{m.h1}</h1>
 
       <HomeSearch destinations={destinations} locale="ja" />
