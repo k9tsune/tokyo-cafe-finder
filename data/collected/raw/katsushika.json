@@ -16,9 +16,10 @@
     "priceBand": "¥¥",
     "description": "A roomy full-service Komeda branch right by Kameari station that offers free Komeda Wi-Fi and outlets at a portion of its booth seats, comfortable for a long work session.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://search-maps.com/charge_wifi/stores/186389f5ade/"
+      "https://search-maps.com/charge_wifi/stores/186389f5ade/",
+      "https://selectra.jp/telecom/portable-wifi/komeda-wifi"
     ]
   },
   {
@@ -38,9 +39,10 @@
     "priceBand": "¥¥",
     "description": "A Starbucks inside the Ario Kameari shopping mall with reliable free Wi-Fi, though outlet availability is not documented and mall-style seating limits its work suitability.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://search-maps.com/charge_wifi/stores/17d41bb2792/"
+      "https://search-maps.com/charge_wifi/stores/17d41bb2792/",
+      "https://selectra.jp/telecom/portable-wifi/starbucks-wifi"
     ]
   },
   {
@@ -105,9 +107,10 @@
     "priceBand": "¥",
     "description": "A Doutor in the Shin-Koiwa Lumiere shopping street offering free Doutor Wi-Fi plus USB and outlet charging at some seats, a cheap and convenient spot for short work visits.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://shodanlab.com/shinkoiwa/"
+      "https://shodanlab.com/shinkoiwa/",
+      "https://selectra.jp/telecom/portable-wifi/doutor-wifi"
     ]
   },
   {
@@ -127,9 +130,10 @@
     "priceBand": "¥",
     "description": "A 58-seat Doutor near Keisei Aoto with free Wi-Fi, but two sources agree it has no power outlets, so it works for connectivity yet not for charging a laptop.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://shop.doutor.co.jp/doutor/spot/detail?code=1011145"
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1011145",
+      "https://selectra.jp/telecom/portable-wifi/doutor-wifi"
     ]
   },
   {
@@ -149,9 +153,10 @@
     "priceBand": "¥",
     "description": "A Doutor by Kanamachi station's north exit whose official listing advertises both free Wi-Fi and power outlets, making it a reliable budget option for remote work.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://shop.doutor.co.jp/doutor/spot/detail?code=1011828"
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1011828",
+      "https://selectra.jp/telecom/portable-wifi/doutor-wifi"
     ]
   },
   {
@@ -171,9 +176,10 @@
     "priceBand": "¥¥",
     "description": "A Starbucks at Kanamachi station's south exit with standard free Starbucks Wi-Fi and, per customer reports and power-cafe directories, some seats fitted with outlets for working.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://www.hotpepper.jp/strJ000232999/"
+      "https://www.hotpepper.jp/strJ000232999/",
+      "https://selectra.jp/telecom/portable-wifi/starbucks-wifi"
     ]
   }
 ]

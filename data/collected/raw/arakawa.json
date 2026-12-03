@@ -85,10 +85,11 @@
     "priceBand": "¥¥",
     "description": "A large 116-seat Excelsior close to Nippori station whose official listing confirms power outlets, with free Wi-Fi and early-to-late hours convenient for working.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
       "https://shop.doutor.co.jp/doutor/spot/detail?code=5000031",
-      "https://goworkship.com/magazine/nippori-cafe-dengen-wifi/"
+      "https://goworkship.com/magazine/nippori-cafe-dengen-wifi/",
+      "https://selectra.jp/telecom/portable-wifi/doutor-wifi"
     ]
   },
   {
@@ -108,9 +109,10 @@
     "priceBand": "¥",
     "description": "A cheap Doutor at the Machiya station entrance whose official page lists both free Wi-Fi and power outlets, opening early for morning work.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://shop.doutor.co.jp/doutor/spot/detail?code=1010504"
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1010504",
+      "https://selectra.jp/telecom/portable-wifi/doutor-wifi"
     ]
   },
   {
@@ -130,9 +132,10 @@
     "priceBand": "¥¥",
     "description": "A compact Tully's near Nippori station offering Tully's Wi-Fi; a work-cafe roundup reports usable outlets, though one directory leaves outlet count unlisted.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://goworkship.com/magazine/nippori-cafe-dengen-wifi/"
+      "https://goworkship.com/magazine/nippori-cafe-dengen-wifi/",
+      "https://selectra.jp/telecom/portable-wifi/tullys-wifi"
     ]
   },
   {
@@ -175,9 +178,11 @@
     "priceBand": "¥¥",
     "description": "A Showa-retro-style coffee house near Nippori's south side reported to provide free Wi-Fi and power outlets, good for quiet solo work.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://goworkship.com/magazine/nippori-cafe-dengen-wifi/"
+      "https://goworkship.com/magazine/nippori-cafe-dengen-wifi/",
+      "https://retty.me/theme/100137809/",
+      "https://macaro-ni.jp/124773"
     ]
   }
 ]

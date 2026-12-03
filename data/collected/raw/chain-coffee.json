@@ -786,9 +786,10 @@
     "priceBand": "¥",
     "description": "A Doutor near the north exit of Kanamachi Station with free Wi-Fi and power outlets.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://search-maps.com/charge_wifi/stores/16eea7197fe/"
+      "https://search-maps.com/charge_wifi/stores/16eea7197fe/",
+      "https://selectra.jp/telecom/portable-wifi/doutor-wifi"
     ]
   }
 ]

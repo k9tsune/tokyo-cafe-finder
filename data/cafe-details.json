@@ -538,5 +538,16 @@
       ],
       "checked": "2026-08-11"
     }
+  },
+  "tomoroyu-akabane": {
+    "access": {
+      "en": "Tomoroyu's original Akabane branch is a retro kissaten about 40 m (a 1-minute walk) from Akabane Station, on the 2nd floor of the Otake Building. It opens early at 5:30 and runs until 23:00, with a lunch service from 11:00 to 15:00.",
+      "ja": "友路有の本店にあたる赤羽店は、赤羽駅から約40m・徒歩1分、大竹ビルの2階にあるレトロな純喫茶です。朝5時半から夜23時まで営業し、11時から15時はランチも提供しています。",
+      "sources": [
+        { "name": "Hamoni (Akabane cafe & kissaten list)", "url": "https://hamoni.jp/area/tokyo/kita/akabane/list/cafe-kissaten" },
+        { "name": "Retty (友路有 赤羽本店)", "url": "https://retty.me/theme/100137809/" }
+      ],
+      "checked": "2026-11-01"
+    }
   }
 }

@@ -16,10 +16,11 @@
     "priceBand": "¥¥",
     "description": "A station-building Starbucks inside the Beans Akabane complex with public Wi-Fi and outlet-equipped seating, though it gets crowded at peak commuter times.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
       "https://dwifi.mapion.co.jp/b/d_wifi/info/BA807151",
-      "https://xn--hckh0ks74xei0b.jp/"
+      "https://xn--hckh0ks74xei0b.jp/",
+      "https://selectra.jp/telecom/portable-wifi/starbucks-wifi"
     ]
   },
   {
@@ -39,9 +40,10 @@
     "priceBand": "¥",
     "description": "A cheap Doutor in the Beans Akabane station building offering Wi-Fi and some outlet seats, popular with commuters for short work sessions.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://dwifi.mapion.co.jp/b/d_wifi/info/BA842792"
+      "https://dwifi.mapion.co.jp/b/d_wifi/info/BA842792",
+      "https://selectra.jp/telecom/portable-wifi/doutor-wifi"
     ]
   },
   {
@@ -61,9 +63,10 @@
     "priceBand": "¥¥",
     "description": "Inside the AEON Style Akabane mall in Kamiya (a fair distance from Akabane station), this Starbucks has Wi-Fi and outlet seating in a roomier shopping-mall setting.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://dwifi.mapion.co.jp/b/d_wifi/info/BA850070"
+      "https://dwifi.mapion.co.jp/b/d_wifi/info/BA850070",
+      "https://selectra.jp/telecom/portable-wifi/starbucks-wifi"
     ]
   },
   {
@@ -83,9 +86,10 @@
     "priceBand": "¥¥",
     "description": "A convenient ground-floor Starbucks right in front of Oji station with Wi-Fi and outlet seats, open long hours for early-morning or evening work.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://dwifi.mapion.co.jp/b/d_wifi/info/BA849653"
+      "https://dwifi.mapion.co.jp/b/d_wifi/info/BA849653",
+      "https://selectra.jp/telecom/portable-wifi/starbucks-wifi"
     ]
   },
   {
@@ -149,9 +153,33 @@
     "priceBand": "¥",
     "description": "An inexpensive 61-seat Doutor near Higashi-Jujo station with confirmed free Wi-Fi that works for light laptop use, though per-seat power is not documented so bring a charged battery.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2026-11-01",
     "sources": [
-      "https://shop.doutor.co.jp/doutor/spot/detail?code=1010935"
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1010935",
+      "https://selectra.jp/telecom/portable-wifi/doutor-wifi"
+    ]
+  },
+  {
+    "name": "Tomoroyu Akabane",
+    "nameJa": "友路有 赤羽本店",
+    "areaSlug": "kita",
+    "ward": "Kita",
+    "nearestStation": "Akabane",
+    "walkMinutes": 1,
+    "address": "1-1-5 Akabane, Otake Bldg 2F, Kita-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "5:30-23:00 (Lunch 11:00-15:00)",
+    "priceBand": "¥",
+    "description": "A retro pure-kissaten one minute from Akabane station, open from early morning until late with free Wi-Fi and seat-side outlets that a local cafe guide says make long work sessions welcome.",
+    "confidence": "medium",
+    "lastChecked": "2026-11-01",
+    "sources": [
+      "https://hamoni.jp/area/tokyo/kita/akabane/list/cafe-kissaten",
+      "https://retty.me/theme/100137809/"
     ]
   }
 ]
