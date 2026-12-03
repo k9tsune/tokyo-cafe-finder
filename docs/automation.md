@@ -1,18 +1,17 @@
 # Automation: scheduled runs, rules and the growth playbook
 
-The site is kept current by **scheduled Claude tasks** on the owner's account
-(they start a fresh session each time, so this file and `CLAUDE.md` are their
-memory). Each run works on a new branch, opens a PR, checks it, and — when it
-is allowed to — merges it. If a run cannot merge (for example its permissions
-block merging), it leaves the PR ready and tells the owner, who merges with one
-click.
+The site is kept current by **scheduled Claude tasks** on the owner's account.
+Each run starts a fresh session, so this file and `CLAUDE.md` are its memory.
+A run works on a new branch, opens a PR, checks it, and stops there.
+**Runs never merge.** Merging publishes to the live site, so the owner merges,
+with one click on GitHub.
 
 | Scheduled task | When (Asia/Tokyo) | What it does |
 | --- | --- | --- |
-| WorkingCafes — monthly cafe check | 2nd of each month | Re-checks the wards with the oldest `lastChecked`, adds new cafes there, marks closures, refreshes JA descriptions / access / menu / Instagram data. Data only. |
-| WorkingCafes — growth: new areas & cities | 16th of each month | Adds new wards and cities from the roadmap below (data + the small registries listed in the playbook). |
-| WorkingCafes — start Kyoto (one-off) | 2027-01-05 | Kicks off the Kyoto launch so it is live before cherry-blossom season. |
-| WorkingCafes monthly security check | 1st of each month | Reminds the owner of checks only they can do (Google Cloud billing/quotas, Vercel usage). |
+| WorkingCafes — monthly cafe check | 2nd of each month, 09:31 | Re-checks the wards with the oldest `lastChecked`, adds new cafes there, marks closures, refreshes JA descriptions / access / menu / Instagram data. Data only. |
+| WorkingCafes — growth: new areas & cities | 16th of each month, 13:56 | Adds new wards and cities from the roadmap below (data + the small registries listed in the playbook). |
+| WorkingCafes — start Kyoto (one-off) | 5 Jan 2027, 10:00 | Kicks off the Kyoto launch so it is live before cherry-blossom season. |
+| WorkingCafes monthly security check | 1st of each month, 09:00 | Reminds the owner of checks only they can do (Google Cloud billing/quotas, Vercel usage). |
 
 ## Hard rules for every run
 
@@ -38,7 +37,7 @@ click.
 
 **Plain English** for ESL readers (see `CLAUDE.md`).
 
-## Required checks before a merge
+## Required checks before a PR is ready to merge
 
 1. `npm ci && npm run build` passes.
 2. Run the SEO check. It must print `OK`:
@@ -52,7 +51,7 @@ click.
    - It fails if any existing URL disappears or any canonical, hreflang or robots tag changes.
    - The exception is a cafe marked `{ "closed": true }` in `data/cafe-details.json`.
 3. The Vercel check on the PR's head commit is `success`. That's the preview build.
-4. After merging, wait for the Vercel check on `main` to be `success`.
+4. After the owner merges, the Vercel check on `main` should reach `success`. That's the production deploy.
 
 ## Growth roadmap (in order; skip what is already live)
 
@@ -91,6 +90,7 @@ This is the pattern of the Osaka launch (PR #20).
 ## What only the owner can do
 
 These can't be done by a scheduled run:
+- Merging PRs, because merging publishes to the live site
 - Google Cloud billing and quotas
 - Vercel usage and settings
 - Search Console: resubmitting the sitemap, validating fixes, reading reports
