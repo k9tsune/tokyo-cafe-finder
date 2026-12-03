@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import FeatureHubPage from "@/components/FeatureHubPage";
-import { getVenuesByCity, getPopulatedCities } from "@/lib/db";
+import { getPopulatedCities } from "@/lib/db";
+import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
 
 export const dynamicParams = false;
@@ -33,7 +34,7 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
 export default function Page({ params }: { params: { city: string } }) {
   const c = getCity(params.city);
   if (!c) notFound();
-  const venues = getVenuesByCity(c.slug).filter((v) => v.hasWifi && v.hasPower);
+  const venues = cityHubVenues(c.slug, "wifi-and-power");
   const names = venues.map((v) => v.nameJa || v.name);
   return (
     <FeatureHubPage
@@ -44,8 +45,10 @@ export default function Page({ params }: { params: { city: string } }) {
       h1={`電源・Wi-Fiのある${c.nameJa}のカフェ`}
       intro={`無料Wi-Fiと電源の両方がそろう、作業にぴったりの${c.nameJa}のカフェをまとめました。この組み合わせはいちばん見つかりにくいので、店舗ごとに確認し、確認日を掲載しています。`}
       venues={venues}
+      limit={HUB_LIMIT}
+      wards={hubWardLinks(c.slug, "wifi-and-power", "ja")}
       faq={[
-        { q: `Wi-Fiと電源の両方が使える${c.nameJa}のカフェはどこですか？`, a: names.length ? `${names.join("、")}でWi-Fiと電源の両方が使えます。` : "現在、掲載中のカフェはありません。" },
+        { q: `Wi-Fiと電源の両方が使える${c.nameJa}のカフェはどこですか？`, a: names.length ? `${namesSentence(names, "ja")}でWi-Fiと電源の両方が使えます。` : "現在、掲載中のカフェはありません。" },
         { q: `${c.nameJa}でノートパソコン作業に向いたカフェは？`, a: "Wi-Fiと電源の両方があり、ノートパソコン利用に向いたお店を選ぶのがおすすめです。このページの掲載店はまさにその条件で選んでいます。" },
       ]}
     />

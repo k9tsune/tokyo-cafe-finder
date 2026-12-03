@@ -108,8 +108,8 @@ export default function CafePage({ params }: { params: { slug: string } }) {
       <JsonLd data={faq} />
 
       <p className="breadcrumb">
-        <Link href="/">Home</Link> / <Link href={`/${cty.slug}`}>{cty.name}</Link>
-        {area && <> / <Link href={`/${cty.slug}/${area.slug}`}>{area.name}</Link></>} / {v.name}
+        <Link prefetch={false} href="/">Home</Link> / <Link prefetch={false} href={`/${cty.slug}`}>{cty.name}</Link>
+        {area && <> / <Link prefetch={false} href={`/${cty.slug}/${area.slug}`}>{area.name}</Link></>} / {v.name}
       </p>
 
       {withGooglePhoto(<>
@@ -253,7 +253,7 @@ export default function CafePage({ params }: { params: { slug: string } }) {
 
       {area && (
         <p style={{ marginTop: 24 }}>
-          ← More <Link href={`/${cty.slug}/${area.slug}`}>cafes in {area.name}</Link>
+          ← More <Link prefetch={false} href={`/${cty.slug}/${area.slug}`}>cafes in {area.name}</Link>
         </p>
       )}
     </div>

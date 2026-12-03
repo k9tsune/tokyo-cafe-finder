@@ -71,7 +71,7 @@ export default function AreaPage({ params }: { params: { city: string; area: str
       <JsonLd data={areaListJsonLd(area, venues, cty.name)} />
       <JsonLd data={faqJsonLd(faq)} />
 
-      <p className="breadcrumb"><Link href="/">Home</Link> / <Link href={`/${cty.slug}`}>{cty.name}</Link> / {area.name}</p>
+      <p className="breadcrumb"><Link prefetch={false} href="/">Home</Link> / <Link prefetch={false} href={`/${cty.slug}`}>{cty.name}</Link> / {area.name}</p>
       {areaPhotoSrc(area.slug) && (
         <>
           <AreaCover slug={area.slug} name={area.name} photo={areaPhotoSrc(area.slug)} city={cty.name} banner />

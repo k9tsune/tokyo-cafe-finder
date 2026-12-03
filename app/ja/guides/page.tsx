@@ -18,13 +18,13 @@ export const metadata: Metadata = {
 export default function GuidesIndexJa() {
   return (
     <div>
-      <p className="breadcrumb"><Link href="/ja">{d.page.common.home}</Link> / {d.page.common.guides}</p>
+      <p className="breadcrumb"><Link prefetch={false} href="/ja">{d.page.common.home}</Link> / {d.page.common.guides}</p>
       <h1>{d.page.guides.h1}</h1>
       <p className="lede">{d.page.guides.lede}</p>
 
       <div className="guide-list">
         {GUIDES_JA.map((g) => (
-          <Link key={g.slug} href={`/ja/guides/${g.slug}`} className="guide-card">
+          <Link prefetch={false} key={g.slug} href={`/ja/guides/${g.slug}`} className="guide-card">
             <h2>{g.title}</h2>
             <p>{g.blurb}</p>
           </Link>

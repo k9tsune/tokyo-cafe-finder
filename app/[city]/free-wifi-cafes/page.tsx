@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import FeatureHubPage from "@/components/FeatureHubPage";
-import { getVenuesByCity, getPopulatedCities } from "@/lib/db";
+import { getPopulatedCities } from "@/lib/db";
+import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
 
 export const dynamicParams = false;
@@ -25,7 +26,8 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
 export default function Page({ params }: { params: { city: string } }) {
   const c = getCity(params.city);
   if (!c) notFound();
-  const venues = getVenuesByCity(c.slug).filter((v) => v.hasWifi);
+  // Free Wi-Fi only (paid, carrier-only Wi-Fi isn't "free Wi-Fi"), best for working first.
+  const venues = cityHubVenues(c.slug, "free-wifi");
   const names = venues.map((v) => v.name);
   return (
     <FeatureHubPage
@@ -35,8 +37,10 @@ export default function Page({ params }: { params: { city: string } }) {
       h1={`Free Wi-Fi cafes in ${c.name}`}
       intro={`Cafes across ${c.name} with free Wi-Fi for customers. Many have outlets too — check each listing, since outlet availability varies branch by branch even within the same chain.`}
       venues={venues}
+      limit={HUB_LIMIT}
+      wards={hubWardLinks(c.slug, "free-wifi", "en")}
       faq={[
-        { q: `Which ${c.name} cafes have free Wi-Fi?`, a: names.length ? `${names.join(", ")} offer free Wi-Fi.` : "No listings yet." },
+        { q: `Which ${c.name} cafes have free Wi-Fi?`, a: names.length ? `${namesSentence(names, "en")} offer free Wi-Fi.` : "No listings yet." },
         { q: `Do ${c.name} cafes usually have free Wi-Fi?`, a: "Many chains (Starbucks, Tully's, Doutor) and specialty cafes offer free Wi-Fi, though some independents and traditional kissaten do not." },
       ]}
     />

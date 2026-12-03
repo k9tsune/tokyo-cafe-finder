@@ -22,7 +22,7 @@ export default function HeaderInner() {
 
   return (
     <div className="site-header-inner">
-      <Link href={localePath("/", locale)} className="brand" aria-label={`${SITE.name} — home`}>
+      <Link prefetch={false} href={localePath("/", locale)} className="brand" aria-label={`${SITE.name} — home`}>
         {/* Baloo 2 text wordmark: coral cup + coral "Working" + themed "Cafes".
             Cup viewBox matches the favicon so the CSS height/nudge aligns it to the W. */}
         <svg className="brand-mark" viewBox="2.0 3.4 16 16" aria-hidden="true" focusable="false" fill="none">
@@ -36,12 +36,12 @@ export default function HeaderInner() {
           stay a consistent 2×2 grid on mobile and inline on desktop. */}
       <nav>
         <span className="nav-primary">
-          <Link href={localePath("/map", locale)}>{d.nav.map}</Link>
-          <Link href={localePath("/tokyo", locale)}>{d.nav.areas}</Link>
+          <Link prefetch={false} href={localePath("/map", locale)}>{d.nav.map}</Link>
+          <Link prefetch={false} href={localePath("/tokyo", locale)}>{d.nav.areas}</Link>
         </span>
         <span className="nav-secondary">
-          <Link href={localePath("/guides", locale)}>{d.footer.guides}</Link>
-          <Link className="lang-switch" href={localePath(path, other)} hrefLang={other} aria-label={d.otherLangName}>
+          <Link prefetch={false} href={localePath("/guides", locale)}>{d.footer.guides}</Link>
+          <Link prefetch={false} className="lang-switch" href={localePath(path, other)} hrefLang={other} aria-label={d.otherLangName}>
             {d.otherLangName}
           </Link>
         </span>

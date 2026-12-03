@@ -22,18 +22,18 @@ export default function SiteFooter({ cities = [] }: { cities?: FooterCity[] }) {
       {cities.length > 1 && (
         <nav aria-label={locale === "ja" ? "都市" : "Cities"}>
           {cities.map((c) => (
-            <Link key={c.slug} href={localePath(`/${c.slug}`, locale)}>
+            <Link key={c.slug} href={localePath(`/${c.slug}`, locale)} prefetch={false}>
               {locale === "ja" ? `${c.nameJa}のカフェ` : `${c.name} cafes`}
             </Link>
           ))}
         </nav>
       )}
       <nav>
-        <Link href={localePath("/guides", locale)}>{f.guides}</Link>
-        <Link href={localePath("/about", locale)}>{f.about}</Link>
-        <Link href={localePath("/contact", locale)}>{f.contact}</Link>
-        <Link href={localePath("/credits", locale)}>{f.credits}</Link>
-        <Link href={localePath("/privacy", locale)}>{f.privacy}</Link>
+        <Link prefetch={false} href={localePath("/guides", locale)}>{f.guides}</Link>
+        <Link prefetch={false} href={localePath("/about", locale)}>{f.about}</Link>
+        <Link prefetch={false} href={localePath("/contact", locale)}>{f.contact}</Link>
+        <Link prefetch={false} href={localePath("/credits", locale)}>{f.credits}</Link>
+        <Link prefetch={false} href={localePath("/privacy", locale)}>{f.privacy}</Link>
       </nav>
     </footer>
   );

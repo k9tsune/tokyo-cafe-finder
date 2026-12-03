@@ -40,7 +40,7 @@ export default function TestFriendlyPage() {
       <h2>Explore Tokyo, ward by ward</h2>
       <div className="card-grid">
         {areas.map((a) => (
-          <Link key={a.slug} href={`/${a.city}/${a.slug}`} className="has-cover">
+          <Link prefetch={false} key={a.slug} href={`/${a.city}/${a.slug}`} className="has-cover">
             <AreaCover slug={a.slug} name={a.name} photo={areaPhotoSrc(a.slug)} />
             <div className="cover-text">
               <strong>{a.name}</strong>
@@ -52,15 +52,15 @@ export default function TestFriendlyPage() {
 
       <h2>Popular searches</h2>
       <div className="card-grid">
-        <Link href="/tokyo/free-wifi-cafes">
+        <Link prefetch={false} href="/tokyo/free-wifi-cafes">
           <strong>Free Wi-Fi cafes</strong>
           <div className="muted" style={{ fontSize: ".82rem" }}>Get online without spending much</div>
         </Link>
-        <Link href="/tokyo/cafes-with-power-outlets">
+        <Link prefetch={false} href="/tokyo/cafes-with-power-outlets">
           <strong>Cafes with power outlets</strong>
           <div className="muted" style={{ fontSize: ".82rem" }}>Keep your laptop and phone charged</div>
         </Link>
-        <Link href="/tokyo/cafes-with-wifi-and-power">
+        <Link prefetch={false} href="/tokyo/cafes-with-wifi-and-power">
           <strong>Wi-Fi + outlets (work cafes)</strong>
           <div className="muted" style={{ fontSize: ".82rem" }}>The full setup for a real work session</div>
         </Link>

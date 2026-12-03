@@ -81,7 +81,7 @@ export default function AreaPageJa({ params }: { params: { city: string; area: s
       <JsonLd data={faqJsonLd(faq)} />
 
       <p className="breadcrumb">
-        <Link href="/ja">{d.page.common.home}</Link> / <Link href={`/ja/${cty.slug}`}>{cty.nameJa}</Link> / {name}
+        <Link prefetch={false} href="/ja">{d.page.common.home}</Link> / <Link prefetch={false} href={`/ja/${cty.slug}`}>{cty.nameJa}</Link> / {name}
       </p>
       {areaPhotoSrc(area.slug) && (
         <>

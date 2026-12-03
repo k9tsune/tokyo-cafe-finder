@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import FeatureHubPage from "@/components/FeatureHubPage";
-import { getVenuesByCity, getPopulatedCities } from "@/lib/db";
+import { getPopulatedCities } from "@/lib/db";
+import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
 
 export const dynamicParams = false;
@@ -33,7 +34,7 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
 export default function Page({ params }: { params: { city: string } }) {
   const c = getCity(params.city);
   if (!c) notFound();
-  const venues = getVenuesByCity(c.slug).filter((v) => v.hasPower);
+  const venues = cityHubVenues(c.slug, "power-outlets");
   const names = venues.map((v) => v.nameJa || v.name);
   return (
     <FeatureHubPage
@@ -44,8 +45,10 @@ export default function Page({ params }: { params: { city: string } }) {
       h1={`電源のある${c.nameJa}のカフェ`}
       intro={`お客様が使える電源のある、${c.nameJa}のカフェをまとめました。${c.nameJa}では電源がいちばん見つかりにくい設備で、たとえばスターバックスの多くの店舗にはありません。そのため、掲載店はすべて店舗ごとに確認しています。`}
       venues={venues}
+      limit={HUB_LIMIT}
+      wards={hubWardLinks(c.slug, "power-outlets", "ja")}
       faq={[
-        { q: `電源が使える${c.nameJa}のカフェはどこですか？`, a: names.length ? `${names.join("、")}で電源が使えます。` : "現在、掲載中のカフェはありません。" },
+        { q: `電源が使える${c.nameJa}のカフェはどこですか？`, a: names.length ? `${namesSentence(names, "ja")}で電源が使えます。` : "現在、掲載中のカフェはありません。" },
         { q: "日本のスターバックスに電源はありますか？", a: "日本の多くのスターバックスは無料Wi-Fiはありますが電源はなく、一部の新しい店舗や大型店にのみあります。店舗によって異なるので、各カフェのページでご確認ください。" },
       ]}
     />

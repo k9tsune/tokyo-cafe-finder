@@ -15,7 +15,7 @@ export default function CreditsPageJa() {
   return (
     <div>
       <p className="breadcrumb">
-        <Link href="/ja">ホーム</Link> / 写真クレジット
+        <Link prefetch={false} href="/ja">ホーム</Link> / 写真クレジット
       </p>
       <h1>写真クレジット</h1>
       <p className="lede">

@@ -43,7 +43,7 @@ export default function HomePageJa() {
       <h2>{d.page.home.browseAreas}</h2>
       <div className="card-grid">
         {areas.map((a) => (
-          <Link key={a.slug} href={`/ja/${a.city}/${a.slug}`} className="has-cover">
+          <Link prefetch={false} key={a.slug} href={`/ja/${a.city}/${a.slug}`} className="has-cover">
             <AreaCover slug={a.slug} name={a.name} photo={areaPhotoSrc(a.slug)} />
             <div className="cover-text">
               <strong>{wardNameJa(a.slug, a.name)}</strong>
@@ -54,7 +54,7 @@ export default function HomePageJa() {
       </div>
 
       <p style={{ marginTop: "8px" }}>
-        <Link href="/ja/tokyo">{d.page.hub.h1} — {d.page.hub.areas}・{d.page.hub.byStation} →</Link>
+        <Link prefetch={false} href="/ja/tokyo">{d.page.hub.h1} — {d.page.hub.areas}・{d.page.hub.byStation} →</Link>
       </p>
     </div>
   );

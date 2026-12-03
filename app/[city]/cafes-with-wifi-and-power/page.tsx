@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import FeatureHubPage from "@/components/FeatureHubPage";
-import { getVenuesByCity, getPopulatedCities } from "@/lib/db";
+import { getPopulatedCities } from "@/lib/db";
+import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
 
 export const dynamicParams = false;
@@ -25,7 +26,7 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
 export default function Page({ params }: { params: { city: string } }) {
   const c = getCity(params.city);
   if (!c) notFound();
-  const venues = getVenuesByCity(c.slug).filter((v) => v.hasWifi && v.hasPower);
+  const venues = cityHubVenues(c.slug, "wifi-and-power");
   const names = venues.map((v) => v.name);
   return (
     <FeatureHubPage
@@ -35,8 +36,10 @@ export default function Page({ params }: { params: { city: string } }) {
       h1={`${c.name} cafes with Wi-Fi and power outlets`}
       intro={`The work-cafe shortlist: ${c.name} cafes that have both free Wi-Fi and power outlets, so you can stay connected and charged through a proper laptop session. This is the hardest combination to find, so each one is verified at the branch level and dated.`}
       venues={venues}
+      limit={HUB_LIMIT}
+      wards={hubWardLinks(c.slug, "wifi-and-power", "en")}
       faq={[
-        { q: `Which ${c.name} cafes have both Wi-Fi and power outlets?`, a: names.length ? `${names.join(", ")} have both Wi-Fi and outlets.` : "No listings yet." },
+        { q: `Which ${c.name} cafes have both Wi-Fi and power outlets?`, a: names.length ? `${namesSentence(names, "en")} have both Wi-Fi and outlets.` : "No listings yet." },
         { q: `Where can I work on a laptop in ${c.name} for a few hours?`, a: "Look for cafes with both Wi-Fi and outlets and a laptop-friendly note — the listings on this page are chosen for exactly that." },
       ]}
     />

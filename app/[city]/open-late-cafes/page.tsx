@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import FeatureHubPage from "@/components/FeatureHubPage";
-import { getVenuesByCity, getPopulatedCities } from "@/lib/db";
+import { getPopulatedCities, getVenuesByCity, sortForWork } from "@/lib/db";
+import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
 
 export const dynamicParams = false;
@@ -26,9 +27,9 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
 export default function Page({ params }: { params: { city: string } }) {
   const c = getCity(params.city);
   if (!c) notFound();
-  const venues = getVenuesByCity(c.slug)
-    .filter((v) => v.openLate && v.hasPower)
-    .sort((a, b) => Number(!!b.open24h) - Number(!!a.open24h) || a.name.localeCompare(b.name));
+  // 24-hour places first, then best for working (the sort is stable).
+  const venues = sortForWork(getVenuesByCity(c.slug).filter((v) => v.openLate && v.hasPower))
+    .sort((a, b) => Number(!!b.open24h) - Number(!!a.open24h));
 
   const open24 = venues.filter((v) => v.open24h).length;
 
@@ -40,6 +41,8 @@ export default function Page({ params }: { params: { city: string } }) {
       h1={`Open late & 24-hour cafes in ${c.name}`}
       intro={`Missed the last train, or working late? These ${c.name} places stay open late or around the clock and have both Wi-Fi and power outlets, so you can charge up and get online when everything else is shut. Many are manga kissa (manga and internet cafes with private booths), family restaurants, and 24-hour spots that are cheap and comfortable for a long night.`}
       venues={venues}
+      limit={HUB_LIMIT}
+      wards={hubWardLinks(c.slug, "open-late", "en")}
       faq={[
         {
           q: `Where can I go in ${c.name} late at night with Wi-Fi and a power outlet?`,
@@ -51,7 +54,7 @@ export default function Page({ params }: { params: { city: string } }) {
         },
         {
           q: "Are these places open 24 hours?",
-          a: `${open24} of the ${venues.length} listed here are open 24 hours. The rest close late (around or after 11pm). Always check the individual listing and the venue's own hours, since branches vary and hours can change.`,
+          a: `${open24} of the ${venues.length} in our listings are open 24 hours. The rest close late (around or after 11pm). Always check the individual listing and the venue's own hours, since branches vary and hours can change.`,
         },
       ]}
     />

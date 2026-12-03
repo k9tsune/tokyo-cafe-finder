@@ -36,7 +36,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
       />
 
       <p className="breadcrumb">
-        <Link href="/">Home</Link> / <Link href="/guides">Guides</Link> / {g.title}
+        <Link prefetch={false} href="/">Home</Link> / <Link prefetch={false} href="/guides">Guides</Link> / {g.title}
       </p>
       <h1>{g.title}</h1>
       <p className="lede">{g.blurb}</p>
@@ -54,8 +54,8 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
       </section>
 
       <p className="guide-more">
-        More guides: <Link href="/guides">all guides</Link> · Find a spot now on{" "}
-        <Link href="/">WorkingCafes</Link>.
+        More guides: <Link prefetch={false} href="/guides">all guides</Link> · Find a spot now on{" "}
+        <Link prefetch={false} href="/">WorkingCafes</Link>.
       </p>
     </article>
   );

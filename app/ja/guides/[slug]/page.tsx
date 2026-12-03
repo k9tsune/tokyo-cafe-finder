@@ -38,7 +38,7 @@ export default function GuidePageJa({ params }: { params: { slug: string } }) {
       ])} />
 
       <p className="breadcrumb">
-        <Link href="/ja">{d.page.common.home}</Link> / <Link href="/ja/guides">{d.page.common.guides}</Link> / {g.title}
+        <Link prefetch={false} href="/ja">{d.page.common.home}</Link> / <Link prefetch={false} href="/ja/guides">{d.page.common.guides}</Link> / {g.title}
       </p>
       <h1>{g.title}</h1>
       <p className="lede">{g.blurb}</p>
@@ -61,8 +61,8 @@ export default function GuidePageJa({ params }: { params: { slug: string } }) {
       </section>
 
       <p className="guide-more">
-        {d.page.guides.allGuidesLead} <Link href="/ja/guides">{d.page.guides.allGuides}</Link> · {d.page.guides.findSpot}{" "}
-        <Link href="/ja">WorkingCafes</Link>.
+        {d.page.guides.allGuidesLead} <Link prefetch={false} href="/ja/guides">{d.page.guides.allGuides}</Link> · {d.page.guides.findSpot}{" "}
+        <Link prefetch={false} href="/ja">WorkingCafes</Link>.
       </p>
     </article>
   );
