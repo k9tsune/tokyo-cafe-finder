@@ -1,14 +1,16 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import type { CSSProperties } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { notFound } from "next/navigation";
 import CafeMap from "@/components/CafeMap";
 import CafeCover from "@/components/CafeCover";
+import PlacePhoto from "@/components/PlacePhoto";
 import CafeInstagram from "@/components/CafeInstagram";
 import { WifiBadge, PowerBadge, FreshnessBadge } from "@/components/badges";
 import { getAllVenues, getVenue, getArea, getStation, cityOfArea } from "@/lib/db";
 import { getCity, DEFAULT_CITY } from "@/lib/cities";
 import { categoryImageFor } from "@/lib/cafe-image";
+import { showsGooglePhoto } from "@/lib/places";
 import { cafeAccess, cafeMenu } from "@/lib/cafe-details";
 import { cafeJsonLd, cafeFaqJsonLd, breadcrumbJsonLd, JsonLd } from "@/lib/schema-org";
 import { amenityEn, walkEn, checkedLabel } from "@/lib/seo";
@@ -84,6 +86,15 @@ export default function CafePage({ params }: { params: { slug: string } }) {
   const menu = cafeMenu(v.slug);
 
   const faq = cafeFaqJsonLd(v);
+  // The free cover + its credit. For a cafe with a stored Google place ID (and
+  // photos switched on), PlacePhoto may swap it for a live Google photo.
+  const googlePhoto = showsGooglePhoto(v);
+  const withGooglePhoto = (cover: ReactNode) =>
+    googlePhoto ? (
+      <PlacePhoto slug={v.slug} alt={`${v.name} — cafe near ${v.nearestStation}`}>{cover}</PlacePhoto>
+    ) : (
+      cover
+    );
 
   return (
     <div>
@@ -101,24 +112,27 @@ export default function CafePage({ params }: { params: { slug: string } }) {
         {area && <> / <Link href={`/${cty.slug}/${area.slug}`}>{area.name}</Link></>} / {v.name}
       </p>
 
+      {withGooglePhoto(<>
       <CafeCover v={v} tall />
-      {v.photoAttr ? (
-        <p className="photo-credit">Photo: {v.photoAttr} · via Google</p>
-      ) : v.hotpepperPhoto && v.hotpepperUrl ? (
+      {v.hotpepperPhoto && v.hotpepperUrl ? (
         <p className="photo-credit">
           Photo &amp; details via{" "}
           <a href={v.hotpepperUrl} target="_blank" rel="noopener noreferrer">
             ホットペッパーグルメ
           </a>
         </p>
-      ) : !v.photoUrl && !v.photoRef && !v.hotpepperPhoto ? (() => {
+      ) : !v.photoUrl && !v.hotpepperPhoto ? (() => {
         const c = categoryImageFor(v.name, v.nameJa, v.slug);
         if (!c) return null;
         return (
           <>
-            <p className="photo-note">
-              Representative photo only: I&apos;m still sourcing this cafe&apos;s actual photo and will add it as soon as I can!
-            </p>
+            {/* Skipped when a Google photo may replace the cover: one credit line in
+                both states, so nothing below moves when the photo arrives. */}
+            {!googlePhoto && (
+              <p className="photo-note">
+                Representative photo only: I&apos;m still sourcing this cafe&apos;s actual photo and will add it as soon as I can!
+              </p>
+            )}
             <p className="photo-credit">
               Representative photo: <a href={c.page} target="_blank" rel="noopener noreferrer">{c.author}</a>
               {c.license !== "Unsplash License" ? ` · ${c.license}` : " · Unsplash"}
@@ -126,6 +140,7 @@ export default function CafePage({ params }: { params: { slug: string } }) {
           </>
         );
       })() : null}
+      </>)}
 
       <h1>{v.name}</h1>
       {v.nameJa && <p className="name-ja" lang="ja">{v.nameJa}</p>}

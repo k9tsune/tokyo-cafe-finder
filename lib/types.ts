@@ -36,8 +36,6 @@ export interface Venue {
 
   description: string;    // original prose — never copied from a source
   photoUrl?: string;      // optional: a direct photo URL (overrides everything)
-  photoRef?: string;      // optional: Google Places photo resource name -> served via /api/place-photo
-  photoAttr?: string;     // optional: photo attribution (required by Google when a Places photo is shown)
   hotpepperPhoto?: string; // optional: free HotPepper shop photo URL (hotlinked)
   hotpepperUrl?: string;   // optional: HotPepper shop page — REQUIRED link-back when the photo is shown
   lastChecked: string;    // ISO date -> freshness badge
@@ -53,8 +51,6 @@ export interface Area {
   introText: string;
   lat: number;
   lng: number;
-  photoRef?: string;   // optional: Google Places photo resource name -> /api/place-photo
-  photoAttr?: string;  // optional: photo attribution (shown when a Places photo is used)
 }
 
 export interface Station {
@@ -64,8 +60,6 @@ export interface Station {
   lat?: number;
   lng?: number;
   areaSlug: string;
-  photoRef?: string;   // optional: Google Places photo resource name -> /api/place-photo
-  photoAttr?: string;  // optional: photo attribution (shown when a Places photo is used)
 }
 
 // AND/OR filter model (plan §2.2)

@@ -6,21 +6,28 @@ owed. Reviewed during the pre-growth audit (Aug 2026).
 ## In place (do not remove without a replacement)
 
 **Google Places cost controls** (the API that caused the Aug 2026 overspend)
-- `scripts/fetch-places.mjs` is **off by default** — it no-ops unless
-  `PLACES_ENABLE=1` is set. It is NOT part of the site build's automatic path.
-- When enabled, it is capped at `PLACES_MAX_NEW` (default 250) new lookups per
-  run, **skips chains** (they use free category images), reuses the committed
-  `data/places.json` cache, times out per request, and stops after 12
-  consecutive failures.
-- A **hard quota cap** is set in Google Cloud (SearchText = 1/day, etc.) as the
-  final backstop. Raise it only for a deliberate one-off run, then lower it again.
+- Two switches, both **off by default**: `PLACES_ENABLE=1` (the place-ID lookup
+  script) and `PLACES_PHOTOS_ENABLE=1` (live photos on cafe pages; also needs
+  `GOOGLE_PLACES_KEY`). Neither runs during `npm run build`.
+- The lookup (`scripts/fetch-places.mjs`, run by `.github/workflows/places.yml`)
+  uses the IDs-only field mask `places.id` (free), stores **only place IDs** in
+  `data/places.json`, is capped at `PLACES_MAX_NEW` (default 25) per run, skips
+  chains and cafes with a free photo, and stops at the first 429/403.
+- **Per-day quotas in Google Cloud are the hard spending limit**: photo requests
+  about 30/day, and every other Places API (New) method 30/day or 0. Budgets
+  only send alerts.
 
-**Photo proxy** `app/api/place-photo/route.ts`
-- `ref` is strictly validated (`^places/…/photos/…$`) — no SSRF / open proxy.
-- Width `w` is snapped to a small allow-list, so it can't be swept into many
-  separately-billed Google fetches per photo.
-- Same-site `Referer` guard blocks other sites hotlinking through it.
-- 8s upstream timeout; long CDN cache so Google is hit ~once per photo.
+**Photo route** `app/api/place-photo/route.ts`
+- Takes a cafe **slug**, never a Google reference. The server maps it to the
+  stored place ID, so callers can't make it fetch arbitrary places.
+- Same-origin only: `Sec-Fetch-Site: same-origin`, else a matching `Referer`;
+  neither means 403. Honest bots get the free image without a Google call.
+- Nothing from Google is cached: fetches use `cache: "no-store"` and answers
+  are `private, no-store` (Google's terms forbid caching photo names).
+- Any Google error (429 quota, 403, timeout) falls back to the free category
+  image with a short cache, and the instance pauses Google calls until the
+  daily quota resets. The page never shows a broken image.
+- Width snapped to a small allow-list; 6s upstream timeout.
 
 **Secrets**
 - No secrets committed. `GOOGLE_PLACES_KEY`, `HOTPEPPER_KEY`, `ANTHROPIC_API_KEY`
@@ -42,9 +49,9 @@ owed. Reviewed during the pre-growth audit (Aug 2026).
 
 ## TODO — before turning Google Places back on
 
-1. **Rate-limit `/api/place-photo`.** The code guards (width allow-list + referer)
-   help, but a real per-IP rate limit needs a Vercel or Cloudflare WAF rule.
-   Add it before publishing any Places photo refs at scale.
+1. **(Optional) Rate-limit `/api/place-photo`.** The per-day quota already makes
+   overspending impossible; a Vercel or Cloudflare WAF rate limit would only stop
+   one visitor from using up a whole day's photos.
 2. **Restrict the Maps Embed key.** In Google Cloud → Credentials, confirm
    `NEXT_PUBLIC_GMAPS_EMBED_KEY` is restricted to the **Maps Embed API** and to
    the site's domains (`workingcafes.com`, `*.vercel.app`). It's a public

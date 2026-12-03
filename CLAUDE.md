@@ -85,10 +85,11 @@ default.
 
 ## Cafe images / Google Places budget policy
 - Every cafe always has a cover (`components/CafeCover.tsx`), in priority order:
-  direct `photoUrl` → Google Places photo (`photoRef`) → free HotPepper photo
-  (`hotpepperPhoto`) → representative chain/category image
-  (`data/category-images.json`, via `lib/cafe-image.ts`) → generated tile. So the
-  site is never image-less, even with zero Google spend.
+  direct `photoUrl` → free HotPepper photo (`hotpepperPhoto`) → representative
+  chain/category image (`data/category-images.json`, via `lib/cafe-image.ts`) →
+  generated tile. So the site is never image-less, even with zero Google spend.
+  On the cafe page only, `components/PlacePhoto.tsx` may swap that cover for a
+  live Google Places photo (see below); if Google says no, the free cover stays.
 - **HotPepper is the preferred real-photo source — it's FREE (no metering).**
   `npm run hotpepper` (needs `HOTPEPPER_KEY`, free key from Recruit Web Service)
   matches cafes and caches photo + shop URL in `data/hotpepper.json` (committed;
@@ -100,17 +101,27 @@ default.
   (e.g. the quarterly update adding cafes) and, because the fetch is incremental,
   only looks up the new cafes, then commits `data/hotpepper.json`. Needs the
   `HOTPEPPER_KEY` repo secret. No manual step required when adding cafes.
-- **Places is OFF by default.** `scripts/fetch-places.mjs` no-ops unless
-  `PLACES_ENABLE=1` is set — a kill-switch so no build ever spends by accident.
-  Turn it on ONLY after setting a hard Google Cloud budget cap + API quota.
-- **Google Places is metered against a recurring monthly free credit** — do NOT
-  drain it. `scripts/fetch-places.mjs` enforces:
-  - a hard **cap** of `PLACES_MAX_NEW` new photo lookups per run (default 250),
-    leaving headroom so runtime `/api/place-photo` can still serve within credit;
-  - **skip chains** (they already show a category storefront image) and spend the
-    capped budget on independent, non-chain cafes — ideally the photogenic ones.
-  - The cache (`data/places.json`) is committed and reused, so resolved cafes are
-    never re-fetched. Commit it after a populated run.
+- **Google Places is OFF by default and free-tier only.** There is no monthly
+  credit any more: each SKU has its own free monthly cap, and the photo SKU
+  (Place Details Photos) gets only 1,000. Rules:
+  - **Store only place IDs.** `data/places.json` is `{ slug: placeId | null }`.
+    Never store photo names, photo URLs, coordinates or any other Google field.
+  - **The place-ID lookup is free.** `scripts/fetch-places.mjs` (`npm run places`)
+    uses Text Search with the field mask `places.id` (IDs Only SKU, no charge).
+    It no-ops unless `PLACES_ENABLE=1`, looks up at most `PLACES_MAX_NEW`
+    (default 25) cafes per run, skips chains, closed cafes and cafes with a free
+    photo, and stops at the first quota error. It is NOT part of `npm run build`:
+    `.github/workflows/places.yml` runs it daily once the repo variable
+    `PLACES_ENABLE` is 1, and commits `data/places.json`.
+  - **Photos are live and billed.** `/api/place-photo?slug=…` (switch
+    `PLACES_PHOTOS_ENABLE=1`, off by default) calls Place Details with the mask
+    `photos` (IDs Only, free), then one Place Photos request (billed), and caches
+    neither. Only the cafe page's main cover asks for a photo, never list pages.
+  - **Never add fields to either field mask.** Any extra field moves the call to
+    a paid SKU.
+  - **The spending limit is the per-day quota in Google Cloud**
+    (GetPhotoMediaRequest per day ≈ 30). Budgets only send alerts. Turn photos on
+    ONLY after the quotas from the setup guide are in place.
 
 ### Instagram photos (official-account first; permission-gated)
 Cafe pages can show the cafe's official Instagram link plus a small gallery

@@ -10,14 +10,11 @@ import { haversineMeters } from "./geo";
 import venuesData from "@/data/seed/venues.json";
 import areasData from "@/data/seed/areas.json";
 import stationsData from "@/data/seed/stations.json";
-import placesData from "@/data/places.json";
 import hotpepperData from "@/data/hotpepper.json";
 import cafeDetailsData from "@/data/cafe-details.json";
 
 // JSON is inferred with widened primitives (e.g. string instead of our unions),
 // so cast through unknown. In Phase B these come from typed DB queries instead.
-type PlaceInfo = { ref?: string | null; attr?: string | null; lat?: number | null; lng?: number | null };
-const places = placesData as unknown as Record<string, PlaceInfo | null>;
 type HotpepperInfo = { photo?: string | null; url?: string | null };
 const hotpepper = hotpepperData as unknown as Record<string, HotpepperInfo | null>;
 // Curated overrides (data/cafe-details.json): English description corrections and
@@ -26,38 +23,25 @@ const hotpepper = hotpepperData as unknown as Record<string, HotpepperInfo | nul
 // so they leave every listing/page/count without editing the 500KB+ seed file.
 const detailOverrides = cafeDetailsData as Record<string, { descEn?: string; closed?: boolean }>;
 
-// Merge photo enrichment onto each venue: Google Places (photo + precise coords)
-// and/or free HotPepper (photo + required link-back). Precise lat/lng from Places
-// overrides the station-level approximation.
+// Merge the free HotPepper photo (+ its required link-back) onto each venue.
+// Google Places photos are NOT merged here: only place IDs are stored
+// (lib/places.ts) and the photo is fetched live on the cafe page.
 const venues = (venuesData as unknown as Venue[])
   .filter((v) => !detailOverrides[v.slug]?.closed)
   .map((v) => {
-  const p = places[v.slug];
   const h = hotpepper[v.slug];
   const descEn = detailOverrides[v.slug]?.descEn;
   return {
     ...v,
     ...(descEn ? { description: descEn } : {}),
-    ...(p?.ref ? { photoRef: p.ref } : {}),
-    ...(p?.attr ? { photoAttr: p.attr } : {}),
-    ...(typeof p?.lat === "number" ? { lat: p.lat } : {}),
-    ...(typeof p?.lng === "number" ? { lng: p.lng } : {}),
     ...(h?.photo ? { hotpepperPhoto: h.photo } : {}),
     ...(h?.url ? { hotpepperUrl: h.url } : {}),
   };
 });
-// Merge Google Places photos onto areas/stations (keyed "area:<slug>" /
-// "station:<slug>" in places.json). Only the photo is taken — curated coords win.
-const areas = (areasData as unknown as Area[]).map((a) => {
-  const p = places[`area:${a.slug}`];
-  if (!p?.ref) return a;
-  return { ...a, photoRef: p.ref, ...(p.attr ? { photoAttr: p.attr } : {}) };
-});
-const stations = (stationsData as unknown as Station[]).map((s) => {
-  const p = places[`station:${s.slug}`];
-  if (!p?.ref) return s;
-  return { ...s, photoRef: p.ref, ...(p.attr ? { photoAttr: p.attr } : {}) };
-});
+// Areas and stations use curated (Wikimedia) photos or the generated skyline
+// tile only. They never use Google Places photos.
+const areas = areasData as unknown as Area[];
+const stations = stationsData as unknown as Station[];
 
 // Built-once indexes so per-page lookups are O(1)/O(k) instead of scanning the
 // whole dataset each time — keeps SSG build time linear as coverage grows.

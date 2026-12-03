@@ -18,22 +18,20 @@ function blossom(x: number, y: number, r: number): string {
 export default function AreaCover({
   slug,
   photo,
-  photoRef,
   name,
   city = "Tokyo",
   banner = false,
 }: {
   slug: string;
   photo?: string;
-  photoRef?: string; // Google Places photo resource name (fallback when no curated photo)
   name?: string;
   city?: string;     // the area's own city, for the alt text
   banner?: boolean;  // wide, short page-header variant
 }) {
   const wrapClass = `area-cover${banner ? " area-cover-banner" : ""}`;
-  // Photo priority: a curated URL (e.g. Wikimedia) first, then a Google Places
-  // photo, then the generated skyline tile so every area/station has a visual.
-  const src = photo || (photoRef ? `/api/place-photo?ref=${encodeURIComponent(photoRef)}&w=${banner ? 1000 : 640}` : "");
+  // Photo priority: a curated URL (e.g. Wikimedia) first, then the generated
+  // skyline tile so every area/station has a visual.
+  const src = photo || "";
   if (src) {
     return (
       <div className={wrapClass}>
