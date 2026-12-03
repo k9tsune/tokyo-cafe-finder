@@ -9,6 +9,9 @@ owed. Reviewed during the pre-growth audit (Aug 2026).
 - Two switches, both **off by default**: `PLACES_ENABLE=1` (the place-ID lookup
   script) and `PLACES_PHOTOS_ENABLE=1` (live photos on cafe pages; also needs
   `GOOGLE_PLACES_KEY`). Neither runs during `npm run build`.
+- **Status (2026-12-04): both are on in production, within the free tier.**
+  - `PLACES_PHOTOS_ENABLE=1` is set in Vercel (Production only).
+  - The repo variable `PLACES_ENABLE=1` lets the daily `places.yml` workflow (13:17 JST) add up to 25 place IDs a day.
 - The lookup (`scripts/fetch-places.mjs`, run by `.github/workflows/places.yml`)
   uses the IDs-only field mask `places.id` (free), stores **only place IDs** in
   `data/places.json`, is capped at `PLACES_MAX_NEW` (default 25) per run, skips
@@ -47,7 +50,10 @@ owed. Reviewed during the pre-growth audit (Aug 2026).
   treated as untrusted.
 - Maps use free services with no metered cost: Google Maps Embed API (single-cafe map, free and unlimited) and OpenFreeMap vector tiles (pin maps, no key, no view limit; standard OSM tiles as a backup if it can't load). Do not switch the pin maps to the Maps JavaScript API — it is billed per map load.
 
-## TODO — before turning Google Places back on
+## Open follow-ups (Google Places has been live since 2026-12-04)
+
+The monthly security check reminds the owner of every item still listed here.
+Remove an item once it is done.
 
 1. **(Optional) Rate-limit `/api/place-photo`.** The per-day quota already makes
    overspending impossible; a Vercel or Cloudflare WAF rate limit would only stop
