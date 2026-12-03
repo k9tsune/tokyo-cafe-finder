@@ -1031,6 +1031,12 @@ h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 .2em; font-weight: 700; }
   gap: 14px;
   margin: 16px 0;
 }
+/* Homepage: one section per city (components/CitySections.tsx). */
+.city-section { margin-top: 36px; }
+.city-section h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.city-section .city-count { font-size: .9rem; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+.city-section .city-features { margin-top: 4px; }
+.city-section .city-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 4px 0 0; font-weight: 600; }
 .card-grid a {
   display: block;
   background: var(--surface);

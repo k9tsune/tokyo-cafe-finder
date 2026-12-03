@@ -58,7 +58,14 @@ type Dict = {
   footer: { tagline: string; guides: string; about: string; contact: string; privacy: string; credits: string; attrib: string };
   page: {
     htmlLang: string;
-    home: { metaTitle: string; metaDescription: string; h1: string; lede: string; browseAreas: string };
+    // `cities` is the populated-city list ("Tokyo and Osaka" / "東京・大阪").
+    home: {
+      metaTitle: (cities: string) => string;
+      metaDescription: (cities: string, n: number) => string;
+      h1: string;
+      lede: (cities: string) => string;
+      browseAreas: string;
+    };
     hub: {
       metaTitle: string; metaDescription: string; h1: string; lede: (c: number) => string;
       areas: string; byStation: string; byFeature: string;
@@ -131,17 +138,17 @@ const en: Dict = {
     nearMe: "Near me",
   },
   footer: {
-    tagline: "An independent guide to working from Tokyo cafes.", guides: "Guides", about: "About", contact: "Contact", privacy: "Privacy",
+    tagline: "An independent guide to working from cafes in Japan.", guides: "Guides", about: "About", contact: "Contact", privacy: "Privacy",
     credits: "Photo credits",
     attrib: "Base location data © OpenStreetMap contributors (ODbL). Maps, directions & cafe photos via Google. Map tiles © OpenFreeMap / OpenMapTiles.",
   },
   page: {
     htmlLang: "en",
     home: {
-      metaTitle: "WorkingCafes — Cafes with Wi-Fi & Power Outlets",
-      metaDescription: "Tokyo cafes with Wi-Fi and power outlets — nearby, dated, and current. Search a station or find what's nearest right now.",
-      h1: "Tokyo cafes with Wi-Fi & power outlets",
-      lede: "Cafes with Wi-Fi and power outlets across all 23 wards. Every listing dated so you know it's current. Search a station, or find what's nearest right now.",
+      metaTitle: () => "WorkingCafes — Cafes with Wi-Fi & power outlets in Japan",
+      metaDescription: (cities, n) => `${n} cafes with Wi-Fi and power outlets in ${cities}, each one dated so you know it's current. Search a station, or find what's nearest right now.`,
+      h1: "Cafes with Wi-Fi & power outlets in Japan",
+      lede: (cities) => `Laptop-friendly cafes in ${cities}. Every listing is dated so you know it's current. Search a station, or find what's nearest right now.`,
       browseAreas: "Browse areas",
     },
     hub: {
@@ -227,17 +234,17 @@ const ja: Dict = {
     nearMe: "現在地から探す",
   },
   footer: {
-    tagline: "東京で作業できるカフェを探せる、個人運営のガイドです。", guides: "ガイド", about: "このサイトについて", contact: "お問い合わせ", privacy: "プライバシー",
+    tagline: "日本で作業できるカフェを探せる、個人運営のガイドです。", guides: "ガイド", about: "このサイトについて", contact: "お問い合わせ", privacy: "プライバシー",
     credits: "写真クレジット",
     attrib: "位置情報のベースデータ © OpenStreetMap contributors（ODbL）。地図・経路・カフェ写真は Google を利用しています。地図タイル © OpenFreeMap / OpenMapTiles。",
   },
   page: {
     htmlLang: "ja",
     home: {
-      metaTitle: "WorkingCafes｜電源・Wi-Fiのある東京のカフェ",
-      metaDescription: "東京23区で、Wi-Fiと電源が使えるカフェをまとめました。情報は日付つきで管理しているので最新の状態で確認できます。駅名やエリアで検索、または現在地から近いお店を探せます。",
-      h1: "電源・Wi‑Fiのある東京のカフェ",
-      lede: "東京23区で、Wi-Fiと電源が使えるカフェをまとめました。各ページに確認日を表示しているので、いつでも最新の情報でご確認いただけます。駅名やエリアで検索するか、現在地から近いお店を探してみてください。",
+      metaTitle: (cities) => `WorkingCafes｜電源・Wi-Fiのある日本のカフェ（${cities}）`,
+      metaDescription: (cities, n) => `${cities}で、Wi-Fiと電源が使えるカフェ${n}件をまとめました。情報は日付つきで管理しているので、いつでも最新の状態で確認できます。駅名やエリアで検索、または現在地から近いお店を探せます。`,
+      h1: "電源・Wi‑Fiのある日本のカフェ",
+      lede: (cities) => `${cities}で、Wi-Fiと電源が使えるカフェをまとめました。各ページに確認日を表示しているので、いつでも最新の情報でご確認いただけます。駅名やエリアで検索するか、現在地から近いお店を探してみてください。`,
       browseAreas: "エリアから探す",
     },
     hub: {

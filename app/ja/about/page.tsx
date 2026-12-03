@@ -4,7 +4,7 @@ import { withSocial } from "@/lib/social";
 
 export const metadata: Metadata = withSocial({
   title: "このサイトについて",
-  description: `${SITE.name}は、東京でWi-Fiや電源のあるカフェを紹介する個人運営のガイドです。`,
+  description: `${SITE.name}は、日本でWi-Fiや電源のあるカフェを紹介する個人運営のガイドです。`,
   alternates: { canonical: "/ja/about", languages: { en: "/about", ja: "/ja/about", "x-default": "/about" } },
 }, "ja");
 
@@ -12,7 +12,7 @@ export default function AboutJa() {
   return (
     <div>
       <h1>{SITE.name}について</h1>
-      <p className="lede">東京のカフェで作業したい人のための、個人運営のガイドです。</p>
+      <p className="lede">日本のカフェで作業したい人のための、個人運営のガイドです。</p>
       <p>
         東京でフリーランスとして働くなかで、作業できる場所を見つけるのにいつも苦労していました。同じように困っている方の役に立てばと思い、このサイトを作りました。
       </p>

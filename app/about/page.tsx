@@ -4,7 +4,7 @@ import { withSocial } from "@/lib/social";
 
 export const metadata: Metadata = withSocial({
   title: "About",
-  description: `About ${SITE.name}, an independent guide to working from cafes in Tokyo, with Wi-Fi, outlets and laptop-friendliness checked.`,
+  description: `About ${SITE.name}, an independent guide to working from cafes in Japan, with Wi-Fi, outlets and laptop-friendliness checked.`,
   alternates: { canonical: "/about", languages: { en: "/about", ja: "/ja/about", "x-default": "/about" } },
 }, "en");
 
@@ -12,7 +12,7 @@ export default function About() {
   return (
     <div>
       <h1>About {SITE.name}</h1>
-      <p className="lede">An independent guide to working from cafes in Tokyo.</p>
+      <p className="lede">An independent guide to working from cafes in Japan.</p>
       <p>
         As a freelance worker in Tokyo, I always found it frustrating to find places to work, so I
         made this site to help myself and anyone with the same problem.
