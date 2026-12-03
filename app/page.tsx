@@ -1,33 +1,35 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import HomeSearch from "@/components/HomeSearch";
 import NearMeButton from "@/components/NearMeButton";
-import AreaCover from "@/components/AreaCover";
-import { areaPhotoSrc } from "@/lib/media";
-import { getAllDestinations, getAllAreas, getAllVenues } from "@/lib/db";
+import CitySections from "@/components/CitySections";
+import { getAllDestinations, getAllVenues } from "@/lib/db";
+import { cityList } from "@/lib/home";
 import { SITE } from "@/lib/site";
 import { withSocial } from "@/lib/social";
 
+// The central Japan page. Tokyo SEO note: Tokyo search traffic lands on ward,
+// station and cafe pages, not here (2 search clicks in 3 months), and this page
+// keeps every Tokyo link the old Tokyo homepage had (see CitySections). Tokyo
+// pages themselves — URLs, titles, headings — are untouched.
 export function generateMetadata(): Metadata {
   const n = getAllVenues().length;
   return withSocial({
-    title: "WorkingCafes — Tokyo cafes with Wi-Fi & power outlets",
-    description: `${n} Tokyo cafes with Wi-Fi and power outlets across all 23 wards — dated so you know they're current. Search a station, or find what's nearest right now.`,
+    title: { absolute: `${SITE.name} — Cafes with Wi-Fi & power outlets in Japan` },
+    description: `${n} cafes with Wi-Fi and power outlets in ${cityList("en")}, each one dated so you know it's current. Search a station, or find what's nearest right now.`,
     alternates: { canonical: "/", languages: { en: "/", ja: "/ja", "x-default": "/" } },
   }, "en");
 }
 
 export default function HomePage() {
   const destinations = getAllDestinations();
-  const areas = getAllAreas();
 
   return (
     <div>
       <section className="hero">
-        <h1>Tokyo cafes with <span className="nowrap">Wi-Fi</span> &amp; power outlets</h1>
+        <h1>Cafes with <span className="nowrap">Wi-Fi</span> &amp; power outlets in Japan</h1>
         <p className="lede">
-          Cafes with Wi-Fi and power outlets across all 23 wards. Every listing dated so you
-          know it&apos;s current. Search a station, or find what&apos;s nearest right now.
+          Laptop-friendly cafes in {cityList("en")}. Every listing is dated so you know it&apos;s
+          current. Search a station, or find what&apos;s nearest right now.
         </p>
 
         <HomeSearch destinations={destinations} />
@@ -37,34 +39,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <h2>Browse areas</h2>
-      <div className="card-grid">
-        {areas.map((a) => (
-          <Link prefetch={false} key={a.slug} href={`/${a.city}/${a.slug}`} className="has-cover">
-            <AreaCover slug={a.slug} name={a.name} photo={areaPhotoSrc(a.slug)} />
-            <div className="cover-text">
-              <strong>{a.name}</strong>
-              <div className="muted" style={{ fontSize: ".82rem" }}>Cafes with Wi-Fi &amp; outlets</div>
-            </div>
-          </Link>
-        ))}
-      </div>
-
-      <h2>Popular searches</h2>
-      <div className="card-grid">
-        <Link prefetch={false} href="/tokyo/free-wifi-cafes">
-          <strong>Free Wi-Fi cafes</strong>
-          <div className="muted" style={{ fontSize: ".82rem" }}>Get online without spending much</div>
-        </Link>
-        <Link prefetch={false} href="/tokyo/cafes-with-power-outlets">
-          <strong>Cafes with power outlets</strong>
-          <div className="muted" style={{ fontSize: ".82rem" }}>Keep your laptop and phone charged</div>
-        </Link>
-        <Link prefetch={false} href="/tokyo/cafes-with-wifi-and-power">
-          <strong>Wi-Fi + outlets (work cafes)</strong>
-          <div className="muted" style={{ fontSize: ".82rem" }}>The full setup for a real work session</div>
-        </Link>
-      </div>
+      <CitySections />
 
       <h2>About {SITE.name}</h2>
       <div
@@ -107,7 +82,7 @@ export default function HomePage() {
         </figure>
         <div style={{ flex: 1, minWidth: "260px" }}>
           <p className="about-blurb" style={{ marginTop: 0 }}>
-            An independent guide to working from cafes in Tokyo. As a freelance worker in Tokyo, I
+            An independent guide to working from cafes in Japan. As a freelance worker in Tokyo, I
             always found it frustrating to find places to work, so I made this site to help myself and
             anyone with the same problem. Each listing checks three things: is there Wi-Fi, are there
             outlets, and can you use a laptop there. The site also re-checks listings regularly to make

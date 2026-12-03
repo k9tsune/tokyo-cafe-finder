@@ -425,9 +425,10 @@ h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 .2em; font-weight: 700; }
 .muted { color: var(--muted); }
 .about-blurb { color: var(--fg); max-width: 66ch; line-height: 1.65; }
 
+/* No overflow: hidden here: it clipped the search suggestions list at the
+   hero's bottom edge. The rounded background doesn't need it. */
 .hero {
   position: relative;
-  overflow: hidden;
   margin: 8px 0 28px;
   padding: 40px 32px 56px;
   border-radius: calc(var(--radius) + 6px);
@@ -598,6 +599,10 @@ h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 .2em; font-weight: 700; }
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   box-shadow: var(--shadow-lg);
+  /* Long lists scroll inside the box instead of running off the screen. */
+  max-height: min(360px, 60vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 .suggestions li button {
   width: 100%;
@@ -626,6 +631,9 @@ h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 .2em; font-weight: 700; }
   border-radius: var(--radius-pill);
   background: var(--surface-2);
 }
+.suggestions .sugg-name { min-width: 0; overflow-wrap: anywhere; }
+.suggestions .sugg-meta { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.suggestions .sugg-city { font-size: .82rem; font-weight: 600; color: var(--muted); }
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-start; margin-top: 10px; }
 .near-me { display: inline-flex; flex-direction: column; gap: 4px; }
@@ -1031,6 +1039,12 @@ h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 .2em; font-weight: 700; }
   gap: 14px;
   margin: 16px 0;
 }
+/* Homepage: one section per city (components/CitySections.tsx). */
+.city-section { margin-top: 36px; }
+.city-section h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.city-section .city-count { font-size: .9rem; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+.city-section .city-features { margin-top: 4px; }
+.city-section .city-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 4px 0 0; font-weight: 600; }
 .card-grid a {
   display: block;
   background: var(--surface);

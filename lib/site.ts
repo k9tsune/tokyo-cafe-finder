@@ -17,7 +17,7 @@ function canonicalSiteUrl(): string {
 
 export const SITE = {
   name: "WorkingCafes",
-  tagline: "Tokyo cafes with Wi-Fi and power outlets — nearby, checked, and dated. Charge your phone or get work done.",
+  tagline: "Cafes in Japan with Wi-Fi and power outlets — nearby, checked, and dated. Charge your phone or get work done.",
   // Default social-share text for pages that don't set their own. City-neutral,
   // because every page inherits it — including Osaka pages.
   shareDescription: "Cafes with Wi-Fi and power outlets — nearby, checked, and dated. Charge your phone or get work done.",

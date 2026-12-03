@@ -5,8 +5,10 @@
 
 import type { Area, Station, Venue, UtilityFilter } from "./types";
 import type { CitySlug } from "./cities";
-import { DEFAULT_CITY } from "./cities";
+import { DEFAULT_CITY, getCity } from "./cities";
 import { haversineMeters } from "./geo";
+import { stationNameJa } from "./station-ja";
+import { wardNameJa } from "./ward-ja";
 import venuesData from "@/data/seed/venues.json";
 import areasData from "@/data/seed/areas.json";
 import stationsData from "@/data/seed/stations.json";
@@ -195,18 +197,33 @@ export function nearestVenues(
     .slice(0, limit);
 }
 
-export type Destination = { type: "station" | "area"; slug: string; name: string; href: string };
+export type Destination = {
+  type: "city" | "station" | "area";
+  slug: string;
+  name: string;
+  /** Japanese name for the /ja search; falls back to the English name. */
+  nameJa: string;
+  /** The place's city, so Tokyo's Chuo and Osaka's Chuo can be told apart. */
+  city: CitySlug;
+  href: string;
+};
 
 // Full lightweight index handed to the client SearchBar for instant autocomplete
-// (no API round-trip, no cost). Stations first — people search Tokyo by station.
+// (no API round-trip, no cost). Cities first, then stations — people search by
+// station — then areas.
 export function getAllDestinations(): Destination[] {
-  const st: Destination[] = stations.map((s) => ({
-    type: "station", slug: s.slug, name: s.name, href: `/${cityOfArea(s.areaSlug)}/station/${s.slug}`,
-  }));
+  const ct: Destination[] = getPopulatedCities().map((slug) => {
+    const c = getCity(slug)!;
+    return { type: "city", slug, name: c.name, nameJa: c.nameJa, city: slug, href: `/${slug}` };
+  });
+  const st: Destination[] = stations.map((s) => {
+    const city = cityOfArea(s.areaSlug);
+    return { type: "station", slug: s.slug, name: s.name, nameJa: stationNameJa(s.name), city, href: `/${city}/station/${s.slug}` };
+  });
   const ar: Destination[] = areas.map((a) => ({
-    type: "area", slug: a.slug, name: a.name, href: `/${a.city}/${a.slug}`,
+    type: "area", slug: a.slug, name: a.name, nameJa: wardNameJa(a.slug, a.name), city: a.city, href: `/${a.city}/${a.slug}`,
   }));
-  return [...st, ...ar];
+  return [...ct, ...st, ...ar];
 }
 
 // Simple search over stations + areas for the search bar autocomplete.
