@@ -5,7 +5,7 @@
   "description": "English-first finder for Tokyo cafes with Wi-Fi and power outlets.",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/copy-maplibre-worker.mjs && next build",
     "start": "next start",
     "lint": "next lint",
     "collect": "node scripts/collect-overpass.mjs",

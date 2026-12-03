@@ -13,3 +13,6 @@ next-env.d.ts
 *-service-account*.json
 gsc-key*.json
 service-account*.json
+
+# MapLibre tile worker, copied at build time (scripts/copy-maplibre-worker.mjs)
+/public/maplibre/

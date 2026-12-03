@@ -100,6 +100,10 @@ export default function MapView({
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const maplibregl: any = (mod as any).default || mod;
       if (cancelled || !ref.current) return;
+      // Serve MapLibre's tile worker from our own site (copied there at build
+      // time by scripts/copy-maplibre-worker.mjs). Without this, bundling breaks
+      // the worker's own URL and vector maps render blank.
+      maplibregl.setWorkerUrl(`/maplibre/${maplibregl.getVersion()}/maplibre-gl-worker.mjs`);
 
       map = new maplibregl.Map({
         container: ref.current,
