@@ -4,6 +4,7 @@ import FeatureHubPage from "@/components/FeatureHubPage";
 import { getPopulatedCities } from "@/lib/db";
 import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
+import { withSocial } from "@/lib/social";
 
 export const dynamicParams = false;
 
@@ -16,7 +17,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { city: string } }): Metadata {
   const c = getCity(params.city);
   if (!c) return {};
-  return {
+  return withSocial({
   title: `無料Wi-Fiのある${c.nameJa}のカフェ`,
   description: `無料Wi-Fiが使える${c.nameJa}のカフェ。確認日つきで掲載しています。エリアや駅からしぼり込め、電源の有無もわかります。`,
   alternates: {
@@ -28,7 +29,7 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
     },
   },
   openGraph: { locale: "ja_JP", url: `/ja/${c.slug}/free-wifi-cafes` },
-  };
+  }, "ja");
 }
 
 export default function Page({ params }: { params: { city: string } }) {

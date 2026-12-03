@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
+import { withSocial } from "@/lib/social";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "このサイトについて",
   description: `${SITE.name}は、東京でWi-Fiや電源のあるカフェを紹介する個人運営のガイドです。`,
   alternates: { canonical: "/ja/about", languages: { en: "/about", ja: "/ja/about", "x-default": "/about" } },
-};
+}, "ja");
 
 export default function AboutJa() {
   return (
@@ -20,7 +21,7 @@ export default function AboutJa() {
       </p>
       <h2>データと出典</h2>
       <p className="muted">
-        位置情報のベースデータは OpenStreetMap のコントリビューターによるものです（ODbL）。地図と経路は Google マップを利用しています。Wi-Fi・電源・作業のしやすさに関するメモは運営者によるものです。
+        位置情報のベースデータは OpenStreetMap のコントリビューターによるものです（ODbL）。カフェページの地図と経路は Google マップ、ピンの地図は OpenFreeMap を利用しています。Wi-Fi・電源・作業のしやすさに関するメモは運営者によるものです。
       </p>
       <h2>お問い合わせ</h2>
       <p>

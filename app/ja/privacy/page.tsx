@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
+import { withSocial } from "@/lib/social";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "プライバシーポリシー",
   description: `${SITE.name}における、データ・Cookie・位置情報・広告の取り扱いについて。`,
   alternates: { canonical: "/ja/privacy", languages: { en: "/privacy", ja: "/ja/privacy", "x-default": "/privacy" } },
-};
+}, "ja");
 
 const UPDATED = "2026年8月2日";
 

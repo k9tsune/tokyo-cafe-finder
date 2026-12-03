@@ -4,6 +4,7 @@ import FeatureHubPage from "@/components/FeatureHubPage";
 import { getPopulatedCities } from "@/lib/db";
 import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
+import { withSocial } from "@/lib/social";
 
 export const dynamicParams = false;
 
@@ -16,11 +17,11 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { city: string } }): Metadata {
   const c = getCity(params.city);
   if (!c) return {};
-  return {
+  return withSocial({
   title: `${c.name} cafes with Wi-Fi and power outlets (work cafes)`,
   description: `The best ${c.name} cafes for working on a laptop: both free Wi-Fi and power outlets, checked and dated. Filter by area or station.`,
   alternates: { canonical: `/${c.slug}/cafes-with-wifi-and-power` },
-  };
+  }, "en");
 }
 
 export default function Page({ params }: { params: { city: string } }) {

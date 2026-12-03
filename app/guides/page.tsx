@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { GUIDES } from "@/lib/guides";
+import { withSocial } from "@/lib/social";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Guides — working from cafes in Tokyo",
   description:
     "Practical guides for working from Tokyo cafes: the best neighbourhoods, how to find power outlets, and cafe etiquette in Japan.",
   alternates: { canonical: "/guides", languages: { en: "/guides", ja: "/ja/guides", "x-default": "/guides" } },
-};
+}, "en");
 
 export default function GuidesIndex() {
   return (

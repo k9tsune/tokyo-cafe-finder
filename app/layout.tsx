@@ -31,7 +31,8 @@ export const metadata: Metadata = {
     type: "website",
     title: `${SITE.name} — Cafes with Wi-Fi & Power Outlets`,
     description: SITE.shareDescription,
-    url: SITE.url,
+    // No `url` here on purpose: a page without its own og:url would otherwise
+    // claim to BE the homepage. Every real page sets its own via withSocial().
     images: [{ url: "/og.png", width: 1200, height: 630, alt: `${SITE.name} — cafes with Wi-Fi & power outlets` }],
   },
   twitter: {
@@ -44,8 +45,9 @@ export const metadata: Metadata = {
   icons: { icon: "/favicon.svg", apple: "/favicon.svg" },
 };
 
-// Footer links to each city hub. Only populated cities, so a city that is in the
-// registry but has no data yet never gets a link to a page that doesn't exist.
+// Header + footer links to each city hub. Only populated cities, so a city that
+// is in the registry but has no data yet never gets a link to a page that
+// doesn't exist — and a newly launched city appears in the menu automatically.
 const footerCities = getPopulatedCities().map((slug) => {
   const c = getCity(slug)!;
   return { slug: c.slug, name: c.name, nameJa: c.nameJa };
@@ -69,7 +71,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               header height so the tallest towers are never cut; recolours via a
               masked coral gradient. Purely decorative. */}
           <div className="header-skyline" aria-hidden="true" />
-          <HeaderInner />
+          <HeaderInner cities={footerCities} />
         </header>
         <main className="container">{children}</main>
         <ExploreMap />

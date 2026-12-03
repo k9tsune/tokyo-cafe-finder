@@ -45,7 +45,7 @@ owed. Reviewed during the pre-growth audit (Aug 2026).
   `Referrer-Policy`, `Strict-Transport-Security`; `X-Powered-By` removed.
 - JSON-LD output (`lib/schema-org.tsx`) is escaped — auto-published cafe prose is
   treated as untrusted.
-- Maps use free/keyless services (Maps Embed API + CARTO tiles) — no metered map cost.
+- Maps use free services with no metered cost: Google Maps Embed API (single-cafe map, free and unlimited) and OpenFreeMap vector tiles (pin maps, no key, no view limit; standard OSM tiles as a backup if it can't load). Do not switch the pin maps to the Maps JavaScript API — it is billed per map load.
 
 ## TODO — before turning Google Places back on
 

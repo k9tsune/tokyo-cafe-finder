@@ -4,6 +4,7 @@ import FeatureHubPage from "@/components/FeatureHubPage";
 import { getPopulatedCities, getVenuesByCity, sortForWork } from "@/lib/db";
 import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
+import { withSocial } from "@/lib/social";
 
 export const dynamicParams = false;
 
@@ -16,12 +17,12 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { city: string } }): Metadata {
   const c = getCity(params.city);
   if (!c) return {};
-  return {
+  return withSocial({
   title: `Open late & 24-hour cafes in ${c.name} (Wi-Fi + power)`,
   description:
     `Stranded in ${c.name} at night? Places open late or 24 hours with Wi-Fi and power outlets, including manga/internet cafes, family restaurants and 24-hour spots. Checked and dated.`,
   alternates: { canonical: `/${c.slug}/open-late-cafes` },
-  };
+  }, "en");
 }
 
 export default function Page({ params }: { params: { city: string } }) {

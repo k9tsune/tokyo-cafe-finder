@@ -206,7 +206,9 @@ img, iframe { max-width: 100%; }
   position: sticky;
   top: 0;
   z-index: 50;
-  overflow: hidden;                 /* clip the decorative skyline to the bar */
+  /* Visible so the city dropdowns can hang below the bar. The skyline needs no
+     clipping: it is an inset:0 masked layer, so it never paints outside the bar. */
+  overflow: visible;
   /* Keep near the original height so the masked skyline shows at its original
      scale/detail (the skyline is sized to the header height, so a taller bar
      zooms it in and crops the side buildings). */
@@ -255,7 +257,7 @@ img, iframe { max-width: 100%; }
   font-family: var(--font-brand);
   font-weight: 800;
   line-height: 1;
-  font-size: clamp(1.95rem, 1.2rem + 2.7vw, 2.45rem);
+  font-size: clamp(2.15rem, 1.3rem + 3vw, 2.75rem);
   letter-spacing: 0.2px;
 }
 /* Cup sized to the wordmark's cap height and nudged so its top/bottom match the "W". */
@@ -291,8 +293,8 @@ img, iframe { max-width: 100%; }
   color: var(--cta-fg);
   border-color: var(--accent);
 }
-/* Nav groups: primary (Tokyo Map + Tokyo Areas) never splits; secondary
-   (Guides + language + theme) wraps below as a unit when space is tight. */
+/* Nav groups: primary (one pill per city) never splits; secondary
+   (Map + Guides + language) wraps below as a unit when space is tight. */
 .site-header .nav-primary,
 .site-header .nav-secondary {
   display: inline-flex;
@@ -300,19 +302,77 @@ img, iframe { max-width: 100%; }
   gap: 8px;
   flex-wrap: nowrap;
 }
+/* City dropdowns: a native <details>. The <summary> looks like the other pills
+   (with a small caret); the menu (Areas, Map) hangs below it as stacked pills. */
+.site-header .nav-city { position: relative; }
+.site-header .nav-city > summary {
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: var(--fg);
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+  transition: background .15s ease, color .15s ease, border-color .15s ease;
+}
+.site-header .nav-city > summary::-webkit-details-marker { display: none; }
+.site-header .nav-city > summary:hover,
+.site-header .nav-city[open] > summary {
+  background: var(--accent);
+  color: var(--cta-fg);
+  border-color: var(--accent);
+}
+.site-header .nav-city > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.site-header .nav-caret {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid currentColor;
+  transition: transform .15s ease;
+}
+.site-header .nav-city[open] .nav-caret { transform: rotate(180deg); }
+.site-header .nav-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .16);
+  z-index: 60;
+}
+.site-header .nav-menu a { text-align: center; white-space: nowrap; }
 
 /* Phone header: brand on its own row, nav pills wrapping into rows underneath so
    they never overlap the logo. The nav groups (see .nav-primary/.nav-secondary)
-   keep Tokyo Map + Tokyo Areas together and wrap the rest below. The header grows
+   keep the city pills together and put Map / Guides / language below. The header grows
    to fit the rows; the skyline still fills it behind. */
-@media (max-width: 620px) {
+/* Up to 880px: below that the brand + city dropdowns + Guides + language +
+   theme no longer fit on one line, and wrapping inside the fixed-height bar
+   would spill pills outside it — so tablets use the stacked layout too. */
+@media (max-width: 880px) {
   .site-header { height: auto; }
   .site-header-inner {
     flex-wrap: wrap;
     gap: 8px 12px;
     padding: 14px 16px;
   }
-  .site-header .brand { font-size: 1.95rem; order: 1; }
+  .site-header .brand { font-size: clamp(2.15rem, 1.6rem + 2vw, 2.5rem); order: 1; }
   /* Theme toggle rides on the title row, hard right; nav pills wrap below. */
   .site-header .theme-toggle { order: 2; }
   .site-header nav {
@@ -324,18 +384,21 @@ img, iframe { max-width: 100%; }
     gap: 8px;
     padding: 4px 0 2px;
   }
-  /* Four link pills as a centered 2×2 grid — every pill is exactly the same
-     width (equal grid columns), independent of label length. */
+  /* One centred row per group: city pills, then Map / Guides / language. Pills
+     in a row share the width equally (equal grid columns), whatever the label
+     length, and both rows have the same total width so they line up. */
   .site-header nav .nav-primary,
   .site-header nav .nav-secondary {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
     gap: 8px;
     width: 100%;
-    max-width: 272px;
+    max-width: 300px;
     margin: 0 auto;
   }
   .site-header nav a { padding: 9px 12px; white-space: nowrap; text-align: center; min-width: 0; }
+  .site-header .nav-city > summary { display: flex; width: 100%; padding: 9px 12px; }
 }
 
 h1 {

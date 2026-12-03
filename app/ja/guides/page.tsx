@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { GUIDES_JA } from "@/lib/guides-ja";
 import { t } from "@/lib/i18n";
+import { withSocial } from "@/lib/social";
 
 const d = t("ja");
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: d.page.guides.metaTitle,
   description: d.page.guides.metaDescription,
   alternates: {
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
     languages: { en: "/guides", ja: "/ja/guides", "x-default": "/guides" },
   },
   openGraph: { title: d.page.guides.metaTitle, description: d.page.guides.metaDescription, locale: "ja_JP", url: "/ja/guides" },
-};
+}, "ja");
 
 export default function GuidesIndexJa() {
   return (

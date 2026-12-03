@@ -9,6 +9,7 @@ import { getCity } from "@/lib/cities";
 import { areaPhotoSrc, areaPhotoMeta } from "@/lib/media";
 import { areaListJsonLd, breadcrumbJsonLd, faqJsonLd, JsonLd } from "@/lib/schema-org";
 import { counts, checkedLabel, FEATURES, FEATURE_META, filterByFeature, MIN_FEATURE_VENUES } from "@/lib/seo";
+import { withSocial } from "@/lib/social";
 
 export const dynamicParams = false;
 
@@ -25,14 +26,14 @@ export function generateMetadata({ params }: { params: { city: string; area: str
   const venues = getVenuesByArea(area.slug);
   const c = counts(venues);
   const checked = checkedLabel(venues, "en");
-  return {
+  return withSocial({
     title: `${c.total} laptop-friendly cafes in ${area.name}, ${cty.name}`,
     description: `${c.total} laptop-friendly cafes in ${area.name} — ${c.wifi} with Wi-Fi, ${c.power} with outlets, ${c.both} with both${c.late ? `, ${c.late} open late` : ""}. Filter by station or amenity.${checked ? ` Checked ${checked}.` : ""}`,
     alternates: {
       canonical: `/${cty.slug}/${area.slug}`,
       languages: { en: `/${cty.slug}/${area.slug}`, ja: `/ja/${cty.slug}/${area.slug}`, "x-default": `/${cty.slug}/${area.slug}` },
     },
-  };
+  }, "en");
 }
 
 export default function AreaPage({ params }: { params: { city: string; area: string } }) {

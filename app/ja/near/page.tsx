@@ -5,9 +5,10 @@ import SearchBar from "@/components/SearchBar";
 import { formatDistance } from "@/lib/geo";
 import { assignCovers } from "@/lib/cafe-image";
 import { nearestVenues, getAllDestinations } from "@/lib/db";
+import { withSocial } from "@/lib/social";
 
 // Personalized results — not an SEO target, so noindex.
-export const metadata: Metadata = { robots: { index: false, follow: true } };
+export const metadata: Metadata = withSocial({ robots: { index: false, follow: true } }, "ja");
 
 export default function NearPageJa({
   searchParams,
