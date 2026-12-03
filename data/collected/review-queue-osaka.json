@@ -1,0 +1,137 @@
+[
+  {
+    "name": "Sakimoto Bakery Cafe Osaka Shogo Honten",
+    "nameJa": "嵜本 ベーカリーカフェ 大阪初號本店",
+    "areaSlug": "naniwa",
+    "ward": "Naniwa",
+    "nearestStation": "Namba",
+    "address": "2-3-18 Nambanaka, Naniwa-ku, Osaka (嵜本ベーカリー2F / 大阪府大阪市浪速区難波中2-3-18)",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "businessHours": "11:00-19:00",
+    "priceBand": "¥¥",
+    "description": "Upstairs cafe over a well-known shokupan bakery, where the face-to-face counter row is the seating with power; Wi-Fi could not be confirmed.",
+    "confidence": "low",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://delicious-experience.info/nanba-powercafe/"
+    ]
+  },
+  {
+    "name": "McDonald's JR Namba Station-mae (OCAT)",
+    "nameJa": "マクドナルド JR難波駅前店",
+    "areaSlug": "naniwa",
+    "ward": "Naniwa",
+    "nearestStation": "Namba",
+    "address": "1-4-1 Minatomachi B1, Naniwa-ku, Osaka (OCAT / 〒556-0017 大阪府大阪市浪速区湊町1-4-1 B1)",
+    "hasWifi": true,
+    "wifiType": "free",
+    "businessHours": "06:30-23:00 per the official hours table (the same page's service tags also claim 24-hour operation — contradictory, confirm locally)",
+    "priceBand": "¥",
+    "description": "Basement branch inside the OCAT bus terminal complex at JR Namba, useful mainly for its 6:30 opening and free Wi-Fi before an early departure; outlets are not advertised.",
+    "confidence": "low",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://map.mcdonalds.co.jp/map/27146",
+      "https://www.bushikaku.net/article/6689/"
+    ]
+  },
+  {
+    "name": "Tully's Coffee Yamada Denki Namba",
+    "nameJa": "タリーズコーヒー ヤマダ電機なんば店",
+    "areaSlug": "naniwa",
+    "ward": "Naniwa",
+    "nearestStation": "Namba",
+    "address": "2-11-35 Nambanaka 2F, Naniwa-ku, Osaka (〒556-0011 大阪府大阪市浪速区難波中2-11-35 2F)",
+    "hasWifi": true,
+    "wifiType": "free",
+    "businessHours": "10:00-21:00 daily (LO 15 min before close)",
+    "priceBand": "¥",
+    "description": "Second-floor Tully's inside the LABI1 electronics store, non-smoking with free chain Wi-Fi and a ChargeSpot rental locker; seat outlets are not listed, so plan to run on battery.",
+    "confidence": "low",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://shop.tullys.co.jp/detail/1680338",
+      "https://delicious-experience.info/nanba-powercafe/"
+    ]
+  },
+  {
+    "name": "Starbucks Coffee Namba Parks 6F",
+    "nameJa": "スターバックス コーヒー なんばパークス6階店",
+    "areaSlug": "naniwa",
+    "ward": "Naniwa",
+    "nearestStation": "Namba",
+    "address": "2-10-70 Nambanaka, Naniwa-ku, Osaka (なんばパークス6階 / 〒556-0011 大阪府大阪市浪速区難波中2-10-70)",
+    "hasWifi": true,
+    "wifiType": "free",
+    "businessHours": "10:00-22:30; irregular closing days",
+    "priceBand": "¥¥",
+    "description": "The upper-floor Starbucks in Namba Parks, open until 22:30 with the usual free chain Wi-Fi; unlike the second-floor store, no source confirms power at the seats.",
+    "confidence": "low",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://store.starbucks.co.jp/detail-4570/"
+    ]
+  },
+  {
+    "name": "Saint Marc Cafe Osaka Nipponbashi 4-chome",
+    "nameJa": "サンマルクカフェ 大阪日本橋四丁目店",
+    "areaSlug": "naniwa",
+    "ward": "Naniwa",
+    "nearestStation": "Ebisucho",
+    "address": "4-8-12 Nipponbashi, Naniwa-ku, Osaka (大阪府大阪市浪速区日本橋4-8-12)",
+    "hasWifi": true,
+    "wifiType": "free",
+    "businessHours": "08:00-20:00",
+    "priceBand": "¥",
+    "description": "All-non-smoking branch of the chocolate-croissant chain on the southern stretch of Den Den Town, with an 8am opening and official Wi-Fi; outlets are not on its equipment list.",
+    "confidence": "low",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://www.saint-marc-hd.com/saintmarccafe/shop/503/"
+    ]
+  },
+  {
+    "name": "KROOME COFFEE",
+    "nameJa": "KROOME COFFEE",
+    "areaSlug": "naniwa",
+    "ward": "Naniwa",
+    "nearestStation": "Sakuragawa",
+    "address": "2-4-15 Saiwaicho, Naniwa-ku, Osaka (クロメビル2F / 大阪府大阪市浪速区幸町2丁目4-15 クロメビル2F)",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "08:00-22:00 (LO 21:30); Wed closes 18:30; closed Mondays (Tuesday if Monday is a holiday)",
+    "priceBand": "¥¥",
+    "description": "Quiet first-floor-up coffee shop in the western half of the ward near Sakuragawa, open to 22:00 and listed under a charging-and-Wi-Fi heading, though the write-up gives no detail on how many seats have sockets.",
+    "confidence": "low",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
+    ]
+  },
+  {
+    "name": "ESTACION CAFE time",
+    "nameJa": "エスタシオン カフェ タイム",
+    "areaSlug": "yodogawa",
+    "ward": "Yodogawa",
+    "nearestStation": "Shin-Osaka",
+    "walkMinutes": 2,
+    "address": "5-16-1 Nishinakajima, Yodogawa-ku, Osaka (JR Shin-Osaka Station 3F, in front of the shinkansen central gate)",
+    "hasWifi": true,
+    "wifiType": "free",
+    "laptopFriendly": true,
+    "businessHours": "7:00-22:00",
+    "priceBand": "¥",
+    "description": "Third-floor station cafe right at the shinkansen central gate with free Wi-Fi and plenty of tables, best treated as a Wi-Fi-and-coffee stop since its outlet situation is unclear.",
+    "confidence": "low",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://www.bthacks.com/10867/",
+      "https://asakatsu-shiyo.com/shin_osaka/",
+      "https://www.mapple.net/original/365102/"
+    ]
+  }
+]

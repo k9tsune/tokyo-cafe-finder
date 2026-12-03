@@ -93,7 +93,7 @@ export default function CafePage({ params }: { params: { slug: string } }) {
         ...(area ? [{ name: area.name, url: `/${cty.slug}/${area.slug}` }] : []),
         { name: v.name, url: `/cafe/${v.slug}` },
       ])} />
-      <JsonLd data={cafeJsonLd(v)} />
+      <JsonLd data={cafeJsonLd(v, cty.name)} />
       <JsonLd data={faq} />
 
       <p className="breadcrumb">
@@ -224,7 +224,7 @@ export default function CafePage({ params }: { params: { slug: string } }) {
 
       <CafeInstagram v={v} />
 
-      <CafeMap v={v} />
+      <CafeMap v={v} city={cty.name} />
 
       <section className="faq">
         <h2>Frequently asked questions</h2>

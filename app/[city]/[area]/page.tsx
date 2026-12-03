@@ -68,13 +68,13 @@ export default function AreaPage({ params }: { params: { city: string; area: str
         { name: cty.name, url: `/${cty.slug}` },
         { name: area.name, url: `/${cty.slug}/${area.slug}` },
       ])} />
-      <JsonLd data={areaListJsonLd(area, venues)} />
+      <JsonLd data={areaListJsonLd(area, venues, cty.name)} />
       <JsonLd data={faqJsonLd(faq)} />
 
       <p className="breadcrumb"><Link href="/">Home</Link> / <Link href={`/${cty.slug}`}>{cty.name}</Link> / {area.name}</p>
       {(areaPhotoSrc(area.slug) || area.photoRef) && (
         <>
-          <AreaCover slug={area.slug} name={area.name} photo={areaPhotoSrc(area.slug)} photoRef={area.photoRef} banner />
+          <AreaCover slug={area.slug} name={area.name} photo={areaPhotoSrc(area.slug)} photoRef={area.photoRef} city={cty.name} banner />
           {(() => {
             const m = areaPhotoMeta(area.slug);
             if (m) return <p className="page-photo-credit">Photo: {m.title} by {m.author}, {m.license}</p>;

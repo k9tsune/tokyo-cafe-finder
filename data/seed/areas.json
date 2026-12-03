@@ -182,5 +182,53 @@
     "introText": "Edogawa spans Nishi-Kasai, Kasai, Koiwa and Hirai — an easygoing eastern ward where mall and station Doutor/Tully's branches are the main work options. Filter for Wi-Fi, outlets, or both.",
     "lat": 35.7067,
     "lng": 139.8683
+  },
+  {
+    "slug": "kita-osaka",
+    "name": "Kita",
+    "city": "osaka",
+    "introText": "Kita ward is Umeda — Osaka's main station district, and the densest place in the city to find a cafe with an outlet. Chains stack up inside the station buildings and the Osaka Ekimae basements, while Nakazakicho and Temma just north are quieter and more independent. Outlets are the variable rather than Wi-Fi, so filter below for the combination you need.",
+    "lat": 34.7055,
+    "lng": 135.502
+  },
+  {
+    "slug": "chuo-osaka",
+    "name": "Chuo",
+    "city": "osaka",
+    "introText": "Chuo ward runs from the Kitahama and Yodoyabashi office blocks down through Honmachi to the Shinsaibashi shopping streets. Weekday business cafes here are reliable for both Wi-Fi and outlets, and several branches publish their facilities per store. Filter for Wi-Fi, outlets, or both.",
+    "lat": 34.68,
+    "lng": 135.508
+  },
+  {
+    "slug": "nishi",
+    "name": "Nishi",
+    "city": "osaka",
+    "introText": "Nishi ward covers Horie and the streets around Utsubo Park — smaller, more design-led and more independent than the big hubs. Coverage here is thinner than Umeda or Namba, which is honest rather than a gap: fewer cafes in this ward publish their Wi-Fi and outlet details. Filter for Wi-Fi, outlets, or both.",
+    "lat": 34.676,
+    "lng": 135.49
+  },
+  {
+    "slug": "naniwa",
+    "name": "Naniwa",
+    "city": "osaka",
+    "introText": "Naniwa ward is Namba and Nipponbashi — busy, late-opening and well supplied with 24-hour options, including manga kissa with private booths. Namba Parks and the station arches hold most of the laptop-friendly chains. Filter for Wi-Fi, outlets, or both.",
+    "lat": 34.658,
+    "lng": 135.498
+  },
+  {
+    "slug": "tennoji",
+    "name": "Tennoji",
+    "city": "osaka",
+    "introText": "Tennoji ward centres on the Tennoji and Osaka-Abenobashi station complex, including the cafes inside Abeno Harukas and the Mio and Hoop buildings — a few of which sit just over the line in Abeno ward, and each listing shows its real address. Uehommachi and Tamatsukuri add a quieter handful. Filter for Wi-Fi, outlets, or both.",
+    "lat": 34.653,
+    "lng": 135.518
+  },
+  {
+    "slug": "yodogawa",
+    "name": "Yodogawa",
+    "city": "osaka",
+    "introText": "Yodogawa ward is Shin-Osaka — the shinkansen hub, where business-traveller cafes cluster inside and around the station buildings — plus local Juso and Nishinakajima-Minamigata. Good odds of an outlet near the platforms. Filter for Wi-Fi, outlets, or both.",
+    "lat": 34.727,
+    "lng": 135.488
   }
 ]

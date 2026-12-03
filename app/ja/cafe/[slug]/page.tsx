@@ -134,7 +134,7 @@ export default function CafePageJa({ params }: { params: { slug: string } }) {
         ...(area ? [{ name: areaName, url: `/ja/${cty.slug}/${area.slug}` }] : []),
         { name, url: `/ja/cafe/${v.slug}` },
       ])} />
-      <JsonLd data={cafeJsonLd(v)} />
+      <JsonLd data={cafeJsonLd(v, cty.name)} />
       <JsonLd data={faqJsonLd(faq)} />
 
       <p className="breadcrumb">
@@ -270,7 +270,7 @@ export default function CafePageJa({ params }: { params: { slug: string } }) {
 
       <CafeInstagram v={v} locale="ja" />
 
-      <CafeMap v={v} locale="ja" />
+      <CafeMap v={v} locale="ja" city={cty.name} />
 
       <section className="faq">
         <h2>{d.page.guides.faqHeading}</h2>

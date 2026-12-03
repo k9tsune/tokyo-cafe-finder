@@ -20,12 +20,14 @@ export default function AreaCover({
   photo,
   photoRef,
   name,
+  city = "Tokyo",
   banner = false,
 }: {
   slug: string;
   photo?: string;
   photoRef?: string; // Google Places photo resource name (fallback when no curated photo)
   name?: string;
+  city?: string;     // the area's own city, for the alt text
   banner?: boolean;  // wide, short page-header variant
 }) {
   const wrapClass = `area-cover${banner ? " area-cover-banner" : ""}`;
@@ -36,7 +38,7 @@ export default function AreaCover({
     return (
       <div className={wrapClass}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} alt={name ? `${name}, Tokyo` : ""} loading="lazy" className="area-cover-img" />
+        <img src={src} alt={name ? `${name}, ${city}` : ""} loading="lazy" className="area-cover-img" />
       </div>
     );
   }

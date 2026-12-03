@@ -5,6 +5,8 @@ import HeaderInner from "@/components/HeaderInner";
 import SiteFooter from "@/components/SiteFooter";
 import ExploreMap from "@/components/ExploreMap";
 import { SITE } from "@/lib/site";
+import { getPopulatedCities } from "@/lib/db";
+import { getCity } from "@/lib/cities";
 import "./globals.css";
 // Self-hosted (no external request): Baloo 2 for the wordmark, Rubik for the UI.
 import "@fontsource-variable/baloo-2";
@@ -28,19 +30,26 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     type: "website",
     title: `${SITE.name} — Cafes with Wi-Fi & Power Outlets`,
-    description: SITE.tagline,
+    description: SITE.shareDescription,
     url: SITE.url,
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: `${SITE.name} — Tokyo cafes with Wi-Fi & power outlets` }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: `${SITE.name} — cafes with Wi-Fi & power outlets` }],
   },
   twitter: {
     card: "summary_large_image",
     title: `${SITE.name} — Cafes with Wi-Fi & Power Outlets`,
-    description: SITE.tagline,
+    description: SITE.shareDescription,
     images: ["/og.png"],
   },
   robots: { index: true, follow: true },
   icons: { icon: "/favicon.svg", apple: "/favicon.svg" },
 };
+
+// Footer links to each city hub. Only populated cities, so a city that is in the
+// registry but has no data yet never gets a link to a page that doesn't exist.
+const footerCities = getPopulatedCities().map((slug) => {
+  const c = getCity(slug)!;
+  return { slug: c.slug, name: c.name, nameJa: c.nameJa };
+});
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   // The header skyline is applied as a CSS mask, so the browser would otherwise
@@ -64,7 +73,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </header>
         <main className="container">{children}</main>
         <ExploreMap />
-        <SiteFooter />
+        <SiteFooter cities={footerCities} />
         {CF_BEACON_TOKEN && process.env.NODE_ENV === "production" && (
           <Script
             src="https://static.cloudflareinsights.com/beacon.min.js"

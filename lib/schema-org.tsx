@@ -4,7 +4,7 @@
 import type { Venue, Area, Station } from "./types";
 import { SITE } from "./site";
 
-export function cafeJsonLd(v: Venue) {
+export function cafeJsonLd(v: Venue, city = "Tokyo") {
   const amenities = [
     { "@type": "LocationFeatureSpecification", name: "Wi-Fi", value: v.hasWifi },
     { "@type": "LocationFeatureSpecification", name: "Power outlets", value: v.hasPower },
@@ -14,7 +14,7 @@ export function cafeJsonLd(v: Venue) {
     "@type": "CafeOrCoffeeShop",
     name: v.name,
     description: v.description,
-    address: { "@type": "PostalAddress", streetAddress: v.address, addressLocality: "Tokyo", addressCountry: "JP" },
+    address: { "@type": "PostalAddress", streetAddress: v.address, addressLocality: city, addressCountry: "JP" },
     ...(typeof v.lat === "number" && typeof v.lng === "number"
       ? { geo: { "@type": "GeoCoordinates", latitude: v.lat, longitude: v.lng } }
       : {}),
@@ -65,11 +65,11 @@ export function faqJsonLd(qa: { q: string; a: string }[]) {
   };
 }
 
-export function areaListJsonLd(area: Area, venues: Venue[]) {
+export function areaListJsonLd(area: Area, venues: Venue[], city = "Tokyo") {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: `Cafes with Wi-Fi & power outlets in ${area.name}, Tokyo`,
+    name: `Cafes with Wi-Fi & power outlets in ${area.name}, ${city}`,
     itemListElement: venues.map((v, i) => ({
       "@type": "ListItem",
       position: i + 1,

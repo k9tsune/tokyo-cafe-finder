@@ -57,8 +57,14 @@ async function main() {
       let shops = [];
       if (typeof v.lat === "number" && typeof v.lng === "number") {
         shops = await search({ keyword: q, lat: String(v.lat), lng: String(v.lng), range: "4" });
+        // Widen to HotPepper's largest radius (3 km), but never search the
+        // whole country: with more than one city, a nationwide name match can
+        // attach another city's same-named shop (e.g. a Tokyo branch's photo
+        // on an Osaka cafe).
+        if (!shops.length) shops = await search({ keyword: q, lat: String(v.lat), lng: String(v.lng), range: "5" });
+      } else {
+        shops = await search({ keyword: q });
       }
-      if (!shops.length) shops = await search({ keyword: q });
       const s = pickMatch(shops, q);
       if (!s || !s.photo?.pc?.l) {
         cache[v.slug] = null; none++;

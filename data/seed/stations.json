@@ -1540,6 +1540,328 @@
     "lng": 139.628603
   },
   {
+    "slug": "honmachi-station",
+    "name": "Honmachi Station",
+    "lineNames": [
+      "Midosuji",
+      "Chuo",
+      "Yotsubashi"
+    ],
+    "areaSlug": "chuo-osaka",
+    "lat": 34.6829,
+    "lng": 135.4998
+  },
+  {
+    "slug": "sakaisuji-honmachi-station",
+    "name": "Sakaisuji-Honmachi Station",
+    "lineNames": [
+      "Sakaisuji",
+      "Chuo"
+    ],
+    "areaSlug": "chuo-osaka",
+    "lat": 34.6829,
+    "lng": 135.5066
+  },
+  {
+    "slug": "shinsaibashi-station",
+    "name": "Shinsaibashi Station",
+    "lineNames": [
+      "Midosuji",
+      "Nagahori Tsurumi-ryokuchi"
+    ],
+    "areaSlug": "chuo-osaka",
+    "lat": 34.6738,
+    "lng": 135.5008
+  },
+  {
+    "slug": "namba-station",
+    "name": "Namba Station",
+    "lineNames": [
+      "Midosuji",
+      "Yotsubashi",
+      "Sennichimae",
+      "Nankai",
+      "Kintetsu"
+    ],
+    "areaSlug": "naniwa",
+    "lat": 34.6657,
+    "lng": 135.5016
+  },
+  {
+    "slug": "yodoyabashi-station",
+    "name": "Yodoyabashi Station",
+    "lineNames": [
+      "Midosuji",
+      "Keihan"
+    ],
+    "areaSlug": "chuo-osaka",
+    "lat": 34.6927,
+    "lng": 135.5013
+  },
+  {
+    "slug": "kitahama-station",
+    "name": "Kitahama Station",
+    "lineNames": [
+      "Sakaisuji",
+      "Keihan"
+    ],
+    "areaSlug": "chuo-osaka",
+    "lat": 34.6918,
+    "lng": 135.5065
+  },
+  {
+    "slug": "tanimachi-4-chome-station",
+    "name": "Tanimachi 4-chome Station",
+    "lineNames": [
+      "Tanimachi",
+      "Chuo"
+    ],
+    "areaSlug": "chuo-osaka",
+    "lat": 34.6826,
+    "lng": 135.5147
+  },
+  {
+    "slug": "tenmabashi-station",
+    "name": "Tenmabashi Station",
+    "lineNames": [
+      "Tanimachi",
+      "Keihan"
+    ],
+    "areaSlug": "chuo-osaka",
+    "lat": 34.6878,
+    "lng": 135.5157
+  },
+  {
+    "slug": "tanimachi-9-chome-station",
+    "name": "Tanimachi 9-chome Station",
+    "lineNames": [
+      "Tanimachi",
+      "Sennichimae",
+      "Kintetsu"
+    ],
+    "areaSlug": "chuo-osaka",
+    "lat": 34.6657,
+    "lng": 135.5168
+  },
+  {
+    "slug": "tamatsukuri-station",
+    "name": "Tamatsukuri Station",
+    "lineNames": [
+      "JR Osaka Loop",
+      "Nagahori Tsurumi-ryokuchi"
+    ],
+    "areaSlug": "chuo-osaka",
+    "lat": 34.6766,
+    "lng": 135.5302
+  },
+  {
+    "slug": "umeda-station",
+    "name": "Umeda Station",
+    "lineNames": [
+      "JR Osaka",
+      "Midosuji",
+      "Hankyu",
+      "Hanshin"
+    ],
+    "areaSlug": "kita-osaka",
+    "lat": 34.7025,
+    "lng": 135.4959
+  },
+  {
+    "slug": "higashi-umeda-station",
+    "name": "Higashi-Umeda Station",
+    "lineNames": [
+      "Tanimachi"
+    ],
+    "areaSlug": "kita-osaka",
+    "lat": 34.7016,
+    "lng": 135.501
+  },
+  {
+    "slug": "temma-station",
+    "name": "Temma Station",
+    "lineNames": [
+      "JR Osaka Loop"
+    ],
+    "areaSlug": "kita-osaka",
+    "lat": 34.7025,
+    "lng": 135.5122
+  },
+  {
+    "slug": "minami-morimachi-station",
+    "name": "Minami-morimachi Station",
+    "lineNames": [
+      "Tanimachi",
+      "Sakaisuji"
+    ],
+    "areaSlug": "kita-osaka",
+    "lat": 34.6964,
+    "lng": 135.5106
+  },
+  {
+    "slug": "nakazakicho-station",
+    "name": "Nakazakicho Station",
+    "lineNames": [
+      "Tanimachi"
+    ],
+    "areaSlug": "kita-osaka",
+    "lat": 34.7074,
+    "lng": 135.5063
+  },
+  {
+    "slug": "nishi-umeda-station",
+    "name": "Nishi-Umeda Station",
+    "lineNames": [
+      "Yotsubashi"
+    ],
+    "areaSlug": "kita-osaka",
+    "lat": 34.6998,
+    "lng": 135.4936
+  },
+  {
+    "slug": "imamiya-ebisu-station",
+    "name": "Imamiya-Ebisu Station",
+    "lineNames": [
+      "Nankai"
+    ],
+    "areaSlug": "naniwa",
+    "lat": 34.6568,
+    "lng": 135.5003
+  },
+  {
+    "slug": "daikokucho-station",
+    "name": "Daikokucho Station",
+    "lineNames": [
+      "Midosuji",
+      "Yotsubashi"
+    ],
+    "areaSlug": "naniwa",
+    "lat": 34.6539,
+    "lng": 135.4965
+  },
+  {
+    "slug": "nipponbashi-station",
+    "name": "Nipponbashi Station",
+    "lineNames": [
+      "Sennichimae",
+      "Sakaisuji",
+      "Kintetsu"
+    ],
+    "areaSlug": "naniwa",
+    "lat": 34.665,
+    "lng": 135.5064
+  },
+  {
+    "slug": "yotsubashi-station",
+    "name": "Yotsubashi Station",
+    "lineNames": [
+      "Yotsubashi"
+    ],
+    "areaSlug": "nishi",
+    "lat": 34.6739,
+    "lng": 135.4975
+  },
+  {
+    "slug": "sakuragawa-station",
+    "name": "Sakuragawa Station",
+    "lineNames": [
+      "Sennichimae",
+      "Hanshin Namba"
+    ],
+    "areaSlug": "naniwa",
+    "lat": 34.6676,
+    "lng": 135.4927
+  },
+  {
+    "slug": "nishi-ohashi-station",
+    "name": "Nishi-Ohashi Station",
+    "lineNames": [
+      "Nagahori Tsurumi-ryokuchi"
+    ],
+    "areaSlug": "nishi",
+    "lat": 34.6723,
+    "lng": 135.4947
+  },
+  {
+    "slug": "nishi-nagahori-station",
+    "name": "Nishi-Nagahori Station",
+    "lineNames": [
+      "Sennichimae",
+      "Nagahori Tsurumi-ryokuchi"
+    ],
+    "areaSlug": "nishi",
+    "lat": 34.6766,
+    "lng": 135.4929
+  },
+  {
+    "slug": "tennoji-station",
+    "name": "Tennoji Station",
+    "lineNames": [
+      "JR Osaka Loop",
+      "Midosuji",
+      "Tanimachi"
+    ],
+    "areaSlug": "tennoji",
+    "lat": 34.6464,
+    "lng": 135.5135
+  },
+  {
+    "slug": "osaka-abenobashi-station",
+    "name": "Osaka-Abenobashi Station",
+    "lineNames": [
+      "Kintetsu Minami-Osaka"
+    ],
+    "areaSlug": "tennoji",
+    "lat": 34.6457,
+    "lng": 135.5136
+  },
+  {
+    "slug": "uehommachi-station",
+    "name": "Uehommachi Station",
+    "lineNames": [
+      "Kintetsu Osaka",
+      "Sennichimae"
+    ],
+    "areaSlug": "tennoji",
+    "lat": 34.6671,
+    "lng": 135.5191
+  },
+  {
+    "slug": "shin-osaka-station",
+    "name": "Shin-Osaka Station",
+    "lineNames": [
+      "Tokaido Shinkansen",
+      "JR Kyoto",
+      "Midosuji"
+    ],
+    "areaSlug": "yodogawa",
+    "lat": 34.7338,
+    "lng": 135.5003
+  },
+  {
+    "slug": "nishinakajima-minamigata-station",
+    "name": "Nishinakajima-Minamigata Station",
+    "lineNames": [
+      "Midosuji",
+      "Hankyu Kyoto"
+    ],
+    "areaSlug": "yodogawa",
+    "lat": 34.7259,
+    "lng": 135.4983
+  },
+  {
+    "slug": "juso-station",
+    "name": "Juso Station",
+    "lineNames": [
+      "Hankyu Kobe",
+      "Hankyu Takarazuka",
+      "Hankyu Kyoto"
+    ],
+    "areaSlug": "yodogawa",
+    "lat": 34.7213,
+    "lng": 135.4834
+  },
+  {
     "slug": "haneda-airport-terminal-3-station",
     "name": "Haneda Airport Terminal 3 Station",
     "lineNames": [],

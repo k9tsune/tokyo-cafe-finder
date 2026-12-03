@@ -11,6 +11,10 @@ export const WARD_JA: Record<string, string> = {
   shibuya: "渋谷", nakano: "中野", toshima: "豊島", edogawa: "江戸川", shinagawa: "品川",
   meguro: "目黒", kita: "北", suginami: "杉並", itabashi: "板橋", nerima: "練馬",
   adachi: "足立", katsushika: "葛飾", arakawa: "荒川",
+  // Osaka. Tokyo already owns the slugs "kita" and "chuo", so Osaka's wards of
+  // the same name carry the -osaka suffix.
+  "kita-osaka": "梅田", "chuo-osaka": "心斎橋・本町", nishi: "堀江",
+  naniwa: "難波", tennoji: "天王寺", yodogawa: "新大阪",
 };
 
 export const WARD_INTRO_JA: Record<string, string> = {
@@ -42,12 +46,23 @@ export const WARD_INTRO_JA: Record<string, string> = {
 export const TOKYO_INTRO_JA =
   "東京23区の、Wi-Fiと電源が使えるカフェをエリアや駅から探せます。ノートパソコンでの作業や勉強にぴったりのお店を、確認日つきでご紹介しています。";
 
+// Osaka ward intros — original copy, same です・ます register as the Tokyo set.
+export const WARD_INTRO_JA_OSAKA: Record<string, string> = {
+  "kita-osaka": "大阪の玄関口・梅田を中心とするエリアです。駅ビルや大阪駅前ビルの地下に電源付きのカフェが集まっていて、市内でいちばん作業場所を見つけやすい街です。少し北の中崎町や天満には、落ち着いた個人店もあります。",
+  "chuo-osaka": "北浜・淀屋橋のオフィス街から本町、心斎橋の商業エリアまで広がるエリアです。平日向けのビジネスカフェが多く、Wi-Fiと電源の両方がそろうお店を見つけやすいのが特徴です。",
+  nishi: "堀江や靱公園のまわりを含む、おしゃれで落ち着いたエリアです。梅田や難波にくらべると掲載数は少なめですが、これはWi-Fiや電源の情報を公開しているお店がこのエリアでは少ないためです。",
+  naniwa: "難波・日本橋を中心とした、夜までにぎやかなエリアです。24時間営業のマンガ喫茶や個室のあるお店も多く、なんばパークスや駅周辺にはチェーンのカフェがそろっています。",
+  tennoji: "天王寺駅・大阪阿部野橋駅の駅周辺を中心としたエリアです。あべのハルカスやMio、Hoopの中のカフェも含みます（一部は阿倍野区側にありますが、各ページに実際の住所を掲載しています）。上本町や玉造にも数店あります。",
+  yodogawa: "新幹線が停まる新大阪を中心としたエリアです。駅ビルの中や周辺に出張中の人向けのカフェが多く、電源のある席を見つけやすいのが魅力です。十三や西中島南方にも地元のお店があります。",
+};
+
 export function wardNameJa(slug: string, fallback: string): string {
   return WARD_JA[slug] || fallback;
 }
 export function wardIntroJa(slug: string, name: string): string {
   return (
     WARD_INTRO_JA[slug] ||
+    WARD_INTRO_JA_OSAKA[slug] ||
     `${name}エリアで、Wi-Fiや電源が使えるカフェをまとめました。条件でしぼり込んで、作業しやすいお店を見つけてみてください。`
   );
 }

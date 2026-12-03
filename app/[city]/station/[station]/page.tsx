@@ -53,7 +53,7 @@ export default function StationPage({ params }: { params: { city: string; statio
       <p className="breadcrumb"><Link href="/">Home</Link> / <Link href={`/${cty.slug}`}>{cty.name}</Link> / {s.name}</p>
       {(stationPhotoSrc(s.slug) || s.photoRef) && (
         <>
-          <AreaCover slug={s.slug} name={s.name} photo={stationPhotoSrc(s.slug)} photoRef={s.photoRef} banner />
+          <AreaCover slug={s.slug} name={s.name} photo={stationPhotoSrc(s.slug)} photoRef={s.photoRef} city={cty.name} banner />
           {(() => {
             const m = stationPhotoMeta(s.slug);
             if (m) return <p className="page-photo-credit">{m.title}</p>;
