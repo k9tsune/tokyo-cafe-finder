@@ -1,11 +1,11 @@
 import type { Venue } from "@/lib/types";
 import { categoryImageFor, categoryImageSrc, isChain, type CategoryImage } from "@/lib/cafe-image";
 
-// Photo-ready cover. Priority: a direct photoUrl, then a real Google Places photo
-// (photoRef), then a free HotPepper photo, then a representative category/chain
-// image (Unsplash/Wikimedia — a chain's storefront where we have one, else a
-// generic cafe photo), then a deterministic generated tile so every cafe always
-// has a visual at zero cost.
+// Photo-ready cover. Priority: a direct photoUrl, then a free HotPepper photo,
+// then a representative category/chain image (Unsplash/Wikimedia — a chain's
+// storefront where we have one, else a generic cafe photo), then a deterministic
+// generated tile, so every cafe always has a visual at zero cost. On the cafe
+// page, components/PlacePhoto.tsx may swap this for a live Google photo.
 function hash(s: string): number {
   let h = 0;
   for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
@@ -13,7 +13,7 @@ function hash(s: string): number {
 }
 
 export default function CafeCover({ v, tall = false, cover }: { v: Venue; tall?: boolean; cover?: (CategoryImage & { key?: string }) | null }) {
-  const hasReal = v.photoUrl || v.photoRef || v.hotpepperPhoto;
+  const hasReal = v.photoUrl || v.hotpepperPhoto;
   // Use the caller-resolved cover when provided (list threads it to avoid the same
   // pool image twice in a row); otherwise resolve independently (e.g. detail page).
   const cat = cover !== undefined ? cover : (!hasReal ? categoryImageFor(v.name, v.nameJa, v.slug) : null);
@@ -22,7 +22,6 @@ export default function CafeCover({ v, tall = false, cover }: { v: Venue; tall?:
   const chainCover = !hasReal && !!cat && isChain(v.name, v.nameJa);
   const src =
     v.photoUrl ||
-    (v.photoRef ? `/api/place-photo?ref=${encodeURIComponent(v.photoRef)}&w=${tall ? 1000 : 700}` : "") ||
     v.hotpepperPhoto ||
     (cat ? categoryImageSrc(cat, tall ? 1000 : 800) : "");
 

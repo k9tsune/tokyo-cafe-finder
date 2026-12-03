@@ -51,13 +51,12 @@ export default function StationPage({ params }: { params: { city: string; statio
       <JsonLd data={stationListJsonLd(s, venues)} />
 
       <p className="breadcrumb"><Link href="/">Home</Link> / <Link href={`/${cty.slug}`}>{cty.name}</Link> / {s.name}</p>
-      {(stationPhotoSrc(s.slug) || s.photoRef) && (
+      {stationPhotoSrc(s.slug) && (
         <>
-          <AreaCover slug={s.slug} name={s.name} photo={stationPhotoSrc(s.slug)} photoRef={s.photoRef} city={cty.name} banner />
+          <AreaCover slug={s.slug} name={s.name} photo={stationPhotoSrc(s.slug)} city={cty.name} banner />
           {(() => {
             const m = stationPhotoMeta(s.slug);
             if (m) return <p className="page-photo-credit">{m.title}</p>;
-            if (s.photoAttr) return <p className="page-photo-credit">Photo: {s.photoAttr} · via Google</p>;
             return null;
           })()}
         </>

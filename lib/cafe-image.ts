@@ -1,5 +1,5 @@
 // Category/chain detection + representative fallback images. Used when a cafe has
-// no real (Google Places) photo of its own: chains show a photo of that chain's
+// no free photo of its own (and as the fallback under a live Google photo): chains show a photo of that chain's
 // storefront/sign where we have a free-licensed one; everything else falls back to
 // a generic kissaten / bakery / independent-coffee-shop photo. Images and licenses
 // live in data/category-images.json (Unsplash License or CC, verified at sourcing).
@@ -90,11 +90,11 @@ export function categoryImageFor(name: string, nameJa?: string, slug?: string, a
  *  for cafes that fall back to one, or null when the cafe has a real photo. Feed
  *  the currently-visible order (post-filter) so neighbours are the on-screen ones. */
 export function assignCovers(
-  venues: Array<{ name: string; nameJa?: string; slug: string; photoUrl?: string; photoRef?: string; hotpepperPhoto?: string }>
+  venues: Array<{ name: string; nameJa?: string; slug: string; photoUrl?: string; hotpepperPhoto?: string }>
 ): Array<(CategoryImage & { key: string }) | null> {
   let prev: string | undefined;
   return venues.map((v) => {
-    if (v.photoUrl || v.photoRef || v.hotpepperPhoto) { prev = undefined; return null; }
+    if (v.photoUrl || v.hotpepperPhoto) { prev = undefined; return null; }
     const c = categoryImageFor(v.name, v.nameJa, v.slug, prev);
     prev = c ? imageId(c) : undefined;
     return c;

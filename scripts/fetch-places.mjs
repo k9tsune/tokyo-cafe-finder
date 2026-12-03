@@ -1,157 +1,138 @@
-// Build-time enrichment via Google Places API (New): for each cafe, look it up
-// once and capture (a) a photo resource name, (b) attribution, (c) precise
-// lat/lng. Results are cached in data/places.json keyed by slug, so cafes already
-// resolved are skipped on later runs.
+// Finds each independent cafe's Google place ID, and stores nothing else.
 //
-// - Needs GOOGLE_PLACES_KEY (server secret) in the environment. Without it, this
-//   no-ops so local builds still work (covers stay generated, map uses whatever
-//   coords exist).
-// - Uses field masking so you're billed only for id/location/photos.
-// - Never fails the build: any error is logged and swallowed.
+// Google's terms let us keep the place ID indefinitely and nothing more, so the
+// output is data/places.json = { "<cafe-slug>": "<place ID>" | null } (null =
+// looked up, no match; delete the entry to retry). Photos are fetched live,
+// per page view, by /api/place-photo using that ID.
+//
+// COST: free. Text Search (New) with the field mask "places.id" is billed as
+// "Text Search Essentials (IDs Only)", which has no charge. Adding ANY other
+// field (location, photos, displayName…) bills the whole call at a paid SKU,
+// so the mask below must stay exactly "places.id".
+//
+// Safety:
+//   - OFF unless PLACES_ENABLE=1 (and GOOGLE_PLACES_KEY) is set.
+//   - At most PLACES_MAX_NEW new lookups per run (default 25), which stays under
+//     the 30/day Text Search quota the setup guide asks you to set.
+//   - Stops at the first quota or permission error, and after 5 failures in a row.
+//   - Skips chains (they show their own storefront image), closed cafes, and
+//     cafes that already have a free photo (direct or HotPepper).
+//   - Never fails the build or the workflow: errors are logged and swallowed.
+//
+// Run by .github/workflows/places.yml (daily, only when the repo variable
+// PLACES_ENABLE is 1), or locally:  PLACES_ENABLE=1 GOOGLE_PLACES_KEY=… npm run places
 
 import { readFile, writeFile } from "node:fs/promises";
 
 const KEY = process.env.GOOGLE_PLACES_KEY;
+const FIELD_MASK = "places.id"; // IDs Only = free. Do not add fields.
+const PLACE_ID_RE = /^[A-Za-z0-9_-]{10,300}$/;
+const CITY_NAMES = { tokyo: "Tokyo", osaka: "Osaka" };
 
-// Look up a single place by text query and return its first photo ref + attribution.
-// Field-masked so billing covers only id/location/photos. Returns null on no match.
-async function lookupPhoto(textQuery) {
-  const res = await fetch("https://places.googleapis.com/v1/places:searchText", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "X-Goog-Api-Key": KEY,
-      "X-Goog-FieldMask": "places.id,places.location,places.photos.name,places.photos.authorAttributions",
-    },
-    body: JSON.stringify({ textQuery, maxResultCount: 1, languageCode: "en" }),
-  });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
-  const pl = data?.places?.[0];
-  if (!pl) return null;
-  const photo = pl.photos?.[0];
-  return {
-    ref: photo?.name ?? null,
-    attr: photo?.authorAttributions?.[0]?.displayName ?? null,
-    lat: pl.location?.latitude ?? null,
-    lng: pl.location?.longitude ?? null,
-  };
+const readJson = async (path, fallback) => {
+  try {
+    return JSON.parse(await readFile(path, "utf8"));
+  } catch {
+    return fallback;
+  }
+};
+
+// Keep only "slug -> place ID or null". Older versions of this script stored
+// photo refs and coordinates; those are dropped here and never written again.
+function sanitize(cache) {
+  const out = {};
+  let dropped = 0;
+  for (const [slug, value] of Object.entries(cache || {})) {
+    if (value === null || (typeof value === "string" && PLACE_ID_RE.test(value))) out[slug] = value;
+    else dropped++;
+  }
+  return { out, dropped };
+}
+
+// Sorted keys keep data/places.json diffs small and reviewable.
+const sortedJson = (obj) => JSON.stringify(Object.fromEntries(Object.entries(obj).sort(([a], [b]) => a.localeCompare(b))), null, 2) + "\n";
+
+// A box of roughly ±2 km around the cafe's station, so a same-named shop in
+// another part of town (or another city) can never be picked.
+function boxAround(lat, lng) {
+  const dLat = 0.02;
+  const dLng = 0.025;
+  return { rectangle: { low: { latitude: lat - dLat, longitude: lng - dLng }, high: { latitude: lat + dLat, longitude: lng + dLng } } };
 }
 
 async function main() {
-  const venues = JSON.parse(await readFile("data/seed/venues.json", "utf8"));
-  let places = {};
-  try { places = JSON.parse(await readFile("data/places.json", "utf8")); } catch {}
-
-  // SAFETY KILL-SWITCH: do nothing unless explicitly enabled. Google Places is
-  // metered and billed once the monthly free credit is used up, so a build must
-  // never call it by accident. Set PLACES_ENABLE=1 (and a Google Cloud budget cap)
-  // only when you deliberately want to (re)populate the photo cache. Default OFF.
   if (process.env.PLACES_ENABLE !== "1") {
-    console.log("fetch-places: DISABLED (set PLACES_ENABLE=1 to run). Existing cache + category/illustration fallbacks are used — no Google spend.");
+    console.log("fetch-places: DISABLED (set PLACES_ENABLE=1 to run). Nothing was sent to Google.");
     return;
   }
-
   if (!KEY) {
-    console.log("fetch-places: no GOOGLE_PLACES_KEY — skipping (generated covers will be used).");
+    console.log("fetch-places: no GOOGLE_PLACES_KEY, skipping.");
     return;
   }
 
-  // --- Budget policy (keeps us inside Google's recurring monthly free credit) ---
-  // 1. CAP: never make more than PLACES_MAX_NEW *new* photo lookups per run, so a
-  //    single build can't drain the month's credit and runtime /api/place-photo
-  //    still has headroom to serve images.
-  // 2. PRIORITY: chains already show a representative storefront image
-  //    (data/category-images.json), so we DON'T spend paid lookups on them — the
-  //    budget goes to independent, non-chain cafes (the ones worth a real photo).
-  const MAX_NEW = parseInt(process.env.PLACES_MAX_NEW || "250", 10);
-  const isChainName = (name = "", nameJa = "") => {
-    const s = `${name} ${nameJa}`;
-    return /starbucks|スターバックス|doutor|ドトール|tully|タリーズ|excelsior|エクセルシオール|\bpronto\b|プロント|veloce|ベローチェ|komeda|コメダ|st\.? ?marc|サンマルク|de crie|ド・?クリエ|ueshima|\bucc\b|上島|renoir|ルノアール|mcdonald|マクドナルド|\bkfc\b|kentucky|ケンタッキー/i.test(s);
-  };
-  // Non-chain cafes first, so the capped budget is spent on them.
-  const ordered = [...venues].sort((a, b) => Number(isChainName(a.name, a.nameJa)) - Number(isChainName(b.name, b.nameJa)));
+  const maxNew = Math.min(100, Math.max(0, parseInt(process.env.PLACES_MAX_NEW || "25", 10) || 0));
+  const venues = await readJson("data/seed/venues.json", []);
+  const areas = await readJson("data/seed/areas.json", []);
+  const hotpepper = await readJson("data/hotpepper.json", {});
+  const details = await readJson("data/cafe-details.json", {});
+  const matchers = (await readJson("data/chain-matchers.json", { matchers: [] })).matchers.map((m) => new RegExp(m.pattern, "i"));
+  const { out: places, dropped } = sanitize(await readJson("data/places.json", {}));
+  if (dropped) console.log(`fetch-places: dropped ${dropped} old-format entries (only place IDs are kept).`);
 
-  let matched = 0, none = 0, failed = 0, skipped = 0, chainSkipped = 0, capped = 0, consecutiveFail = 0;
-  for (const v of ordered) {
-    if (v.slug in places) { skipped++; continue; }
-    if (isChainName(v.name, v.nameJa)) { chainSkipped++; continue; } // uses category image, not a paid lookup
-    if (matched + none >= MAX_NEW) { capped++; continue; }            // hard budget cap
-    const q = [v.name, v.address, "Tokyo, Japan"].filter(Boolean).join(", ");
+  const cityOfArea = Object.fromEntries(areas.map((a) => [a.slug, a.city]));
+  const isChain = (v) => matchers.some((re) => re.test(`${v.name || ""} ${v.nameJa || ""}`));
+
+  const todo = venues.filter(
+    (v) =>
+      !(v.slug in places) &&
+      !details[v.slug]?.closed &&
+      !isChain(v) &&
+      !v.photoUrl &&
+      !hotpepper[v.slug]?.photo
+  );
+
+  let found = 0, noMatch = 0, failed = 0, inARow = 0, stopped = "";
+  for (const v of todo.slice(0, maxNew)) {
+    const cityName = CITY_NAMES[cityOfArea[v.areaSlug]] || "Tokyo";
+    const textQuery = [v.nameJa || v.name, v.address || v.nearestStation, `${cityName}, Japan`].filter(Boolean).join(", ");
+    const body = { textQuery, pageSize: 1, languageCode: "ja", regionCode: "JP" };
+    if (typeof v.lat === "number" && typeof v.lng === "number") body.locationRestriction = boxAround(v.lat, v.lng);
     try {
       const res = await fetch("https://places.googleapis.com/v1/places:searchText", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "X-Goog-Api-Key": KEY,
-          "X-Goog-FieldMask": "places.id,places.location,places.photos.name,places.photos.authorAttributions",
-        },
-        body: JSON.stringify({ textQuery: q, maxResultCount: 1, languageCode: "en" }),
-        signal: AbortSignal.timeout(8000), // don't let a hung socket stall the build
+        headers: { "Content-Type": "application/json", "X-Goog-Api-Key": KEY, "X-Goog-FieldMask": FIELD_MASK },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(8000),
       });
+      if (res.status === 429 || res.status === 403) {
+        stopped = `Google answered ${res.status} (${res.status === 429 ? "quota used up" : "permission/billing"}), stopping`;
+        break;
+      }
       if (!res.ok) {
         failed++;
-        if (++consecutiveFail >= 12) { console.log("fetch-places: 12 consecutive failures (quota/auth?) — stopping early."); break; }
+        if (++inARow >= 5) { stopped = "5 failures in a row, stopping"; break; }
         continue;
       }
-      consecutiveFail = 0;
-      const data = await res.json();
-      const pl = data?.places?.[0];
-      if (!pl) { places[v.slug] = null; none++; continue; }
-      const photo = pl.photos?.[0];
-      places[v.slug] = {
-        ref: photo?.name ?? null,
-        attr: photo?.authorAttributions?.[0]?.displayName ?? null,
-        lat: pl.location?.latitude ?? null,
-        lng: pl.location?.longitude ?? null,
-      };
-      matched++;
+      inARow = 0;
+      const id = (await res.json())?.places?.[0]?.id;
+      if (typeof id === "string" && PLACE_ID_RE.test(id)) { places[v.slug] = id; found++; }
+      else { places[v.slug] = null; noMatch++; }
     } catch {
       failed++;
-      if (++consecutiveFail >= 12) { console.log("fetch-places: 12 consecutive failures — stopping early."); break; }
+      if (++inARow >= 5) { stopped = "5 failures in a row, stopping"; break; }
     }
-    await new Promise((r) => setTimeout(r, 120)); // polite pacing
+    await new Promise((r) => setTimeout(r, 150)); // polite pacing
   }
 
-  console.log(`fetch-places (cafes): matched ${matched}, no-match ${none}, failed ${failed}, skipped ${skipped}, chains-skipped ${chainSkipped}, over-cap ${capped} (cap ${MAX_NEW})`);
-
-  // --- Areas & stations -------------------------------------------------------
-  // Same lookup, keyed by "area:<slug>" / "station:<slug>" so they never collide
-  // with cafe slugs. Areas only fill in where there's no curated Wikimedia photo
-  // (see lib/media.ts); stations have no other photo source, so all are resolved.
-  let geoMatched = 0, geoNone = 0, geoFailed = 0, geoSkipped = 0;
-  let curatedAreas = {};
-  try { curatedAreas = JSON.parse(await readFile("data/area-photos.json", "utf8")); } catch {}
-
-  const areas = JSON.parse(await readFile("data/seed/areas.json", "utf8"));
-  for (const a of areas) {
-    const key = `area:${a.slug}`;
-    if (key in places) { geoSkipped++; continue; }
-    if (curatedAreas[a.slug]) continue; // a hand-picked Wikimedia photo already exists
-    try {
-      const info = await lookupPhoto(`${a.name}, Tokyo, Japan`);
-      places[key] = info; // may be null (cached as "no match")
-      if (info?.ref) geoMatched++; else geoNone++;
-    } catch { geoFailed++; }
-    await new Promise((r) => setTimeout(r, 120));
-  }
-
-  const stations = JSON.parse(await readFile("data/seed/stations.json", "utf8"));
-  for (const s of stations) {
-    const key = `station:${s.slug}`;
-    if (key in places) { geoSkipped++; continue; }
-    const q = /station$/i.test(s.name) ? `${s.name}, Tokyo, Japan` : `${s.name} Station, Tokyo, Japan`;
-    try {
-      const info = await lookupPhoto(q);
-      places[key] = info;
-      if (info?.ref) geoMatched++; else geoNone++;
-    } catch { geoFailed++; }
-    await new Promise((r) => setTimeout(r, 120));
-  }
-  console.log(`fetch-places (areas+stations): matched ${geoMatched}, no-match ${geoNone}, failed ${geoFailed}, skipped ${geoSkipped}`);
-
-  await writeFile("data/places.json", JSON.stringify(places, null, 2));
-  console.log(`fetch-places: total keys ${Object.keys(places).length}`);
+  await writeFile("data/places.json", sortedJson(places));
+  const left = Math.max(0, todo.length - found - noMatch);
+  console.log(
+    `fetch-places: found ${found}, no match ${noMatch}, failed ${failed}; ${left} still to look up` +
+      ` (cap ${maxNew} per run)${stopped ? `. ${stopped}.` : "."}`
+  );
 }
 
-main().catch((e) => { console.error("fetch-places (non-fatal):", e.message); process.exit(0); });
+main().catch((e) => {
+  console.error("fetch-places (non-fatal):", e.message);
+  process.exit(0);
+});

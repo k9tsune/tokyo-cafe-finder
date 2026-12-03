@@ -44,7 +44,7 @@ export default function HomePageJa() {
       <div className="card-grid">
         {areas.map((a) => (
           <Link key={a.slug} href={`/ja/${a.city}/${a.slug}`} className="has-cover">
-            <AreaCover slug={a.slug} name={a.name} photo={areaPhotoSrc(a.slug)} photoRef={a.photoRef} />
+            <AreaCover slug={a.slug} name={a.name} photo={areaPhotoSrc(a.slug)} />
             <div className="cover-text">
               <strong>{wardNameJa(a.slug, a.name)}</strong>
               <div className="muted" style={{ fontSize: ".82rem" }}>{d.page.hub.cardSub}</div>

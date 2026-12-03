@@ -1,0 +1,57 @@
+name: Find Google place IDs
+
+# Looks up each independent cafe's Google place ID (and nothing else) and
+# commits data/places.json. The lookup uses Text Search (New) with the field mask
+# "places.id", which Google bills as "IDs Only": no charge. Photos themselves are
+# fetched live by /api/place-photo, one per cafe-page view.
+#
+# OFF until you set the repository variable PLACES_ENABLE to 1
+# (Settings > Secrets and variables > Actions > Variables) and add the secret
+# GOOGLE_PLACES_KEY. Each run looks up at most 25 new cafes, which stays under
+# the 30/day Text Search quota from the setup guide. Once every cafe has been
+# looked up, runs find nothing to do and commit nothing.
+#
+# The commit only touches data/places.json and is made with GITHUB_TOKEN, so it
+# can't retrigger this or the HotPepper workflow. Vercel redeploys on the commit.
+on:
+  workflow_dispatch:
+    inputs:
+      max_new:
+        description: "Most new cafes to look up this run (keep at 25 or less)"
+        default: "25"
+  schedule:
+    - cron: "17 4 * * *" # daily, 13:17 JST
+
+permissions:
+  contents: write
+
+concurrency:
+  group: places-ids
+  cancel-in-progress: false
+
+jobs:
+  places:
+    if: vars.PLACES_ENABLE == '1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Look up place IDs (IDs-only field mask, no charge)
+        env:
+          PLACES_ENABLE: "1"
+          GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
+          PLACES_MAX_NEW: ${{ github.event.inputs.max_new || '25' }}
+        run: node scripts/fetch-places.mjs
+      - name: Commit place IDs
+        run: |
+          git config user.name "k9tsune"
+          git config user.email "308644872+k9tsune@users.noreply.github.com"
+          git add data/places.json
+          if git diff --staged --quiet; then
+            echo "No new place IDs."
+          else
+            git commit -m "Places: add Google place IDs (IDs only)"
+            git push
+          fi

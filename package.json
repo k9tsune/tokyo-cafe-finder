@@ -5,14 +5,15 @@
   "description": "English-first finder for Tokyo cafes with Wi-Fi and power outlets.",
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/fetch-places.mjs && next build",
+    "build": "next build",
     "start": "next start",
     "lint": "next lint",
     "collect": "node scripts/collect-overpass.mjs",
     "enrich": "node scripts/enrich.mjs",
     "instagram": "node scripts/fetch-instagram.mjs",
     "hotpepper": "node scripts/fetch-hotpepper.mjs",
-    "gsc": "node scripts/fetch-gsc.mjs"
+    "gsc": "node scripts/fetch-gsc.mjs",
+    "places": "node scripts/fetch-places.mjs"
   },
   "dependencies": {
     "@fontsource-variable/baloo-2": "^5.3.0",

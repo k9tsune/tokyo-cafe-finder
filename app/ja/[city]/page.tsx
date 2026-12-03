@@ -67,7 +67,7 @@ export default function CityHubJa({ params }: { params: { city: string } }) {
       <div className="card-grid">
         {areas.map((a) => (
           <Link key={a.slug} href={`/ja/${c.slug}/${a.slug}`} className="has-cover" prefetch={false}>
-            <AreaCover slug={a.slug} name={a.name} photo={areaPhotoSrc(a.slug)} photoRef={a.photoRef} city={c.nameJa} />
+            <AreaCover slug={a.slug} name={a.name} photo={areaPhotoSrc(a.slug)} city={c.nameJa} />
             <div className="cover-text">
               <strong>{wardNameJa(a.slug, a.name)}</strong>
               <div className="muted" style={{ fontSize: ".82rem" }}>{d.page.hub.cardSub}</div>

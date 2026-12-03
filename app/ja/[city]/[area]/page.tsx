@@ -83,9 +83,9 @@ export default function AreaPageJa({ params }: { params: { city: string; area: s
       <p className="breadcrumb">
         <Link href="/ja">{d.page.common.home}</Link> / <Link href={`/ja/${cty.slug}`}>{cty.nameJa}</Link> / {name}
       </p>
-      {(areaPhotoSrc(area.slug) || area.photoRef) && (
+      {areaPhotoSrc(area.slug) && (
         <>
-          <AreaCover slug={area.slug} name={name} photo={areaPhotoSrc(area.slug)} photoRef={area.photoRef} city={cty.nameJa} banner />
+          <AreaCover slug={area.slug} name={name} photo={areaPhotoSrc(area.slug)} city={cty.nameJa} banner />
           {m && <p className="page-photo-credit">写真：{m.title}（{m.author}）</p>}
         </>
       )}
