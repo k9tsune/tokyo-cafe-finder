@@ -6,6 +6,7 @@ import AreaCover from "@/components/AreaCover";
 import { areaPhotoSrc } from "@/lib/media";
 import { getAreasByCity, getStationsByCity, getAllDestinations, getPopulatedCities } from "@/lib/db";
 import { getCity } from "@/lib/cities";
+import { withSocial } from "@/lib/social";
 
 export const dynamicParams = false;
 
@@ -18,14 +19,14 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { city: string } }): Metadata {
   const c = getCity(params.city);
   if (!c) return {};
-  return {
+  return withSocial({
     title: `${c.name} cafes with Wi-Fi & power outlets`,
     description: `Browse ${c.name} areas and stations to find cafes with Wi-Fi, power outlets, or both — laptop-friendly spots, checked and dated.`,
     alternates: {
       canonical: `/${c.slug}`,
       languages: { en: `/${c.slug}`, ja: `/ja/${c.slug}`, "x-default": `/${c.slug}` },
     },
-  };
+  }, "en");
 }
 
 export default function CityHub({ params }: { params: { city: string } }) {

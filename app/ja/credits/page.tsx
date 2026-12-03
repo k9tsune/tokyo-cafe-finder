@@ -3,12 +3,13 @@ import Link from "next/link";
 import { allAreaPhotos } from "@/lib/media";
 import { allCategoryImages } from "@/lib/cafe-image";
 import { wardNameJa } from "@/lib/ward-ja";
+import { withSocial } from "@/lib/social";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "写真クレジット",
   description: "WorkingCafesで使用している画像の出典・クレジット。",
   alternates: { canonical: "/ja/credits", languages: { en: "/credits", ja: "/ja/credits", "x-default": "/credits" } },
-};
+}, "ja");
 
 export default function CreditsPageJa() {
   const photos = allAreaPhotos();

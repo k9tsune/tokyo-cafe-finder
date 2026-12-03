@@ -9,6 +9,7 @@ import { getAllStations, getStation, getVenuesByStation, cityOfArea } from "@/li
 import { getCity } from "@/lib/cities";
 import { stationListJsonLd, breadcrumbJsonLd, JsonLd } from "@/lib/schema-org";
 import { counts, checkedLabel } from "@/lib/seo";
+import { withSocial } from "@/lib/social";
 
 export const dynamicParams = false;
 
@@ -25,14 +26,14 @@ export function generateMetadata({ params }: { params: { city: string; station: 
   const c = counts(venues);
   const nearest = venues.length ? Math.min(...venues.map((v) => v.walkMinutes)) : 0;
   const checked = checkedLabel(venues, "en");
-  return {
+  return withSocial({
     title: `${c.total} laptop-friendly cafes near ${s.name}`,
     description: `${c.both} with both Wi-Fi and power outlets${nearest > 0 ? `, closest ${nearest} min walk` : ""}. Sorted by distance from ${s.name}.${checked ? ` Checked ${checked}.` : ""}`,
     alternates: {
       canonical: `/${cty.slug}/station/${s.slug}`,
       languages: { en: `/${cty.slug}/station/${s.slug}`, ja: `/ja/${cty.slug}/station/${s.slug}`, "x-default": `/${cty.slug}/station/${s.slug}` },
     },
-  };
+  }, "en");
 }
 
 export default function StationPage({ params }: { params: { city: string; station: string } }) {

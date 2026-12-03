@@ -6,14 +6,15 @@ import AreaCover from "@/components/AreaCover";
 import { areaPhotoSrc } from "@/lib/media";
 import { getAllDestinations, getAllAreas, getAllVenues } from "@/lib/db";
 import { SITE } from "@/lib/site";
+import { withSocial } from "@/lib/social";
 
 export function generateMetadata(): Metadata {
   const n = getAllVenues().length;
-  return {
+  return withSocial({
     title: "WorkingCafes — Tokyo cafes with Wi-Fi & power outlets",
     description: `${n} Tokyo cafes with Wi-Fi and power outlets across all 23 wards — dated so you know they're current. Search a station, or find what's nearest right now.`,
     alternates: { canonical: "/", languages: { en: "/", ja: "/ja", "x-default": "/" } },
-  };
+  }, "en");
 }
 
 export default function HomePage() {
@@ -110,7 +111,7 @@ export default function HomePage() {
             always found it frustrating to find places to work, so I made this site to help myself and
             anyone with the same problem. Each listing checks three things: is there Wi-Fi, are there
             outlets, and can you use a laptop there. The site also re-checks listings regularly to make
-            sure the information stays right.
+            sure the information stays up-to-date.
           </p>
           <p
             style={{

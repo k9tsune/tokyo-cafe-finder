@@ -4,6 +4,7 @@ import FeatureHubPage from "@/components/FeatureHubPage";
 import { getPopulatedCities } from "@/lib/db";
 import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
+import { withSocial } from "@/lib/social";
 
 export const dynamicParams = false;
 
@@ -16,11 +17,11 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { city: string } }): Metadata {
   const c = getCity(params.city);
   if (!c) return {};
-  return {
+  return withSocial({
   title: `Free Wi-Fi cafes in ${c.name}`,
   description: `${c.name} cafes with free Wi-Fi, checked and dated. Filter by area or station and see which also have power outlets.`,
   alternates: { canonical: `/${c.slug}/free-wifi-cafes` },
-  };
+  }, "en");
 }
 
 export default function Page({ params }: { params: { city: string } }) {

@@ -10,6 +10,7 @@ import { breadcrumbJsonLd, faqJsonLd, JsonLd } from "@/lib/schema-org";
 import { t } from "@/lib/i18n";
 import { wardNameJa, wardIntroJa } from "@/lib/ward-ja";
 import { counts, checkedLabel, FEATURES, FEATURE_META, filterByFeature, MIN_FEATURE_VENUES } from "@/lib/seo";
+import { withSocial } from "@/lib/social";
 
 const d = t("ja");
 export const dynamicParams = false;
@@ -30,7 +31,7 @@ export function generateMetadata({ params }: { params: { city: string; area: str
   const checked = checkedLabel(venues, "ja");
   const jaTitle = `${name}で作業できるカフェ${c.total}件`;
   const jaDesc = `${name}で作業できるカフェ${c.total}件。Wi-Fi ${c.wifi}件、電源 ${c.power}件、両方そろうお店 ${c.both}件${c.late ? `、夜遅くまで ${c.late}件` : ""}。駅や条件でしぼり込めます。${checked ? `${checked}確認。` : ""}`;
-  return {
+  return withSocial({
     title: jaTitle,
     description: jaDesc,
     alternates: {
@@ -38,7 +39,7 @@ export function generateMetadata({ params }: { params: { city: string; area: str
       languages: { en: `/${cty.slug}/${area.slug}`, ja: `/ja/${cty.slug}/${area.slug}`, "x-default": `/${cty.slug}/${area.slug}` },
     },
     openGraph: { title: jaTitle, description: jaDesc, locale: "ja_JP", url: `/ja/${cty.slug}/${area.slug}` },
-  };
+  }, "ja");
 }
 
 export default function AreaPageJa({ params }: { params: { city: string; area: string } }) {

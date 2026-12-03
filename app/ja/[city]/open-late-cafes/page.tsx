@@ -4,6 +4,7 @@ import FeatureHubPage from "@/components/FeatureHubPage";
 import { getPopulatedCities, getVenuesByCity, sortForWork } from "@/lib/db";
 import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
+import { withSocial } from "@/lib/social";
 
 export const dynamicParams = false;
 
@@ -16,7 +17,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { city: string } }): Metadata {
   const c = getCity(params.city);
   if (!c) return {};
-  return {
+  return withSocial({
   title: `夜遅く、24時間営業の${c.nameJa}のカフェ（Wi-Fi・電源あり）`,
   description: "終電を逃した夜も安心。Wi-Fiと電源があり、夜遅くい24時間営業しているお店（マンガ喫茶、ファミレス、24時間スポット）をまとめました。確認日つき。",
   alternates: {
@@ -28,7 +29,7 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
     },
   },
   openGraph: { locale: "ja_JP", url: `/ja/${c.slug}/open-late-cafes` },
-  };
+  }, "ja");
 }
 
 export default function Page({ params }: { params: { city: string } }) {

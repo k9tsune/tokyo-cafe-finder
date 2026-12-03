@@ -7,12 +7,13 @@ import { areaPhotoSrc } from "@/lib/media";
 import { getAllDestinations, getAllAreas, getAllVenues } from "@/lib/db";
 import { t } from "@/lib/i18n";
 import { wardNameJa } from "@/lib/ward-ja";
+import { withSocial } from "@/lib/social";
 
 const d = t("ja");
 
 export function generateMetadata(): Metadata {
   const n = getAllVenues().length;
-  return {
+  return withSocial({
     title: d.page.home.metaTitle,
     description: `東京23区で、Wi-Fiと電源が使えるカフェ${n}件をまとめました。情報は日付つきで管理しているので、いつでも最新の状態で確認できます。駅名やエリアで検索、または現在地から近いお店を探せます。`,
     alternates: {
@@ -20,7 +21,7 @@ export function generateMetadata(): Metadata {
       languages: { en: "/", ja: "/ja", "x-default": "/" },
     },
     openGraph: { title: d.page.home.metaTitle, description: d.page.home.metaDescription, locale: "ja_JP", url: "/ja" },
-  };
+  }, "ja");
 }
 
 export default function HomePageJa() {

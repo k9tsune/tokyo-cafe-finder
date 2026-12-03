@@ -4,6 +4,7 @@ import FeatureHubPage from "@/components/FeatureHubPage";
 import { getPopulatedCities } from "@/lib/db";
 import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
+import { withSocial } from "@/lib/social";
 
 export const dynamicParams = false;
 
@@ -16,7 +17,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { city: string } }): Metadata {
   const c = getCity(params.city);
   if (!c) return {};
-  return {
+  return withSocial({
   title: `電源のある${c.nameJa}のカフェ`,
   description: `ノートパソコンやスマホを充電できる、電源のある${c.nameJa}のカフェ。確認日つきで掲載しています。電源の有無は店舗によって異なります。`,
   alternates: {
@@ -28,7 +29,7 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
     },
   },
   openGraph: { locale: "ja_JP", url: `/ja/${c.slug}/cafes-with-power-outlets` },
-  };
+  }, "ja");
 }
 
 export default function Page({ params }: { params: { city: string } }) {

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
+import { withSocial } from "@/lib/social";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Contact",
   description: `Get in touch with ${SITE.name} — corrections, suggestions, and questions.`,
   alternates: { canonical: "/contact", languages: { en: "/contact", ja: "/ja/contact", "x-default": "/contact" } },
-};
+}, "en");
 
 export default function Contact() {
   return (

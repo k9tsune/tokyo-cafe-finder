@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { allAreaPhotos } from "@/lib/media";
 import { allCategoryImages } from "@/lib/cafe-image";
+import { withSocial } from "@/lib/social";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Photo credits",
   description: "Image attributions for WorkingCafes.",
   alternates: { canonical: "/credits", languages: { en: "/credits", ja: "/ja/credits", "x-default": "/credits" } },
-};
+}, "en");
 
 export default function CreditsPage() {
   const photos = allAreaPhotos();

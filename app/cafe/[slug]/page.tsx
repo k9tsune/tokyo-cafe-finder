@@ -14,6 +14,7 @@ import { showsGooglePhoto } from "@/lib/places";
 import { cafeAccess, cafeMenu } from "@/lib/cafe-details";
 import { cafeJsonLd, cafeFaqJsonLd, breadcrumbJsonLd, JsonLd } from "@/lib/schema-org";
 import { amenityEn, walkEn, checkedLabel } from "@/lib/seo";
+import { withSocial } from "@/lib/social";
 
 export const dynamicParams = false;
 
@@ -69,11 +70,11 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   ]
     .filter(Boolean)
     .join(". ") + ".";
-  return {
+  return withSocial({
     title,
     description,
     alternates: { canonical: `/cafe/${v.slug}`, languages: { en: `/cafe/${v.slug}`, ja: `/ja/cafe/${v.slug}`, "x-default": `/cafe/${v.slug}` } },
-  };
+  }, "en");
 }
 
 export default function CafePage({ params }: { params: { slug: string } }) {

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { GUIDES, getGuide, renderBlock } from "@/lib/guides";
 import { JsonLd, articleJsonLd, faqJsonLd, breadcrumbJsonLd } from "@/lib/schema-org";
+import { withSocial } from "@/lib/social";
 
 export function generateStaticParams() {
   return GUIDES.map((g) => ({ slug: g.slug }));
@@ -11,12 +12,12 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const g = getGuide(params.slug);
   if (!g) return {};
-  return {
+  return withSocial({
     title: g.title,
     description: g.description,
     alternates: { canonical: `/guides/${g.slug}` },
     openGraph: { title: g.title, description: g.description, type: "article" },
-  };
+  }, "en");
 }
 
 export default function GuidePage({ params }: { params: { slug: string } }) {

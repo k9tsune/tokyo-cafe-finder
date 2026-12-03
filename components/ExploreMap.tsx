@@ -35,8 +35,9 @@ export default function ExploreMap() {
   const [data, setData] = useState<MapData | null>(null);
 
   const ja = pathname === "/ja" || pathname.startsWith("/ja/");
-  // The dedicated map pages render their own full map.
-  const hidden = pathname === "/map" || pathname === "/ja/map";
+  // The dedicated map pages render their own full map: /map, /ja/map and the
+  // per-city ones (/osaka/map, /ja/osaka/map).
+  const hidden = /^\/(ja\/)?([a-z0-9-]+\/)?map$/.test(pathname);
 
   useEffect(() => {
     if (hidden || data) return;

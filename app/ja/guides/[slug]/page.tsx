@@ -4,6 +4,7 @@ import Link from "next/link";
 import { GUIDES_JA, getGuideJa } from "@/lib/guides-ja";
 import { JsonLd, articleJsonLd, faqJsonLd, breadcrumbJsonLd } from "@/lib/schema-org";
 import { t } from "@/lib/i18n";
+import { withSocial } from "@/lib/social";
 
 const d = t("ja");
 export const dynamicParams = false;
@@ -15,12 +16,12 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const g = getGuideJa(params.slug);
   if (!g) return {};
-  return {
+  return withSocial({
     title: `${g.title}｜WorkingCafes`,
     description: g.description,
     alternates: { canonical: `/ja/guides/${g.slug}` },
     openGraph: { title: g.title, description: g.description, type: "article", locale: "ja_JP", url: `/ja/guides/${g.slug}` },
-  };
+  }, "ja");
 }
 
 export default function GuidePageJa({ params }: { params: { slug: string } }) {

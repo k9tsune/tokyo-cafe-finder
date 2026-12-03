@@ -9,6 +9,7 @@ import { t } from "@/lib/i18n";
 import { wardNameJa } from "@/lib/ward-ja";
 import { stationNameJa } from "@/lib/station-ja";
 import { getCity, DEFAULT_CITY, type City } from "@/lib/cities";
+import { withSocial } from "@/lib/social";
 
 const d = t("ja");
 
@@ -38,7 +39,7 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
   const c = getCity(params.city);
   if (!c) return {};
   const m = copy(c);
-  return {
+  return withSocial({
     title: m.metaTitle,
     description: m.metaDescription,
     alternates: {
@@ -46,7 +47,7 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
       languages: { en: `/${c.slug}`, ja: `/ja/${c.slug}`, "x-default": `/${c.slug}` },
     },
     openGraph: { title: m.metaTitle, description: m.metaDescription, locale: "ja_JP", url: `/ja/${c.slug}` },
-  };
+  }, "ja");
 }
 
 export default function CityHubJa({ params }: { params: { city: string } }) {

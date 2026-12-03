@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import ThemeToggle from "./ThemeToggle";
@@ -10,15 +10,50 @@ import { SITE } from "@/lib/site";
 // Header contents (brand + nav + theme toggle + language switch), made
 // locale-aware from the pathname so /ja pages get Japanese labels and links to
 // their Japanese equivalents. Also keeps <html lang> in sync for a11y/SEO.
-export default function HeaderInner() {
+type CityLink = { slug: string; name: string; nameJa: string };
+
+// Tokyo's map has always lived at /map — keep that URL (and its search
+// history); every other city's map is /<city>/map.
+const cityMapPath = (slug: string) => (slug === "tokyo" ? "/map" : `/${slug}/map`);
+
+export default function HeaderInner({ cities = [] }: { cities?: CityLink[] }) {
   const pathname = usePathname() || "/";
   const { locale, path } = stripLocale(pathname);
   const d = t(locale);
   const other = locale === "ja" ? "en" : "ja";
+  const navRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     document.documentElement.lang = locale === "ja" ? "ja" : "en";
   }, [locale]);
+
+  // City dropdowns are plain <details> (work without JS, links stay in the HTML
+  // for crawlers). The script only tidies up: close them after navigating (the
+  // header stays mounted between pages), on a click outside, and on Escape.
+  const closeAll = (except?: Element) => {
+    navRef.current?.querySelectorAll("details[open]").forEach((el) => {
+      if (el !== except) el.removeAttribute("open");
+    });
+  };
+  useEffect(() => {
+    closeAll();
+  }, [pathname]);
+  useEffect(() => {
+    const onDown = (e: MouseEvent | TouchEvent) => {
+      if (navRef.current && !navRef.current.contains(e.target as Node)) closeAll();
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") closeAll();
+    };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("touchstart", onDown, { passive: true });
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("touchstart", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, []);
 
   return (
     <div className="site-header-inner">
@@ -32,12 +67,29 @@ export default function HeaderInner() {
         <span className="brand-text"><span className="brand-w">Working</span><span className="brand-accent">Cafes</span></span>
       </Link>
       {/* The theme toggle sits with the brand (top-right on mobile; end of the
-          row on desktop). The four link pills form two grouped pairs so they
-          stay a consistent 2×2 grid on mobile and inline on desktop. */}
-      <nav>
+          row on desktop). Two pill groups: a dropdown per city (Areas, then Map —
+          from the populated city list, so a new city appears automatically), then
+          Guides / language. Inline on desktop; one row per group on mobile. */}
+      <nav ref={navRef}>
         <span className="nav-primary">
-          <Link prefetch={false} href={localePath("/map", locale)}>{d.nav.map}</Link>
-          <Link prefetch={false} href={localePath("/tokyo", locale)}>{d.nav.areas}</Link>
+          {cities.map((c) => (
+            <details
+              className="nav-city"
+              key={c.slug}
+              onToggle={(e) => {
+                if (e.currentTarget.open) closeAll(e.currentTarget);
+              }}
+            >
+              <summary>
+                {locale === "ja" ? c.nameJa : c.name}
+                <span className="nav-caret" aria-hidden="true" />
+              </summary>
+              <span className="nav-menu" onClick={() => closeAll()}>
+                <Link prefetch={false} href={localePath(`/${c.slug}`, locale)}>{d.nav.areas}</Link>
+                <Link prefetch={false} href={localePath(cityMapPath(c.slug), locale)}>{d.nav.map}</Link>
+              </span>
+            </details>
+          ))}
         </span>
         <span className="nav-secondary">
           <Link prefetch={false} href={localePath("/guides", locale)}>{d.footer.guides}</Link>

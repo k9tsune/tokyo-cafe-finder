@@ -12,6 +12,7 @@ import {
   filterByFeature,
   isFeatureKey,
 } from "@/lib/seo";
+import { withSocial } from "@/lib/social";
 
 // 区 × 条件のページ（例：/ja/tokyo/shinjuku/wifi-and-power）。
 // 「新宿 電源 カフェ 夜」のような検索は {エリア}＋{設備} の意図なのに、
@@ -45,7 +46,7 @@ export function generateMetadata({ params }: { params: { city: string; area: str
   const enPath = `/${c.slug}/${area.slug}/${params.feature}`;
   const title = m.title(name, venues.length);
   const description = `${m.intro(name, venues.length)}${checked ? `${checked}確認。` : ""}`;
-  return {
+  return withSocial({
     title,
     description,
     alternates: {
@@ -53,7 +54,7 @@ export function generateMetadata({ params }: { params: { city: string; area: str
       languages: { en: enPath, ja: path, "x-default": enPath },
     },
     openGraph: { title, description, locale: "ja_JP", url: path },
-  };
+  }, "ja");
 }
 
 export default function AreaFeaturePageJa({ params }: { params: { city: string; area: string; feature: string } }) {

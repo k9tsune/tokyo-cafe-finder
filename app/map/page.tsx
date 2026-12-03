@@ -1,17 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import MapView, { type MapPoint } from "@/components/MapView";
-import { getAllVenues } from "@/lib/db";
+import { getVenuesByCity } from "@/lib/db";
+import { withSocial } from "@/lib/social";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Map of Tokyo cafes with Wi-Fi & power outlets",
   description:
     "An interactive map of Tokyo cafes where you can charge your phone or laptop and get online — green pins have both Wi-Fi and power outlets.",
   alternates: { canonical: "/map", languages: { en: "/map", ja: "/ja/map", "x-default": "/map" } },
-};
+}, "en");
 
 export default function MapPage() {
-  const points: MapPoint[] = getAllVenues()
+  // Tokyo's map: Tokyo cafes only (each other city has its own /<city>/map).
+  const points: MapPoint[] = getVenuesByCity("tokyo")
     .filter((v) => typeof v.lat === "number" && typeof v.lng === "number")
     .map((v) => ({
       slug: v.slug,

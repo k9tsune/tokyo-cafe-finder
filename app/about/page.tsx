@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
+import { withSocial } from "@/lib/social";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "About",
   description: `About ${SITE.name}, an independent guide to working from cafes in Tokyo, with Wi-Fi, outlets and laptop-friendliness checked.`,
   alternates: { canonical: "/about", languages: { en: "/about", ja: "/ja/about", "x-default": "/about" } },
-};
+}, "en");
 
 export default function About() {
   return (
@@ -19,12 +20,13 @@ export default function About() {
       <p>
         I made sure each listing checks three things: is there Wi-Fi, are there outlets, and can you
         use a laptop there. The site also re-checks listings regularly to make sure the information
-        stays right.
+        stays up-to-date.
       </p>
       <h2>Sources &amp; credits</h2>
       <p className="muted">
-        Base location data comes from OpenStreetMap contributors (ODbL). Maps and directions are
-        provided by Google Maps. The Wi-Fi, outlet and laptop-friendliness notes are my own.
+        Base location data comes from OpenStreetMap contributors (ODbL). Maps and directions on cafe
+        pages are provided by Google Maps, and the pin maps use OpenFreeMap. The Wi-Fi, outlet and
+        laptop-friendliness notes are my own.
       </p>
       <h2>Get in touch</h2>
       <p>

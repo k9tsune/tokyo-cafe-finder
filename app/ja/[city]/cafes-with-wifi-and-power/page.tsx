@@ -4,6 +4,7 @@ import FeatureHubPage from "@/components/FeatureHubPage";
 import { getPopulatedCities } from "@/lib/db";
 import { cityHubVenues, hubWardLinks, namesSentence, HUB_LIMIT } from "@/lib/hubs";
 import { getCity } from "@/lib/cities";
+import { withSocial } from "@/lib/social";
 
 export const dynamicParams = false;
 
@@ -16,7 +17,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { city: string } }): Metadata {
   const c = getCity(params.city);
   if (!c) return {};
-  return {
+  return withSocial({
   title: `電源・Wi-Fiのある${c.nameJa}のカフェ（作業向け）`,
   description: `無料Wi-Fiと電源の両方がそろう、${c.nameJa}の作業向けカフェ。確認日つきで掲載しています。エリアや駅からしぼり込めます。`,
   alternates: {
@@ -28,7 +29,7 @@ export function generateMetadata({ params }: { params: { city: string } }): Meta
     },
   },
   openGraph: { locale: "ja_JP", url: `/ja/${c.slug}/cafes-with-wifi-and-power` },
-  };
+  }, "ja");
 }
 
 export default function Page({ params }: { params: { city: string } }) {

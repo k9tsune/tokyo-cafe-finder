@@ -18,6 +18,7 @@ import { wardNameJa } from "@/lib/ward-ja";
 import { stationNameJa, lineNameJa } from "@/lib/station-ja";
 import { cafeDescJa } from "@/lib/cafe-desc-ja";
 import { amenityJa, walkJa, checkedLabel } from "@/lib/seo";
+import { withSocial } from "@/lib/social";
 
 const d = t("ja");
 export const dynamicParams = false;
@@ -81,7 +82,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   ]
     .filter(Boolean)
     .join("。") + "。";
-  return {
+  return withSocial({
     title,
     description,
     alternates: {
@@ -89,7 +90,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       languages: { en: `/cafe/${v.slug}`, ja: `/ja/cafe/${v.slug}`, "x-default": `/cafe/${v.slug}` },
     },
     openGraph: { title, description, locale: "ja_JP", url: `/ja/cafe/${v.slug}` },
-  };
+  }, "ja");
 }
 
 export default function CafePageJa({ params }: { params: { slug: string } }) {

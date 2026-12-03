@@ -21,7 +21,7 @@ export function stripLocale(path: string): { locale: Locale; path: string } {
 }
 
 type Dict = {
-  nav: { map: string; areas: string; freeWifi: string; powerOutlets: string };
+  nav: { areas: string; map: string; freeWifi: string; powerOutlets: string };
   langName: string;
   otherLangName: string;
   search: {
@@ -74,7 +74,7 @@ type Dict = {
 };
 
 const en: Dict = {
-  nav: { map: "Tokyo Map", areas: "Tokyo Areas", freeWifi: "Free Wi-Fi", powerOutlets: "Power outlets" },
+  nav: { areas: "Areas", map: "Map", freeWifi: "Free Wi-Fi", powerOutlets: "Power outlets" },
   langName: "English",
   otherLangName: "日本語",
   search: {
@@ -170,7 +170,7 @@ const en: Dict = {
 };
 
 const ja: Dict = {
-  nav: { map: "東京マップ", areas: "東京エリア", freeWifi: "無料Wi-Fi", powerOutlets: "電源" },
+  nav: { areas: "エリア", map: "マップ", freeWifi: "無料Wi-Fi", powerOutlets: "電源" },
   langName: "日本語",
   otherLangName: "English",
   search: {

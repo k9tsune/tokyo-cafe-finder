@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import MapView, { type MapPoint } from "@/components/MapView";
-import { getAllVenues } from "@/lib/db";
+import { getVenuesByCity } from "@/lib/db";
+import { withSocial } from "@/lib/social";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "電源・Wi-Fiのある東京のカフェの地図",
   description:
     "東京で電源やWi-Fiが使えるカフェを、地図から探せます。緑のピンはWi-Fiと電源の両方があるお店です。",
@@ -12,10 +13,11 @@ export const metadata: Metadata = {
     languages: { en: "/map", ja: "/ja/map", "x-default": "/map" },
   },
   openGraph: { title: "電源・Wi-Fiのある東京のカフェの地図", locale: "ja_JP", url: "/ja/map" },
-};
+}, "ja");
 
 export default function MapPageJa() {
-  const points: MapPoint[] = getAllVenues()
+  // 東京の地図：東京のカフェのみ（他の都市は /ja/<city>/map）。
+  const points: MapPoint[] = getVenuesByCity("tokyo")
     .filter((v) => typeof v.lat === "number" && typeof v.lng === "number")
     .map((v) => ({
       slug: v.slug,

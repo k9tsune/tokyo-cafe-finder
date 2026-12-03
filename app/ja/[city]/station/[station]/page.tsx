@@ -10,6 +10,7 @@ import { breadcrumbJsonLd, JsonLd } from "@/lib/schema-org";
 import { t } from "@/lib/i18n";
 import { stationNameJa, lineNameJa } from "@/lib/station-ja";
 import { counts, checkedLabel } from "@/lib/seo";
+import { withSocial } from "@/lib/social";
 
 const d = t("ja");
 export const dynamicParams = false;
@@ -28,7 +29,7 @@ export function generateMetadata({ params }: { params: { city: string; station: 
   const c = counts(venues);
   const nearest = venues.length ? Math.min(...venues.map((v) => v.walkMinutes)) : 0;
   const checked = checkedLabel(venues, "ja");
-  return {
+  return withSocial({
     title: `${nm}周辺で作業できるカフェ${c.total}件`,
     description: `${nm}周辺のカフェ${c.total}件。Wi-Fiと電源の両方がそろうお店${c.both}件${nearest > 0 ? `、最短で徒歩${nearest}分` : ""}。近い順に並び、条件でしぼり込めます。${checked ? `${checked}確認。` : ""}`,
     alternates: {
@@ -36,7 +37,7 @@ export function generateMetadata({ params }: { params: { city: string; station: 
       languages: { en: `/${cty.slug}/station/${s.slug}`, ja: `/ja/${cty.slug}/station/${s.slug}`, "x-default": `/${cty.slug}/station/${s.slug}` },
     },
     openGraph: { title: `${nm}周辺で作業できるカフェ${c.total}件`, locale: "ja_JP", url: `/ja/${cty.slug}/station/${s.slug}` },
-  };
+  }, "ja");
 }
 
 export default function StationPageJa({ params }: { params: { city: string; station: string } }) {

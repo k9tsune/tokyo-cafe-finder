@@ -11,6 +11,7 @@ import {
   filterByFeature,
   isFeatureKey,
 } from "@/lib/seo";
+import { withSocial } from "@/lib/social";
 
 // Ward x feature pages — e.g. /tokyo/shinjuku/wifi-and-power.
 //
@@ -43,14 +44,14 @@ export function generateMetadata({ params }: { params: { city: string; area: str
   const m = FEATURE_META[params.feature].en;
   const checked = checkedLabel(venues, "en");
   const path = `/${c.slug}/${area.slug}/${params.feature}`;
-  return {
+  return withSocial({
     title: m.title(area.name, venues.length, c.name),
     description: `${m.intro(area.name, venues.length)}${checked ? ` Checked ${checked}.` : ""}`,
     alternates: {
       canonical: path,
       languages: { en: path, ja: `/ja${path}`, "x-default": path },
     },
-  };
+  }, "en");
 }
 
 export default function AreaFeaturePage({ params }: { params: { city: string; area: string; feature: string } }) {
