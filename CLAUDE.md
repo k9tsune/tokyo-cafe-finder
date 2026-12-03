@@ -16,7 +16,13 @@ default.
 - Pages are static (SSG) for SEO/GEO; the sitemap regenerates on build.
 
 ## How this runs (automation)
-- `.github/workflows/quarterly-cafe-update.yml` — quarterly refresh (every 3 months); Claude researches + gates, then opens a PR. Merging publishes (Vercel auto-deploys). The cadence itself is driven by an external scheduled task, not by cron in this repo.
+- **Scheduled Claude tasks** run the site. See `docs/automation.md` for the full guide.
+  - Monthly cafe check: 2nd of each month.
+  - Growth run, adding new wards and cities: 16th of each month.
+  - Owner's security reminder: 1st of each month.
+  - The guide also has the schedule, the roadmap, the hard rules (nothing may cost money, never invent data, protect Tokyo SEO), the playbook for adding a ward or city, and the required pre-merge checks, including `node scripts/seo-check.mjs`.
+  - Merging publishes, because Vercel auto-deploys.
+  - `.github/workflows/quarterly-cafe-update.yml` remains for manual runs.
 - `.github/workflows/claude.yml` — on-demand: mention `@claude` in a GitHub issue/PR to build a feature; it opens a PR. The build must pass before anything can publish.
 - Global brand (`WorkingCafes`): the data model already carries `city`/area, so adding cities/countries is a data operation, not a code change.
 
@@ -90,7 +96,13 @@ default.
   generated tile. So the site is never image-less, even with zero Google spend.
   On the cafe page only, `components/PlacePhoto.tsx` may swap that cover for a
   live Google Places photo (see below); if Google says no, the free cover stays.
-- **HotPepper is the preferred real-photo source — it's FREE (no metering).**
+- **HotPepper is NOT used (owner's decision, 2026-12-04). Do not set it up.**
+  - Recruit's terms forbid sign-up by an agent.
+  - Stored data must be refreshed within 24 hours.
+  - Earning income from API data needs Recruit's written OK, and the site plans to monetize.
+  - The code below stays dormant: there is no `HOTPEPPER_KEY`, so the workflow skips.
+  - It is kept only in case the owner gets written permission later.
+
   `npm run hotpepper` (needs `HOTPEPPER_KEY`, free key from Recruit Web Service)
   matches cafes and caches photo + shop URL in `data/hotpepper.json` (committed;
   NOT part of the build, so no deploy calls it). When a HotPepper photo is shown
@@ -101,7 +113,12 @@ default.
   (e.g. the quarterly update adding cafes) and, because the fetch is incremental,
   only looks up the new cafes, then commits `data/hotpepper.json`. Needs the
   `HOTPEPPER_KEY` repo secret. No manual step required when adding cafes.
-- **Google Places is OFF by default and free-tier only.** There is no monthly
+- **Status (2026-12-04): live in production, free tier only.**
+  - Google Cloud per-day caps: Text Search 30, Place Details 30, Photos 30, plus per-minute caps.
+  - The daily `places.yml` workflow adds 25 place IDs a day.
+  - `PLACES_PHOTOS_ENABLE=1` is set for Production only.
+  - Never raise these quotas or add a paid feature.
+- **Google Places is OFF by default in code and free-tier only.** There is no monthly
   credit any more: each SKU has its own free monthly cap, and the photo SKU
   (Place Details Photos) gets only 1,000. Rules:
   - **Store only place IDs.** `data/places.json` is `{ slug: placeId | null }`.

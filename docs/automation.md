@@ -1,0 +1,99 @@
+# Automation: scheduled runs, rules and the growth playbook
+
+The site is kept current by **scheduled Claude tasks** on the owner's account
+(they start a fresh session each time, so this file and `CLAUDE.md` are their
+memory). Each run works on a new branch, opens a PR, checks it, and — when it
+is allowed to — merges it. If a run cannot merge (for example its permissions
+block merging), it leaves the PR ready and tells the owner, who merges with one
+click.
+
+| Scheduled task | When (Asia/Tokyo) | What it does |
+| --- | --- | --- |
+| WorkingCafes — monthly cafe check | 2nd of each month | Re-checks the wards with the oldest `lastChecked`, adds new cafes there, marks closures, refreshes JA descriptions / access / menu / Instagram data. Data only. |
+| WorkingCafes — growth: new areas & cities | 16th of each month | Adds new wards and cities from the roadmap below (data + the small registries listed in the playbook). |
+| WorkingCafes — start Kyoto (one-off) | 2027-01-05 | Kicks off the Kyoto launch so it is live before cherry-blossom season. |
+| WorkingCafes monthly security check | 1st of each month | Reminds the owner of checks only they can do (Google Cloud billing/quotas, Vercel usage). |
+
+## Hard rules for every run
+
+**Nothing may cost money.**
+- Use only free services: GitHub (public repo, free Actions), Vercel Hobby, OpenFreeMap, the Google Maps Embed API, and the free Google Places setup that already exists.
+- Never enable a paid API, raise a Google quota, add a paid service or tier, or buy anything.
+- Google Places: the daily `places.yml` workflow looks up IDs only, for free. Live photos are capped at 30 a day in Google Cloud, which stays under the 1,000 free a month.
+- From Google, store only `place_id`.
+
+**Never invent anything.**
+- Every cafe needs at least one real source URL.
+- Never invent a floor, item, price, opening hour or turn.
+- Confidence must be honest: high means 2 or more agreeing sources. Low-confidence items go to the review queue, not to the site.
+
+**Rights**
+- Original prose only; never copy source text.
+- Images must be free-licensed (CC0, CC BY, CC BY-SA, PD, Pexels, Pixabay or Unsplash), and the author and license must be recorded.
+- Never host or embed Tabelog images.
+- Instagram: official embeds of a cafe's OWN posts only.
+- **HotPepper is not used.** Its terms forbid sign-up by an agent and earning income from its data without Recruit's written OK, and the site plans to monetize.
+
+**Protect Tokyo SEO.** Never change or delete an existing URL. Never change the title or heading *templates* of existing page types. Data-driven count changes in titles are fine.
+
+**Plain English** for ESL readers (see `CLAUDE.md`).
+
+## Required checks before a merge
+
+1. `npm ci && npm run build` passes.
+2. Run the SEO check. It must print `OK`:
+   ```sh
+   # FIRST, before changing anything (fresh checkout of main):
+   npm ci && npm run build && node scripts/seo-check.mjs snapshot /tmp/seo-before.json
+   # after your changes, on your branch:
+   npm run build && node scripts/seo-check.mjs snapshot /tmp/seo-after.json
+   node scripts/seo-check.mjs compare /tmp/seo-before.json /tmp/seo-after.json
+   ```
+   - It fails if any existing URL disappears or any canonical, hreflang or robots tag changes.
+   - The exception is a cafe marked `{ "closed": true }` in `data/cafe-details.json`.
+3. The Vercel check on the PR's head commit is `success`. That's the preview build.
+4. After merging, wait for the Vercel check on `main` to be `success`.
+
+## Growth roadmap (in order; skip what is already live)
+
+1. **Osaka review queue**: `data/collected/review-queue-osaka.json` holds 7 held-back cafes (6 in Naniwa, 1 in Yodogawa). Re-verify them, and publish those that reach high confidence.
+2. **More Osaka wards** (tourist value first):
+   - Abeno (Abeno Harukas, Tennoji south)
+   - Fukushima (west of Umeda, many cafes)
+   - Miyakojima and Joto (Kyobashi)
+   - Konohana (Universal Studios Japan)
+   - Minato (Osaka Bay, Kaiyukan)
+   - Ikuno (Tsuruhashi, Koreatown)
+   - Nishinari (Shin-Imamiya hotels)
+   - Also deepen Naniwa: Namba is under-covered.
+3. **Kyoto**: launch by the end of January 2027, before the cherry blossom in late March to early April.
+   - Wards: Shimogyo (Kyoto Station, Shijo), Nakagyo (Karasuma, Kawaramachi), Higashiyama (Gion), Sakyo, Kamigyo, Kita.
+   - Visitors move by area and bus, so the ward pages matter most. Many small traditional cafes don't allow laptops, so record that honestly.
+4. **Then Fukuoka**, then other large Japanese cities.
+5. **Cities outside Japan** (Seoul first, then Bangkok): **ask the owner first.** A new country means new languages, maps and rules, so it isn't an automatic step.
+
+Aim per growth run: about 2 new wards, or 30–60 new well-sourced cafes. Quality comes before count. An area or station page goes live only with at least 5 real cafes.
+
+## Playbook: adding a ward or a city
+
+This is the pattern of the Osaka launch (PR #20).
+
+- **Cafe data:** `data/collected/raw/<city>-<ward>.json`, with the same fields as the existing raw files. Held-back items go to `data/collected/review-queue-<city>.json`.
+- **Ward:** add an entry to `AREAS` in `scripts/build-seed.mjs`: `name`, `city`, `lat`, `lng`, and an original plain-English `intro`.
+  - Slugs must be unique across ALL cities. Osaka's Kita is `kita-osaka` because Tokyo already has `kita`. Never reuse a slug.
+- **Stations:** add entries to `STATIONS` in `scripts/build-seed.mjs`: `slug`, `lat`, `lng`, `area`, `lines`. Put precise coordinates in `data/station-coords.json` if needed.
+- **Japanese names:** add the ward name and an original JA intro to `lib/ward-ja.ts`, and the station names to `lib/station-ja.ts`.
+- **New city only:** add it to `CitySlug` and `CITIES` in `lib/cities.ts`: `slug`, `name`, `nameJa`, `areaWord`, `areaWordJa`, plus the map centre `lat`, `lng`, `zoom`.
+  - Everything else picks it up automatically from the registry: the header menu, homepage section, footer, sitemap, map page (`/<city>/map`) and `llms.txt`.
+- **Chains:** a new regional chain with 2+ locations gets a matcher and a free-licensed storefront image. See `CLAUDE.md`; if no free image exists, flag the chain in the PR instead.
+- Then run `node scripts/build-seed.mjs` and do the checks above.
+
+## What only the owner can do
+
+These can't be done by a scheduled run:
+- Google Cloud billing and quotas
+- Vercel usage and settings
+- Search Console: resubmitting the sitemap, validating fixes, reading reports
+- Anything that needs a password or a key
+
+The monthly security check reminds the owner about these.
