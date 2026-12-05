@@ -1255,3 +1255,75 @@ h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 .2em; font-weight: 700; }
 .friendly-test .card-grid > a:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(23, 23, 28, .18); }
 .friendly-test .cover-text { padding: 14px 18px 16px; }
 .friendly-test h2 { font-size: 1.55rem; letter-spacing: -.01em; }
+
+/* ==========================================================================
+   BUTTON STYLE TEST (test branch only, never merged). The ?btn= switcher in
+   app/layout.tsx sets <html data-btn="meal|ticket|soft">; no attribute =
+   today's pill style.
+   ========================================================================== */
+:root { --ink: #2a211b; --cut: 7px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) { --ink: #eadfd2; } }
+:root[data-theme="dark"] { --ink: #eadfd2; }
+
+/* 2. Meal ticket: small corners, ink outline, hard shadow; presses in. */
+html[data-btn="meal"] { --radius: 10px; --radius-sm: 8px; }
+html[data-btn="meal"] :is(.need-chip, .chip, .searchbar button[type="submit"], .near-me button, .dir-link, .directions-btn, .map-nearme) {
+  border-radius: 7px; border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink);
+  transition: transform .08s ease, box-shadow .08s ease, background .15s ease, color .15s ease;
+}
+html[data-btn="meal"] :is(.need-chip, .chip, .searchbar button[type="submit"], .near-me button, .dir-link, .directions-btn, .map-nearme):hover {
+  border-color: var(--ink); transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink);
+}
+html[data-btn="meal"] :is(.need-chip, .chip, .searchbar button[type="submit"], .near-me button, .dir-link, .directions-btn, .map-nearme):active {
+  transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink);
+}
+html[data-btn="meal"] :is(.need-chip, .chip).on,
+html[data-btn="meal"] .near-me button:hover:not(:disabled) { border-color: var(--ink); }
+html[data-btn="meal"] .searchbar input { border-radius: 7px; border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+html[data-btn="meal"] .searchbar input:focus { border-color: var(--ink); box-shadow: 3px 3px 0 var(--accent); }
+html[data-btn="meal"] :is(.theme-toggle, .site-header nav a, .site-header .nav-city > summary, .match) { border-radius: 7px; }
+html[data-btn="meal"] .seg { border-radius: 5px; }
+html[data-btn="meal"] :is(.badge, .suggestions .tag) { border-radius: 4px; }
+html[data-btn="meal"] .site-header .nav-menu { border-radius: 10px; }
+
+/* 3. Train ticket: cut corners. Fills instead of outlines, because the cut
+   would clip an outline at the corners; the focus ring sits inside. */
+html[data-btn="ticket"] { --radius: 6px; --radius-sm: 4px; }
+html[data-btn="ticket"] :is(.need-chip, .chip, .searchbar button[type="submit"], .near-me button, .dir-link, .directions-btn, .map-nearme, .theme-toggle, .site-header nav a, .site-header .nav-city > summary) {
+  border-radius: 0; border-color: transparent; box-shadow: none;
+  clip-path: polygon(var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, var(--cut) 100%, 0 calc(100% - var(--cut)), 0 var(--cut));
+}
+html[data-btn="ticket"] :is(.dir-link, .site-header nav a, .site-header .nav-city > summary) { --cut: 6px; }
+html[data-btn="ticket"] :is(.need-chip, .chip, .near-me button, .theme-toggle, .site-header nav a, .site-header .nav-city > summary):not(.on):not(.charge-cta) { background: var(--surface-2); }
+html[data-btn="ticket"] :is(.need-chip, .chip, .near-me button, .theme-toggle):not(.on):not(.charge-cta):hover { background: var(--accent-soft); border-color: transparent; }
+html[data-btn="ticket"] :is(.site-header nav a, .site-header .nav-city > summary):hover,
+html[data-btn="ticket"] .site-header .nav-city[open] > summary { background: var(--accent); color: var(--cta-fg); border-color: transparent; }
+html[data-btn="ticket"] .dir-link.ghost { background: var(--surface-2); border: 0; }
+html[data-btn="ticket"] :is(.need-chip, .chip, .searchbar button[type="submit"], .near-me button, .dir-link, .directions-btn, .map-nearme, .theme-toggle, .site-header nav a, .site-header .nav-city > summary):focus-visible { outline: 2px solid var(--fg); outline-offset: -5px; }
+html[data-btn="ticket"] .searchbar input { border-radius: 2px; }
+html[data-btn="ticket"] :is(.badge, .suggestions .tag, .match, .seg) { border-radius: 2px; }
+html[data-btn="ticket"] .site-header .nav-menu { border-radius: 6px; }
+
+/* 5. Soft square: rounded rectangles (squircle where the browser supports
+   corner-shape), matching the 14px cards. */
+html[data-btn="soft"] :is(.need-chip, .chip, .searchbar input, .searchbar button[type="submit"], .near-me button, .dir-link, .directions-btn, .map-nearme, .theme-toggle, .site-header nav a, .site-header .nav-city > summary, .match) {
+  border-radius: 12px; corner-shape: squircle;
+}
+html[data-btn="soft"] .seg { border-radius: 9px; }
+html[data-btn="soft"] :is(.badge, .suggestions .tag) { border-radius: 6px; }
+html[data-btn="soft"] .site-header .nav-menu { border-radius: 16px; }
+
+/* The switcher bar itself. */
+.btn-test-bar {
+  position: fixed; left: 10px; bottom: 10px; z-index: 80;
+  display: flex; flex-wrap: wrap; gap: 4px; align-items: center;
+  padding: 6px; font-size: .8rem; font-weight: 600;
+  background: var(--surface); color: var(--fg);
+  border: 1px solid var(--line-strong); border-radius: 8px; box-shadow: var(--shadow);
+}
+.btn-test-bar a { padding: 5px 9px; border-radius: 5px; color: var(--fg); }
+.btn-test-bar a:hover { text-decoration: none; background: var(--accent-soft); }
+html:not([data-btn]) .btn-test-bar .bt-pill,
+html[data-btn="meal"] .btn-test-bar .bt-meal,
+html[data-btn="ticket"] .btn-test-bar .bt-ticket,
+html[data-btn="soft"] .btn-test-bar .bt-soft { background: var(--cta-bg); color: var(--cta-fg); }

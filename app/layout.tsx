@@ -61,11 +61,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   preload("/skyline.svg", { as: "image", fetchPriority: "high", type: "image/svg+xml" });
 
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body>
         <Script id="theme-init" strategy="beforeInteractive">
-          {`try{var t=localStorage.getItem('wc-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}try{var p=location.pathname;if(p==='/ja'||p.indexOf('/ja/')===0)document.documentElement.lang='ja';}catch(e){}`}
+          {`try{var t=localStorage.getItem('wc-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}try{var p=location.pathname;if(p==='/ja'||p.indexOf('/ja/')===0)document.documentElement.lang='ja';}catch(e){}try{var m=location.search.match(/[?&]btn=(pill|meal|ticket|soft)(?:&|$)/);var b=m?m[1]:localStorage.getItem('wc-btn-test');if(m)localStorage.setItem('wc-btn-test',m[1]);if(b&&b!=='pill')document.documentElement.setAttribute('data-btn',b);}catch(e){}`}
         </Script>
+        {/* BUTTON STYLE TEST (test branch only): switch styles on any page. */}
+        <nav className="btn-test-bar" aria-label="Button style test">
+          <span>Buttons:</span>
+          <a className="bt-pill" href="?btn=pill">Now</a>
+          <a className="bt-meal" href="?btn=meal">2 Meal ticket</a>
+          <a className="bt-ticket" href="?btn=ticket">3 Train ticket</a>
+          <a className="bt-soft" href="?btn=soft">5 Soft square</a>
+        </nav>
         <header className="site-header">
           {/* Decorative Tokyo skyline behind the wordmark and nav. Scales to the
               header height so the tallest towers are never cut; recolours via a
