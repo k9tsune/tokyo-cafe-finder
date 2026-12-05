@@ -8490,11 +8490,11 @@
     "address": "3-8-3 Nishi-Gotanda, Shinagawa-ku, Tokyo",
     "areaSlug": "shinagawa",
     "stationSlugs": [
-      "fudomae-station"
+      "fudo-mae-station"
     ],
     "lat": 35.6236,
     "lng": 139.7163,
-    "nearestStation": "Fudomae Station",
+    "nearestStation": "Fudo-mae Station",
     "walkMinutes": 0,
     "businessHours": "10:00-18:00 (cafe), bar in the evening",
     "priceBand": "¥¥",
@@ -9457,11 +9457,11 @@
     "address": "2-43 Senju, Someno Building 2F, Adachi-ku, Tokyo",
     "areaSlug": "adachi",
     "stationSlugs": [
-      "kitasenju-station"
+      "kita-senju-station"
     ],
     "lat": 35.749677,
     "lng": 139.804872,
-    "nearestStation": "Kitasenju Station",
+    "nearestStation": "Kita-senju Station",
     "walkMinutes": 0,
     "priceBand": "¥¥",
     "hasWifi": true,
@@ -18040,11 +18040,11 @@
     "address": "42-1 Senju-Asahicho, Ekia Kitasenju (Tobu Station), Adachi-ku, Tokyo 120-0026",
     "areaSlug": "adachi",
     "stationSlugs": [
-      "kitasenju-station"
+      "kita-senju-station"
     ],
     "lat": 35.749677,
     "lng": 139.804872,
-    "nearestStation": "Kitasenju Station",
+    "nearestStation": "Kita-senju Station",
     "walkMinutes": 1,
     "businessHours": "7:00-22:30 daily",
     "priceBand": "¥¥",

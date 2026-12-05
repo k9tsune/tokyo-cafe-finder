@@ -34,6 +34,10 @@ with one click on GitHub.
 - **HotPepper is not used.** Its terms forbid sign-up by an agent and earning income from its data without Recruit's written OK, and the site plans to monetize.
 
 **Protect Tokyo SEO.** Never change or delete an existing URL. Never change the title or heading *templates* of existing page types. Data-driven count changes in titles are fine.
+- One exception: two pages for the same place, such as one station under two spellings (Kita-senju / Kitasenju, merged 2026-12-05).
+  - Use the official spelling in the raw data, so the extra page goes away.
+  - Add a permanent redirect from the old address to the kept page in `redirects()` in `next.config.js`, for both the EN and the `/ja` page.
+  - List the merge in the PR's FLAGGED section, so the owner sees it.
 
 **Plain English** for ESL readers (see `CLAUDE.md`).
 
@@ -49,7 +53,9 @@ with one click on GitHub.
    node scripts/seo-check.mjs compare /tmp/seo-before.json /tmp/seo-after.json
    ```
    - It fails if any existing URL disappears or any canonical, hreflang or robots tag changes.
-   - The exception is a cafe marked `{ "closed": true }` in `data/cafe-details.json`.
+   - The exceptions:
+     - a cafe marked `{ "closed": true }` in `data/cafe-details.json`
+     - a merged page with a permanent redirect in `next.config.js` to a page that still exists
 3. The Vercel check on the PR's head commit is `success`. That's the preview build.
 4. After the owner merges, the Vercel check on `main` should reach `success`. That's the production deploy.
 

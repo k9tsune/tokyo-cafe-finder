@@ -1122,14 +1122,6 @@
     "lng": 139.790897
   },
   {
-    "slug": "fudomae-station",
-    "name": "Fudomae Station",
-    "lineNames": [],
-    "areaSlug": "shinagawa",
-    "lat": 35.6236,
-    "lng": 139.7163
-  },
-  {
     "slug": "nogizaka-station",
     "name": "Nogizaka Station",
     "lineNames": [],
@@ -1240,14 +1232,6 @@
     "areaSlug": "shinjuku",
     "lat": 35.690551,
     "lng": 139.69257
-  },
-  {
-    "slug": "kitasenju-station",
-    "name": "Kitasenju Station",
-    "lineNames": [],
-    "areaSlug": "adachi",
-    "lat": 35.749677,
-    "lng": 139.804872
   },
   {
     "slug": "ueno-hirokoji-station",
