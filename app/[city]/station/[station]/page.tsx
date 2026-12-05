@@ -24,7 +24,9 @@ export function generateMetadata({ params }: { params: { city: string; station: 
   if (!cty || !s || cityOfArea(s.areaSlug) !== cty.slug) return {};
   const venues = getVenuesByStation(s.slug);
   const c = counts(venues);
-  const nearest = venues.length ? Math.min(...venues.map((v) => v.walkMinutes)) : 0;
+  // walkMinutes 0 means "not known", so leave those out when finding the closest.
+  const walks = venues.map((v) => v.walkMinutes).filter((m) => m > 0);
+  const nearest = walks.length ? Math.min(...walks) : 0;
   const checked = checkedLabel(venues, "en");
   return withSocial({
     title: `${c.total} laptop-friendly cafes near ${s.name}`,

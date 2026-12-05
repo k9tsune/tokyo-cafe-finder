@@ -20,6 +20,18 @@ const nextConfig = {
       },
     ];
   },
+  // Pages that were merged into another page. Permanent (308) redirects keep
+  // their links and search traffic. scripts/seo-check.mjs accepts a removed
+  // page only when it is listed here.
+  async redirects() {
+    return [
+      // 2026-12-05: one station had two pages because of two spellings.
+      { source: "/tokyo/station/kitasenju-station", destination: "/tokyo/station/kita-senju-station", permanent: true },
+      { source: "/ja/tokyo/station/kitasenju-station", destination: "/ja/tokyo/station/kita-senju-station", permanent: true },
+      { source: "/tokyo/station/fudomae-station", destination: "/tokyo/station/fudo-mae-station", permanent: true },
+      { source: "/ja/tokyo/station/fudomae-station", destination: "/ja/tokyo/station/fudo-mae-station", permanent: true },
+    ];
+  },
 };
 
 module.exports = nextConfig;
