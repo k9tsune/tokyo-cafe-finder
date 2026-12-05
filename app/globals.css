@@ -1294,11 +1294,11 @@ html[data-btn="ticket"] :is(.need-chip, .chip, .searchbar button[type="submit"],
   clip-path: polygon(var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, var(--cut) 100%, 0 calc(100% - var(--cut)), 0 var(--cut));
 }
 html[data-btn="ticket"] :is(.dir-link, .site-header nav a, .site-header .nav-city > summary) { --cut: 6px; }
-html[data-btn="ticket"] :is(.need-chip, .chip, .near-me button, .theme-toggle, .site-header nav a, .site-header .nav-city > summary):not(.on):not(.charge-cta) { background: var(--surface-2); }
+html[data-btn="ticket"] :is(.need-chip, .chip, .near-me button, .theme-toggle, .site-header nav a, .site-header .nav-city > summary):not(.on):not(.charge-cta) { background: color-mix(in srgb, var(--fg) 12%, var(--surface)); }
 html[data-btn="ticket"] :is(.need-chip, .chip, .near-me button, .theme-toggle):not(.on):not(.charge-cta):hover { background: var(--accent-soft); border-color: transparent; }
 html[data-btn="ticket"] :is(.site-header nav a, .site-header .nav-city > summary):hover,
 html[data-btn="ticket"] .site-header .nav-city[open] > summary { background: var(--accent); color: var(--cta-fg); border-color: transparent; }
-html[data-btn="ticket"] .dir-link.ghost { background: var(--surface-2); border: 0; }
+html[data-btn="ticket"] .dir-link.ghost { background: color-mix(in srgb, var(--fg) 12%, var(--surface)); border: 0; }
 html[data-btn="ticket"] :is(.need-chip, .chip, .searchbar button[type="submit"], .near-me button, .dir-link, .directions-btn, .map-nearme, .theme-toggle, .site-header nav a, .site-header .nav-city > summary):focus-visible { outline: 2px solid var(--fg); outline-offset: -5px; }
 html[data-btn="ticket"] .searchbar input { border-radius: 2px; }
 html[data-btn="ticket"] :is(.badge, .suggestions .tag, .match, .seg) { border-radius: 2px; }
