@@ -1,28 +1,5 @@
 [
   {
-    "name": "Jikabaisen Coffee Kurami",
-    "nameJa": "自家焙煎珈琲 蔵味",
-    "areaSlug": "setagaya",
-    "ward": "Setagaya",
-    "nearestStation": "Sangenjaya",
-    "walkMinutes": 3,
-    "address": "2-13-19 Sangenjaya, Setagaya-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "7:30-22:00 (last order 21:00)",
-    "priceBand": "¥¥",
-    "description": "A calm self-roasting coffee shop that opens early, with free Wi-Fi and power outlets at some seats, good for a long work session.",
-    "confidence": "high",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://goworkship.com/magazine/sangenzyaya-cafe-wifi-dengen/",
-      "https://yutolog.com/sangenjaya-kurami"
-    ]
-  },
-  {
     "name": "a-bridge Sangenjaya",
     "nameJa": "エーブリッジ 三軒茶屋店",
     "areaSlug": "setagaya",
@@ -175,52 +152,6 @@
     "lastChecked": "2026-08-01",
     "sources": [
       "https://office.yield-marketing.co.jp/coworking/recommended-ogikubo-workcafe/"
-    ]
-  },
-  {
-    "name": "Cafe nota nova Nakano",
-    "nameJa": "カフェ ノタ ノヴァ 中野店",
-    "areaSlug": "nakano",
-    "ward": "Nakano",
-    "nearestStation": "Nakano",
-    "walkMinutes": 5,
-    "address": "4-3-1 Nakano, Book First Nakano 2F, Nakano-ku, Tokyo (north exit)",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "many",
-    "laptopFriendly": true,
-    "businessHours": "10:00-21:00 (last order 20:30)",
-    "priceBand": "¥¥",
-    "description": "A large cafe with about 100 seats above a bookstore, with free Wi-Fi and power outlets at every seat, made for work and study.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-nakano-workcafe/",
-      "https://r.gnavi.co.jp/7eu78uw60000/"
-    ]
-  },
-  {
-    "name": "Crochet Cafe",
-    "nameJa": "クロシェットカフェ",
-    "areaSlug": "nakano",
-    "ward": "Nakano",
-    "nearestStation": "Nakano",
-    "walkMinutes": 5,
-    "address": "4-3-1 Nakano, Nakano Sunquore 1F, Nakano-ku, Tokyo (north exit)",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "10:00-19:30 (closed Saturdays)",
-    "priceBand": "¥¥",
-    "description": "A quiet cafe with about 31 seats known for fresh-baked waffles, with free Wi-Fi and power outlets at some seats.",
-    "confidence": "high",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-nakano-workcafe/",
-      "https://goworkship.com/magazine/nakano-cafe-dengen-wifi/"
     ]
   },
   {
@@ -402,7 +333,8 @@
     "sources": [
       "https://goworkship.com/magazine/kamata-cafe-dengen-wifi/",
       "https://tabelog.com/tokyo/A1315/A131503/13274139/",
-      "https://www.olympic-corp.co.jp/gcr/shop.php"
+      "https://www.olympic-corp.co.jp/gcr/shop.php",
+      "https://office.yield-marketing.co.jp/coworking/recommended-kamata-workcafe/"
     ]
   },
   {

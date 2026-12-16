@@ -277,28 +277,6 @@
     ]
   },
   {
-    "name": "Komeda's Coffee Shinjuku-sanchome",
-    "nameJa": "コメダ珈琲店 新宿三丁目店",
-    "areaSlug": "shinjuku",
-    "ward": "Shinjuku",
-    "nearestStation": "Shinjuku-sanchome",
-    "walkMinutes": 2,
-    "address": "Shinjuku 3-chome, Shinjuku-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "7:00-23:00 daily",
-    "priceBand": "¥¥",
-    "description": "A comfortable branch of the Komeda coffee chain with roomy booth seating, free Wi-Fi and outlets, though it often has a wait at peak times.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://goworkship.com/magazine/shinjuku-nomado/"
-    ]
-  },
-  {
     "name": "Paul Bassett Shinjuku",
     "nameJa": "ポール・バセット 新宿店",
     "areaSlug": "shinjuku",
@@ -363,7 +341,8 @@
     "confidence": "medium",
     "lastChecked": "2026-08-01",
     "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-kagurazaka-workcafe/"
+      "https://office.yield-marketing.co.jp/coworking/recommended-kagurazaka-workcafe/",
+      "https://office.yield-marketing.co.jp/coworking/recommended-tokyo-workcafe/"
     ]
   },
   {

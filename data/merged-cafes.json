@@ -1,0 +1,31 @@
+{
+  "_about": "Cafe listings merged into another listing because they were the same shop listed twice. Key = removed page slug, value = the slug it now redirects to (English and Japanese pages, permanent). next.config.js reads this file; scripts/seo-check.mjs then accepts the removed pages. Added 2026-12-16.",
+  "redirects": {
+    "excelsior-cafe-kanda-kita-guchi": "excelsior-caffe-kanda-kitaguchi",
+    "excelsior-cafe-nihonbashi-1-chome": "excelsior-caffe-nihonbashi-1-chome",
+    "excelsior-cafe-osaki-think-park": "excelsior-caffe-osaki-think-park",
+    "doutor-coffee-beans-akabane": "doutor-coffee-shop-beans-akabane",
+    "starbucks-coffee-circles-ginza": "starbucks-circles-ginza",
+    "selfcafe-otsuka-ekiminami": "self-cafe-otsuka-ekiminami",
+    "cafe-nota-nova-nakano": "cafe-notanova-nakano",
+    "starbucks-coffee-beans-akabane": "starbucks-beans-akabane",
+    "kohikan-ojima-2": "kohikan-ojima",
+    "starbucks-coffee-shibuya-modi": "starbucks-shibuya-modi",
+    "starbucks-coffee-gate-city-osaki": "starbucks-gate-city-osaki",
+    "komedas-coffee-kitasenju-honcho-center-dori": "komedas-coffee-kita-senju-honcho",
+    "sd-coffee": "sd-coffee-kita-senju",
+    "coffee-aristocrat-edinburgh": "coffee-kizoku-edinburgh",
+    "mcdonalds-higashi-shinjuku-station": "mcdonalds-higashi-shinjuku-ekimae",
+    "jonathans-shibuya-shinnan-guchi": "jonathans-shibuya-shin-minamiguchi",
+    "jikabaisen-coffee-kurami": "kurami-self-roast-cafe",
+    "crochet-cafe": "clochette-cafe",
+    "en": "en-kuramae",
+    "komedas-coffee-shinjuku-sanchome": "komedas-coffee-shinjuku-3-chome",
+    "ueshima-coffee-ten-aoyama": "ueshima-coffee-aoyama",
+    "starbucks-tokyo-skytree-solamachi-east-6f": "starbucks-tokyo-skytree-town-solamachi-east-6f",
+    "starbucks-korakuen-laqua": "starbucks-tokyo-dome-city-laqua",
+    "toki-cafe": "toki-cafe-kagurazaka",
+    "grain-coffee-roaster-kamata": "grain-coffee-roaster-kanhachi-kamata",
+    "starbucks-tobu-narimasu-station": "starbucks-coffee-equia-narimasu"
+  }
+}

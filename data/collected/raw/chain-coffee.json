@@ -4,8 +4,8 @@
     "nameJa": "エクセルシオール カフェ 神田北口店",
     "areaSlug": "chiyoda",
     "ward": "Chiyoda",
-    "nearestStation": "Awajicho",
-    "walkMinutes": null,
+    "nearestStation": "Kanda",
+    "walkMinutes": 1,
     "address": "3-19-8 Uchikanda, Sakurai Building 2F, Chiyoda-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
@@ -14,11 +14,15 @@
     "laptopFriendly": true,
     "businessHours": "Weekdays 6:30-21:00, Sat/Sun/Hol 7:20-20:00",
     "priceBand": "¥",
-    "description": "A quiet second-floor cafe near Kanda with free Wi-Fi and power outlets, good for a short work stop.",
-    "confidence": "medium",
+    "description": "A roomy 100-seat Excelsior near Kanda's north exit providing Wi-Fi and outlets for laptop sessions.",
+    "confidence": "high",
     "lastChecked": "2026-08-01",
     "sources": [
+      "https://goworkship.com/magazine/kanda-cafe-dengen-wifi/",
       "https://search-maps.com/charge_wifi/stores/16eea71b83c/"
+    ],
+    "nearbyStations": [
+      "Awajicho"
     ]
   },
   {
@@ -93,19 +97,21 @@
     "areaSlug": "chuo",
     "ward": "Chuo",
     "nearestStation": "Nihonbashi",
-    "walkMinutes": null,
-    "address": "1-2-6 Nihonbashi, Kuroekoya Kokubun Building 1F, Chuo-ku, Tokyo",
-    "hasWifi": null,
-    "wifiType": "none",
+    "walkMinutes": 2,
+    "address": "Nihonbashi 1-2-6 Kuroeya Kokubu Bldg 1F, Chuo-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
-    "laptopFriendly": false,
-    "businessHours": "",
+    "laptopFriendly": true,
+    "businessHours": "Weekdays 7:00-22:00, Sat/Sun/Hol 8:00-21:00",
     "priceBand": "¥",
-    "description": "This Nihonbashi cafe has power outlets to charge your phone or laptop, but no Wi-Fi is listed.",
-    "confidence": "medium",
+    "description": "A large 84-seat Excelsior a couple of minutes from Nihonbashi Station with free Wi-Fi and outlets at counter and table seats, opening early for morning work.",
+    "confidence": "high",
     "lastChecked": "2026-08-01",
     "sources": [
+      "https://office.yield-marketing.co.jp/coworking/recommended-nihonbashi-workcafe/",
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=5000115",
       "https://search-maps.com/charge_wifi/stores/16eea71b4f9/"
     ]
   },
@@ -489,20 +495,21 @@
     "areaSlug": "shinagawa",
     "ward": "Shinagawa",
     "nearestStation": "Osaki",
-    "walkMinutes": 1,
+    "walkMinutes": 2,
     "address": "2-1-1 Osaki, Think Park Tower 2F, Shinagawa-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "",
+    "businessHours": "Mon-Fri 7:00-22:00, Sat-Sun 8:00-20:00",
     "priceBand": "¥",
-    "description": "A cafe in Think Park Tower by Osaki Station with free Wi-Fi and power outlets.",
-    "confidence": "medium",
+    "description": "A bright high-ceilinged Excelsior inside Think Park Tower offering free Wi-Fi and outlets across its roughly 90 seats.",
+    "confidence": "high",
     "lastChecked": "2026-08-01",
     "sources": [
-      "https://search-maps.com/charge_wifi/stores/19f8337d626/"
+      "https://search-maps.com/charge_wifi/stores/19f8337d626/",
+      "https://goworkship.com/magazine/osaki-cafe-dengen-wifi/"
     ]
   },
   {
@@ -745,28 +752,6 @@
     "lastChecked": "2026-08-01",
     "sources": [
       "https://search-maps.com/charge_wifi/stores/16eea71b356/"
-    ]
-  },
-  {
-    "name": "Doutor Coffee Beans Akabane",
-    "nameJa": "ドトールコーヒーショップ ビーンズ赤羽店",
-    "areaSlug": "kita",
-    "ward": "Kita",
-    "nearestStation": "Akabane",
-    "walkMinutes": 1,
-    "address": "1-1-1 Akabane, Beans Akabane, Kita-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "",
-    "priceBand": "¥",
-    "description": "A Doutor in the Beans Akabane building at Akabane Station with free Wi-Fi and outlets.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://search-maps.com/charge_wifi/stores/16eea7189a9/"
     ]
   },
   {

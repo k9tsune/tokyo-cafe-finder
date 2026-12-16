@@ -300,30 +300,6 @@
     ]
   },
   {
-    "name": "Starbucks Coffee Shibuya Modi",
-    "nameJa": "スターバックスコーヒー 渋谷モディ店",
-    "areaSlug": "shibuya",
-    "ward": "Shibuya",
-    "nearestStation": "Shibuya Station",
-    "walkMinutes": 5,
-    "address": "Shibuya Modi, 1-21-3 Jinnan, Shibuya-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "Roughly matches Shibuya Modi building hours",
-    "priceBand": "¥¥",
-    "description": "One of the better Shibuya Starbucks branches for working, with free Wi-Fi and actual power outlets across its large floor, unlike many nearby Starbucks that have Wi-Fi but no outlets.",
-    "confidence": "high",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://everyday-starbucks.com/2022/11/18/shibuya-modi/",
-      "https://number333.org/2016/01/05/shibuya-wifi-cafe-starbucks-modi/",
-      "https://haveagood.holiday/plans/585834"
-    ]
-  },
-  {
     "name": "Dean & Deluca Cafe Shibuya Stream",
     "nameJa": "ディーン&デルーカ カフェ 渋谷ストリーム店",
     "areaSlug": "shibuya",

@@ -355,28 +355,6 @@
     ]
   },
   {
-    "name": "Kohikan Ojima",
-    "nameJa": "珈琲館 大島店",
-    "areaSlug": "koto",
-    "ward": "Koto",
-    "nearestStation": "Ojima",
-    "walkMinutes": 2,
-    "address": "6-8-23 Ojima, Suzuki Bldg 1F, Koto-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "7:30-21:00",
-    "priceBand": "¥¥",
-    "description": "A Kohikan coffee house in Ojima with free Wi-Fi and power outlets, open from early morning until night.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://search-maps.com/charge_wifi/stores/16eea71c5ee/"
-    ]
-  },
-  {
     "name": "Tully's Coffee Ariake Garden",
     "nameJa": "タリーズコーヒー 有明ガーデン店",
     "areaSlug": "koto",

@@ -255,29 +255,6 @@
     ]
   },
   {
-    "name": "Jonathan's Shibuya Shinnan-guchi",
-    "nameJa": "ジョナサン 渋谷駅新南口店",
-    "areaSlug": "shibuya",
-    "ward": "Shibuya",
-    "nearestStation": "Shibuya Station",
-    "walkMinutes": null,
-    "address": "3-26-21 Shibuya, Tokyu Stay Shibuya Shinnan-guchi 1F, Shibuya-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "Hours vary; see official store page",
-    "priceBand": "¥¥",
-    "description": "A family restaurant near the new south exit of Shibuya Station with free Wi-Fi, a power outlet at roughly one of every three to four seats, and a drink bar.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://oasis.mogya.com/spot/skylark_020389",
-      "https://www.watch.impress.co.jp/docs/news/1387993.html"
-    ]
-  },
-  {
     "name": "Jonathan's Nishi-Shinjuku",
     "nameJa": "ジョナサン 西新宿店",
     "areaSlug": "shinjuku",

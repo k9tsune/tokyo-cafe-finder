@@ -112,28 +112,6 @@
     ]
   },
   {
-    "name": "Starbucks Korakuen LaQua",
-    "nameJa": "スターバックス コーヒー 後楽園ラクーア店",
-    "areaSlug": "bunkyo",
-    "ward": "Bunkyo",
-    "nearestStation": "Korakuen",
-    "walkMinutes": 2,
-    "address": "1-1-1 Kasuga, LaQua, Bunkyo-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": null,
-    "powerDensity": "none",
-    "laptopFriendly": true,
-    "businessHours": "",
-    "priceBand": "¥¥",
-    "description": "A Starbucks in the LaQua complex at Tokyo Dome City with confirmed free Wi-Fi, though outlet availability is undocumented so assume none.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://search-maps.com/charge_wifi/wifi_near_station/%E5%BE%8C%E6%A5%BD%E5%9C%92/"
-    ]
-  },
-  {
     "name": "Cafe Veloce Kasuga Station Front",
     "nameJa": "カフェ・ベローチェ 春日駅前店",
     "areaSlug": "bunkyo",

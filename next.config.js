@@ -1,3 +1,7 @@
+// Cafes that were listed twice (the same shop under two spellings). Each removed
+// listing's slug maps to the slug of the listing that was kept.
+const mergedCafes = require("./data/merged-cafes.json").redirects;
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -30,6 +34,14 @@ const nextConfig = {
       { source: "/ja/tokyo/station/kitasenju-station", destination: "/ja/tokyo/station/kita-senju-station", permanent: true },
       { source: "/tokyo/station/fudomae-station", destination: "/tokyo/station/fudo-mae-station", permanent: true },
       { source: "/ja/tokyo/station/fudomae-station", destination: "/ja/tokyo/station/fudo-mae-station", permanent: true },
+      // 2026-12-16: Oshiage station also had a second page as "Oshiage (Skytree)".
+      { source: "/tokyo/station/oshiage-skytree-station", destination: "/tokyo/station/oshiage-station", permanent: true },
+      { source: "/ja/tokyo/station/oshiage-skytree-station", destination: "/ja/tokyo/station/oshiage-station", permanent: true },
+      // 2026-12-16: cafes listed twice. The removed listing's page goes to the kept one.
+      ...Object.entries(mergedCafes).flatMap(([from, to]) => [
+        { source: `/cafe/${from}`, destination: `/cafe/${to}`, permanent: true },
+        { source: `/ja/cafe/${from}`, destination: `/ja/cafe/${to}`, permanent: true },
+      ]),
     ];
   },
 };

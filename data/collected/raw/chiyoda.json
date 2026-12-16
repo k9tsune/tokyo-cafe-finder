@@ -112,28 +112,6 @@
     ]
   },
   {
-    "name": "Excelsior Cafe Kanda Kita-guchi",
-    "nameJa": "エクセルシオール カフェ 神田北口店",
-    "areaSlug": "chiyoda",
-    "ward": "Chiyoda",
-    "nearestStation": "Kanda",
-    "walkMinutes": 1,
-    "address": "3-19-8 Uchikanda, Chiyoda-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "Mon-Fri 6:30-21:00, Sat-Sun 8:00-20:00",
-    "priceBand": "¥",
-    "description": "A roomy 100-seat Excelsior near Kanda's north exit providing Wi-Fi and outlets for laptop sessions.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://goworkship.com/magazine/kanda-cafe-dengen-wifi/"
-    ]
-  },
-  {
     "name": "Blossom & Bouquet Akihabara UDX",
     "nameJa": "ブロッサム&ブーケ 秋葉原UDX店",
     "areaSlug": "chiyoda",

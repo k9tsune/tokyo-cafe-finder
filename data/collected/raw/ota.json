@@ -1,28 +1,5 @@
 [
   {
-    "name": "Grain Coffee Roaster Kamata",
-    "nameJa": "GRAIN COFFEE ROASTER 環八蒲田店",
-    "areaSlug": "ota",
-    "ward": "Ota",
-    "nearestStation": "Keikyu Kamata",
-    "walkMinutes": 9,
-    "address": "4-42-8 Kamata, Olympic Kamata 1F, Ota-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "many",
-    "laptopFriendly": true,
-    "businessHours": "10:00-18:30",
-    "priceBand": "¥",
-    "description": "A roaster-cafe attached to an Olympic store with outlets at essentially every seat and free Wi-Fi, though one source flags its listing status as unconfirmed so check before visiting.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-kamata-workcafe/",
-      "https://tabelog.com/tokyo/A1315/A131503/13274139/"
-    ]
-  },
-  {
     "name": "Cafe ig",
     "nameJa": "カフェアイジー",
     "areaSlug": "ota",

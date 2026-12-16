@@ -100,20 +100,21 @@
     "ward": "Toshima",
     "nearestStation": "Otsuka",
     "walkMinutes": 2,
-    "address": "2-46-3 Minami-Otsuka, Toshima-ku, Tokyo",
+    "address": "Otsuka Green Bldg 6F, 2-46-3 Minami-Otsuka, Toshima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "many",
     "laptopFriendly": true,
-    "businessHours": "Unmanned self-service; open long hours (varies by store)",
+    "businessHours": "6:00-24:00",
     "priceBand": "¥",
     "description": "An unmanned self-service work cafe where buying one drink lets you stay as long as you like, with a power outlet at every seat and free Wi-Fi.",
     "confidence": "high",
     "lastChecked": "2026-08-01",
     "sources": [
       "https://selfcafe.jp/",
-      "https://ikebukuro-times.com/archives/self-cafe-otsuka.html"
+      "https://ikebukuro-times.com/archives/self-cafe-otsuka.html",
+      "https://selfcafe.jp/blog/cafe/202512051846/"
     ]
   },
   {
@@ -357,28 +358,6 @@
     "businessHours": "10:00-20:00",
     "priceBand": "¥¥",
     "description": "A study and work cafe in Kojimachi built for focused work, with a power outlet at every seat and free Wi-Fi.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-tokyo-workcafe/"
-    ]
-  },
-  {
-    "name": "TOKI CAFE",
-    "nameJa": "TOKI CAFE",
-    "areaSlug": "shinjuku",
-    "ward": "Shinjuku",
-    "nearestStation": "Iidabashi",
-    "walkMinutes": 3,
-    "address": "2-12 Kagurazaka, Shinjuku-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "many",
-    "laptopFriendly": true,
-    "businessHours": "9:00-22:30",
-    "priceBand": "¥¥",
-    "description": "A study and work cafe in Kagurazaka with a power outlet at every seat and free Wi-Fi, with a discounted student plan.",
     "confidence": "medium",
     "lastChecked": "2026-08-01",
     "sources": [

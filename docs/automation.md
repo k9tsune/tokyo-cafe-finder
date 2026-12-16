@@ -38,6 +38,14 @@ with one click on GitHub.
   - Use the official spelling in the raw data, so the extra page goes away.
   - Add a permanent redirect from the old address to the kept page in `redirects()` in `next.config.js`, for both the EN and the `/ja` page.
   - List the merge in the PR's FLAGGED section, so the owner sees it.
+- The same goes for one cafe listed twice under two spellings (26 merged 2026-12-16). `node scripts/check-duplicates.mjs` finds them.
+  - Combine the two raw records into one. Keep the slug with the official or clearer name, and take the better-sourced facts from both: station, walk time, address, hours, Wi-Fi and outlets.
+  - Keep every source. If the records disagree on Wi-Fi or outlets (one says yes, one says no), set it to `null`.
+  - Delete the other record, and remove its slug from `data/places.json` and `data/cafe-descriptions-ja.json`.
+  - Add `"<removed-slug>": "<kept-slug>"` to `data/merged-cafes.json`. `next.config.js` turns it into permanent redirects for both the EN and the `/ja` page.
+  - If the removed record was the only cafe at a station, keep that station page by listing it in the kept record's `nearbyStations` (only when it is within about 15 minutes' walk). Otherwise redirect the station page too.
+  - If the pair is really two shops (for example two floors of one mall), add it to `data/not-duplicates.json` instead.
+  - List the merge in the PR's FLAGGED section.
 
 **Plain English** for ESL readers (see `CLAUDE.md`).
 
@@ -55,9 +63,10 @@ with one click on GitHub.
    - It fails if any existing URL disappears or any canonical, hreflang or robots tag changes.
    - The exceptions:
      - a cafe marked `{ "closed": true }` in `data/cafe-details.json`
-     - a merged page with a permanent redirect in `next.config.js` to a page that still exists
-3. The Vercel check on the PR's head commit is `success`. That's the preview build.
-4. After the owner merges, the Vercel check on `main` should reach `success`. That's the production deploy.
+     - a merged page with a permanent redirect in `next.config.js` (or `data/merged-cafes.json`) to a page that still exists
+3. `node scripts/check-duplicates.mjs` prints `OK`, so no cafe is listed twice.
+4. The Vercel check on the PR's head commit is `success`. That's the preview build.
+5. After the owner merges, the Vercel check on `main` should reach `success`. That's the production deploy.
 
 ## Growth roadmap (in order; skip what is already live)
 

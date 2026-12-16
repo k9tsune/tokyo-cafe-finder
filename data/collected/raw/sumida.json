@@ -183,29 +183,6 @@
     ]
   },
   {
-    "name": "Starbucks Tokyo Skytree Solamachi East 6F",
-    "nameJa": "スターバックスコーヒー 東京スカイツリータウン・ソラマチ東6階店",
-    "areaSlug": "sumida",
-    "ward": "Sumida",
-    "nearestStation": "Oshiage",
-    "walkMinutes": 5,
-    "address": "1-1-2 Oshiage, Tokyo Skytree Town Solamachi 6F, Sumida-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "counter",
-    "laptopFriendly": true,
-    "businessHours": "10:00-23:00 (LO 22:30)",
-    "priceBand": "¥¥",
-    "description": "A Solamachi-mall Starbucks with free Wi-Fi and outlets confined mainly to the counter seats, some facing the Skytree, so grab a powered spot early on busy days.",
-    "confidence": "high",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/",
-      "https://dwifi.mapion.co.jp/b/d_wifi/info/BA832391"
-    ]
-  },
-  {
     "name": "Genba Kissaten",
     "nameJa": "現場喫茶",
     "areaSlug": "sumida",

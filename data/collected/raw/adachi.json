@@ -42,7 +42,9 @@
     "lastChecked": "2026-08-01",
     "sources": [
       "https://goworkship.com/magazine/kitasenju-cafe-wifi-dengen/",
-      "https://office.yield-marketing.co.jp/coworking/recommended-kitasenju-workcafe/"
+      "https://office.yield-marketing.co.jp/coworking/recommended-kitasenju-workcafe/",
+      "https://search-maps.com/charge_wifi/stores/186388cd281/",
+      "https://kkkkrk.com/https-kkkkrk-com-comedainfo-tokyo/"
     ]
   },
   {
@@ -300,13 +302,13 @@
     ]
   },
   {
-    "name": "Sd Coffee Kita-senju",
+    "name": "SD Coffee Kita-senju",
     "nameJa": "エスディコーヒー 北千住",
     "areaSlug": "adachi",
     "ward": "Adachi",
     "nearestStation": "Kita-senju",
-    "walkMinutes": 5,
-    "address": "Senju, Adachi-ku, Tokyo",
+    "walkMinutes": 3,
+    "address": "4-19-11 Senju, Surpass Building 1F, Adachi-ku, Tokyo (west exit)",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,

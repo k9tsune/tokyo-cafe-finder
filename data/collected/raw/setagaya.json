@@ -58,14 +58,15 @@
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "7:30-22:00",
+    "businessHours": "7:30-22:00 (last order 21:00)",
     "priceBand": "¥¥",
     "description": "A calm self-roasting coffee shop with a limited number of outlets that reviewers describe as an easy place to stay a while and work.",
     "confidence": "high",
     "lastChecked": "2026-08-01",
     "sources": [
       "https://goworkship.com/magazine/sangenzyaya-cafe-wifi-dengen/",
-      "https://sanchaba.tokyo/life/wifi-dengen-matome/"
+      "https://sanchaba.tokyo/life/wifi-dengen-matome/",
+      "https://yutolog.com/sangenjaya-kurami"
     ]
   },
   {

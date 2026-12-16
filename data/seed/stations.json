@@ -340,6 +340,17 @@
     "lng": 139.737184
   },
   {
+    "slug": "kanda-station",
+    "name": "Kanda Station",
+    "lineNames": [
+      "JR Yamanote",
+      "Ginza"
+    ],
+    "areaSlug": "chiyoda",
+    "lat": 35.691173,
+    "lng": 139.770641
+  },
+  {
     "slug": "awajicho-station",
     "name": "Awajicho Station",
     "lineNames": [],
@@ -552,17 +563,6 @@
     "lng": 139.7662
   },
   {
-    "slug": "kanda-station",
-    "name": "Kanda Station",
-    "lineNames": [
-      "JR Yamanote",
-      "Ginza"
-    ],
-    "areaSlug": "chiyoda",
-    "lat": 35.691173,
-    "lng": 139.770641
-  },
-  {
     "slug": "akihabara-station",
     "name": "Akihabara Station",
     "lineNames": [
@@ -718,20 +718,6 @@
     "areaSlug": "chiyoda",
     "lat": 35.686041,
     "lng": 139.730644
-  },
-  {
-    "slug": "iidabashi-station",
-    "name": "Iidabashi Station",
-    "lineNames": [
-      "JR Chuo-Sobu",
-      "Tozai",
-      "Yurakucho",
-      "Namboku",
-      "Toei Oedo"
-    ],
-    "areaSlug": "shinjuku",
-    "lat": 35.701835,
-    "lng": 139.745143
   },
   {
     "slug": "ogikubo-south-exit-station",
@@ -910,14 +896,6 @@
     "lng": 139.798214
   },
   {
-    "slug": "higashi-shinjuku-station",
-    "name": "Higashi-Shinjuku Station",
-    "lineNames": [],
-    "areaSlug": "shinjuku",
-    "lat": 35.698915,
-    "lng": 139.707593
-  },
-  {
     "slug": "meiji-jingumae-station",
     "name": "Meiji-jingumae Station",
     "lineNames": [],
@@ -1056,6 +1034,20 @@
     "areaSlug": "taito",
     "lat": 35.697403,
     "lng": 139.784427
+  },
+  {
+    "slug": "iidabashi-station",
+    "name": "Iidabashi Station",
+    "lineNames": [
+      "JR Chuo-Sobu",
+      "Tozai",
+      "Yurakucho",
+      "Namboku",
+      "Toei Oedo"
+    ],
+    "areaSlug": "shinjuku",
+    "lat": 35.701835,
+    "lng": 139.745143
   },
   {
     "slug": "yotsuya-sanchome-station",
@@ -1330,6 +1322,14 @@
     "lng": 139.636
   },
   {
+    "slug": "ojima-station",
+    "name": "Ojima Station",
+    "lineNames": [],
+    "areaSlug": "koto",
+    "lat": 35.689905,
+    "lng": 139.83565
+  },
+  {
     "slug": "higashi-ojima-station",
     "name": "Higashi-Ojima Station",
     "lineNames": [],
@@ -1362,14 +1362,6 @@
     "lng": 139.807042
   },
   {
-    "slug": "ojima-station",
-    "name": "Ojima Station",
-    "lineNames": [],
-    "areaSlug": "koto",
-    "lat": 35.689905,
-    "lng": 139.83565
-  },
-  {
     "slug": "kokusai-tenjijo-station",
     "name": "Kokusai-tenjijo Station",
     "lineNames": [],
@@ -1400,6 +1392,14 @@
     "areaSlug": "minato",
     "lat": 35.62753,
     "lng": 139.778896
+  },
+  {
+    "slug": "higashi-shinjuku-station",
+    "name": "Higashi-Shinjuku Station",
+    "lineNames": [],
+    "areaSlug": "shinjuku",
+    "lat": 35.698915,
+    "lng": 139.707593
   },
   {
     "slug": "shin-okubo-station",
@@ -1960,14 +1960,6 @@
     "areaSlug": "chiyoda",
     "lat": 35.673621,
     "lng": 139.741419
-  },
-  {
-    "slug": "oshiage-skytree-station",
-    "name": "Oshiage (Skytree) Station",
-    "lineNames": [],
-    "areaSlug": "sumida",
-    "lat": 35.710702,
-    "lng": 139.812935
   },
   {
     "slug": "minami-senju-station",

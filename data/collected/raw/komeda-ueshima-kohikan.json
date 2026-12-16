@@ -5,7 +5,7 @@
     "areaSlug": "shinjuku",
     "ward": "Shinjuku",
     "nearestStation": "Shinjuku-Sanchome",
-    "walkMinutes": null,
+    "walkMinutes": 2,
     "address": "3-1-16 Shinjuku, Keio Shinjuku Oiwake Dai-2 Building 2F, Shinjuku-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
@@ -19,7 +19,8 @@
     "lastChecked": "2026-08-01",
     "sources": [
       "https://search-maps.com/charge_wifi/stores/18638b552ab/",
-      "https://kkkkrk.com/https-kkkkrk-com-comedainfo-tokyo/"
+      "https://kkkkrk.com/https-kkkkrk-com-comedainfo-tokyo/",
+      "https://goworkship.com/magazine/shinjuku-nomado/"
     ]
   },
   {
@@ -111,29 +112,6 @@
     "lastChecked": "2026-08-01",
     "sources": [
       "https://search-maps.com/charge_wifi/stores/18638b51304/",
-      "https://kkkkrk.com/https-kkkkrk-com-comedainfo-tokyo/"
-    ]
-  },
-  {
-    "name": "Komeda's Coffee Kitasenju Honcho Center Dori",
-    "nameJa": "コメダ珈琲店 北千住本町センター通り店",
-    "areaSlug": "adachi",
-    "ward": "Adachi",
-    "nearestStation": "Kita-senju",
-    "walkMinutes": null,
-    "address": "2-43 Senju, Someno Building 2F, Adachi-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "",
-    "priceBand": "¥¥",
-    "description": "A Komeda cafe on the Kitasenju shopping street with free Wi-Fi and power outlets at some seats.",
-    "confidence": "high",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://search-maps.com/charge_wifi/stores/186388cd281/",
       "https://kkkkrk.com/https-kkkkrk-com-comedainfo-tokyo/"
     ]
   },
@@ -233,7 +211,7 @@
     "areaSlug": "minato",
     "ward": "Minato",
     "nearestStation": "Omotesando",
-    "walkMinutes": null,
+    "walkMinutes": 2,
     "address": "3-5-14 Kita-Aoyama, Aoyama Suzuki Glass Building 1F, Minato-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
@@ -246,7 +224,8 @@
     "confidence": "high",
     "lastChecked": "2026-08-01",
     "sources": [
-      "https://shop.ufs.co.jp/ufs/spot/detail?code=3717"
+      "https://shop.ufs.co.jp/ufs/spot/detail?code=3717",
+      "https://office.yield-marketing.co.jp/coworking/recommended-omotesando-workcafe/"
     ]
   },
   {
@@ -540,8 +519,8 @@
     "nameJa": "珈琲館 大島店",
     "areaSlug": "koto",
     "ward": "Koto",
-    "nearestStation": "Higashi-Ojima",
-    "walkMinutes": null,
+    "nearestStation": "Ojima",
+    "walkMinutes": 2,
     "address": "6-8-23 Ojima, Suzuki Building 1F, Koto-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
@@ -550,11 +529,14 @@
     "laptopFriendly": true,
     "businessHours": "7:30-21:00",
     "priceBand": "¥¥",
-    "description": "A Kohikan coffee house near Higashi-Ojima Station with free Wi-Fi and power outlets.",
+    "description": "A Kohikan coffee house in Ojima with free Wi-Fi and power outlets, open from early morning until night.",
     "confidence": "medium",
     "lastChecked": "2026-08-01",
     "sources": [
       "https://search-maps.com/charge_wifi/stores/16eea71c5ee/"
+    ],
+    "nearbyStations": [
+      "Higashi-Ojima"
     ]
   },
   {
