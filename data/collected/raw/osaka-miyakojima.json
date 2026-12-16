@@ -1,0 +1,240 @@
+[
+  {
+    "name": "Doutor Coffee Shop Kyobashi Station North Exit",
+    "nameJa": "ドトールコーヒーショップ 京橋駅北口店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "walkMinutes": 2,
+    "address": "3-5-2 Higashinodamachi, Miyakojima-ku, Osaka",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "many",
+    "laptopFriendly": true,
+    "businessHours": "Mon-Fri 6:45-22:00; Sat/Sun/holidays 7:30-22:00",
+    "priceBand": "¥",
+    "description": "Two-floor Doutor by the north exit of Kyobashi Station with free Wi-Fi, big shared tables and many seats with outlets. It opens at 6:45 on weekdays, so it is a good cheap choice before work.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://asakatsu-shiyo.com/kyobashi/",
+      "https://odekeke.com/kyobashi-study-cafe/",
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ]
+  },
+  {
+    "name": "Starbucks Coffee Kyobashi Keihan Mall",
+    "nameJa": "スターバックス コーヒー 京橋 京阪モール店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "walkMinutes": 4,
+    "address": "2-1-38 Higashinodamachi, Miyakojima-ku, Osaka, Keihan Mall 2F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Mon-Fri 7:00-23:00; Sat/Sun/holidays 8:00-23:00",
+    "priceBand": "¥",
+    "description": "Large Starbucks with 93 seats on the second floor of the Keihan Mall, next to Keihan Kyobashi Station. It has outlets and free Wi-Fi and stays open until 23:00.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://asakatsu-shiyo.com/kyobashi/",
+      "https://odekeke.com/kyobashi-study-cafe/",
+      "https://www.h9v.net/tag/%E4%BA%AC%E6%A9%8B/",
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ]
+  },
+  {
+    "name": "Starbucks Coffee Kyobashi Coms Garden",
+    "nameJa": "スターバックス コーヒー コムズガーデン店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "walkMinutes": 3,
+    "address": "2-6-1 Higashinodamachi, Miyakojima-ku, Osaka, Coms Garden B2F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Mon-Fri 7:00-22:00; Sat/Sun/holidays 8:00-22:00",
+    "priceBand": "¥",
+    "description": "Starbucks on floor B2 of the Coms Garden underground mall, with free Wi-Fi and many single seats. Only some of the seats have outlets, so look for those first.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://asakatsu-shiyo.com/kyobashi/",
+      "https://www.h9v.net/tag/%E4%BA%AC%E6%A9%8B/"
+    ]
+  },
+  {
+    "name": "Komeda's Coffee Kyobashi Coms Garden",
+    "nameJa": "コメダ珈琲店 京橋コムズガーデン店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "walkMinutes": 1,
+    "address": "2-6-1 Higashinodamachi, Miyakojima-ku, Osaka, Coms Garden B2F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "7:00-23:00 daily",
+    "priceBand": "¥¥",
+    "description": "Komeda coffee house in the Coms Garden underground mall, right by exit 3 of Kyobashi Station, with sofa seats, free Wi-Fi and outlets. It is open from 7:00 to 23:00 every day.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://asakatsu-shiyo.com/kyobashi/"
+    ]
+  },
+  {
+    "name": "McDonald's Kyobashi",
+    "nameJa": "マクドナルド 京橋店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "nearbyStations": [
+      "Osaka Business Park"
+    ],
+    "walkMinutes": 1,
+    "address": "2-4-14 Katamachi, Miyakojima-ku, Osaka",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "6:00-24:00 daily",
+    "priceBand": "¥",
+    "description": "Big McDonald's one minute from Kyobashi Station, open from 6:00 to midnight, with free Wi-Fi and some seats with outlets.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://asakatsu-shiyo.com/kyobashi/"
+    ]
+  },
+  {
+    "name": "Work & Cafe Shugo",
+    "nameJa": "ワーク アンド カフェ SHUGO ヴィアインプライム大阪京橋店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "nearbyStations": [
+      "Osaka Business Park"
+    ],
+    "walkMinutes": 3,
+    "address": "2-2-53 Katamachi, Miyakojima-ku, Osaka, Via Inn Prime Osaka Kyobashi 2F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "laptopFriendly": true,
+    "businessHours": "Breakfast buffet 6:30-10:00; cafe 11:00-20:00 (last entry 19:00)",
+    "description": "Work cafe on the second floor of the Via Inn Prime hotel, three minutes from JR Kyobashi Station. The single counter seats have outlets. Mornings are for the breakfast buffet, so come after 11:00 if you want to work.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://asakatsu-shiyo.com/kyobashi/",
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ]
+  },
+  {
+    "name": "Self-Cafe Kyobashi Kita",
+    "nameJa": "セルフカフェ 京橋北店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "walkMinutes": 9,
+    "address": "5-15-5 Higashinodamachi, Miyakojima-ku, Osaka, Ono Mansion 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "many",
+    "laptopFriendly": true,
+    "open24h": true,
+    "businessHours": "24 hours",
+    "priceBand": "¥",
+    "description": "Quiet cafe with no staff, open 24 hours, about nine minutes from JR Kyobashi Station. Buy one drink and stay as long as you like, with fast Wi-Fi and an outlet at every seat.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://selfcafe.jp/",
+      "https://note.com/li_fe_igaku/n/nea05337a503c",
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ]
+  },
+  {
+    "name": "Benkyo Cafe Osaka Kyobashi",
+    "nameJa": "勉強カフェ 大阪京橋コムズガーデン前",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "walkMinutes": 1,
+    "address": "2-9-1 Higashinodamachi, Miyakojima-ku, Osaka, 4F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "5:00-24:00 (staff on site Mon-Fri 12:00-21:00, Sat/Sun/holidays 12:00-18:00)",
+    "priceBand": "¥¥",
+    "description": "Quiet study lounge one minute from exit 4 of Kyobashi Station, with Wi-Fi, outlets and free drinks. You can book a seat by the hour online. Talking and calls are not allowed at the desks.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://www.instabase.jp/space/8811690326",
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ]
+  },
+  {
+    "name": "GARB DRESSING",
+    "nameJa": "GARB DRESSING",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "walkMinutes": 2,
+    "address": "1-2-1 Higashinodamachi, Miyakojima-ku, Osaka",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "description": "Cafe two minutes from JR Kyobashi Station with free Wi-Fi and outlets. I could not confirm the opening hours, so check the shop's own website before you go.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
+    ]
+  },
+  {
+    "name": "Starbucks Coffee Keihan Kyobashi Station Katamachi Exit",
+    "nameJa": "スターバックス コーヒー 京阪京橋駅片町口店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "nearbyStations": [
+      "Osaka Business Park"
+    ],
+    "walkMinutes": 6,
+    "address": "1-6-1 Higashinodamachi, Miyakojima-ku, Osaka, K Buratto",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": false,
+    "powerDensity": "none",
+    "laptopFriendly": false,
+    "businessHours": "7:00-22:30 daily",
+    "priceBand": "¥",
+    "description": "Starbucks about six minutes from Kyobashi Station, open until 22:30 with free Wi-Fi. Two guides say it has no outlets, so choose the Keihan Mall or Coms Garden branch if you need power.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://asakatsu-shiyo.com/kyobashi/",
+      "https://www.h9v.net/tag/%E4%BA%AC%E6%A9%8B/"
+    ]
+  }
+]

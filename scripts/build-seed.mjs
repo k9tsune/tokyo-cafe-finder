@@ -115,11 +115,18 @@ const STATIONS = {
   "Nishi-Ohashi":         { slug: "nishi-ohashi",         lat: 34.6723, lng: 135.4947, area: "nishi",       lines: ["Nagahori Tsurumi-ryokuchi"] },
   "Nishi-Nagahori":       { slug: "nishi-nagahori",       lat: 34.6766, lng: 135.4929, area: "nishi",       lines: ["Sennichimae", "Nagahori Tsurumi-ryokuchi"] },
   "Tennoji":              { slug: "tennoji",              lat: 34.6464, lng: 135.5135, area: "tennoji",     lines: ["JR Osaka Loop", "Midosuji", "Tanimachi"] },
-  "Osaka-Abenobashi":     { slug: "osaka-abenobashi",     lat: 34.6457, lng: 135.5136, area: "tennoji",     lines: ["Kintetsu Minami-Osaka"] },
+  "Osaka-Abenobashi":     { slug: "osaka-abenobashi",     lat: 34.6457, lng: 135.5136, area: "abeno",       lines: ["Kintetsu Minami-Osaka"] },
   "Uehommachi":           { slug: "uehommachi",           lat: 34.6671, lng: 135.5191, area: "tennoji",     lines: ["Kintetsu Osaka", "Sennichimae"] },
   "Shin-Osaka":           { slug: "shin-osaka",           lat: 34.7338, lng: 135.5003, area: "yodogawa",    lines: ["Tokaido Shinkansen", "JR Kyoto", "Midosuji"] },
   "Nishinakajima-Minamigata": { slug: "nishinakajima-minamigata", lat: 34.7259, lng: 135.4983, area: "yodogawa", lines: ["Midosuji", "Hankyu Kyoto"] },
   "Juso":                 { slug: "juso",                 lat: 34.7213, lng: 135.4834, area: "yodogawa",    lines: ["Hankyu Kobe", "Hankyu Takarazuka", "Hankyu Kyoto"] },
+  // Tokyo also has a Kyobashi Station, and Fukushima is a city in Tohoku, so
+  // these two carry "(Osaka)" in the name and in the URL.
+  "Fukushima (Osaka)":    { slug: "fukushima-osaka",      lat: 34.6972, lng: 135.4867, area: "fukushima",   lines: ["JR Osaka Loop", "Hanshin"] },
+  "Shin-Fukushima":       { slug: "shin-fukushima",       lat: 34.6956, lng: 135.4867, area: "fukushima",   lines: ["JR Tozai"] },
+  "Noda-Hanshin":         { slug: "noda-hanshin",         lat: 34.6942, lng: 135.4755, area: "fukushima",   lines: ["Sennichimae", "Hanshin"] },
+  "Kyobashi (Osaka)":     { slug: "kyobashi-osaka",       lat: 34.6966, lng: 135.5343, area: "miyakojima",  lines: ["JR Osaka Loop", "JR Tozai", "Keihan", "Nagahori Tsurumi-ryokuchi"] },
+  "Osaka Business Park":  { slug: "osaka-business-park",  lat: 34.6911, lng: 135.5300, area: "chuo-osaka",  lines: ["Nagahori Tsurumi-ryokuchi"] },
 };
 
 // Look up station metadata by canonical name, so both "Shibuya" and
@@ -243,11 +250,23 @@ const AREAS = {
   },
   tennoji: {
     name: "Tennoji", city: "osaka", lat: 34.6530, lng: 135.5180,
-    intro: "Tennoji ward centres on the Tennoji and Osaka-Abenobashi station complex, including the cafes inside Abeno Harukas and the Mio and Hoop buildings — a few of which sit just over the line in Abeno ward, and each listing shows its real address. Uehommachi and Tamatsukuri add a quieter handful. Filter for Wi-Fi, outlets, or both.",
+    intro: "Most cafes in Tennoji ward are close to Tennoji Station: in the Mio buildings, in the Abechika underground mall and beside Tennoji Park. Two more are at Uehommachi Station to the north. Abeno Harukas, Hoop and Q's Mall are just across the road in Abeno ward, so look at the Abeno page for the cafes inside them. Filter for Wi-Fi, outlets, or both.",
+  },
+  abeno: {
+    name: "Abeno", city: "osaka", lat: 34.6420, lng: 135.5150,
+    intro: "Abeno ward starts right across the road from Tennoji Station. Most cafes here are in or next to three big buildings: Abeno Harukas, Hoop and Q's Mall. Nearly all of them have Wi-Fi, and most have outlets at some seats. If you need a private room or a place to work at night, there are also two manga and internet cafes by the station. Filter for Wi-Fi, outlets, or both.",
   },
   yodogawa: {
     name: "Yodogawa", city: "osaka", lat: 34.7270, lng: 135.4880,
     intro: "Yodogawa ward is Shin-Osaka — the shinkansen hub, where business-traveller cafes cluster inside and around the station buildings — plus local Juso and Nishinakajima-Minamigata. Good odds of an outlet near the platforms. Filter for Wi-Fi, outlets, or both.",
+  },
+  fukushima: {
+    name: "Fukushima", city: "osaka", lat: 34.6945, lng: 135.4800,
+    intro: "Fukushima ward is one stop west of Osaka Station on the JR Osaka Loop Line, and you can also walk here from Umeda in about 15 to 20 minutes. The cafes are in two groups: small coffee shops and hotel cafes around Fukushima and Shin-Fukushima stations, and a mix of shopping-centre and local cafes around Noda-Hanshin. About half of them are independent, so check the closing day first. Filter for Wi-Fi, outlets, or both.",
+  },
+  miyakojima: {
+    name: "Miyakojima", city: "osaka", lat: 34.7010, lng: 135.5300,
+    intro: "The cafes listed for Miyakojima ward are all around Kyobashi, a busy station where the JR Osaka Loop Line meets the Keihan line to Kyoto. You can choose from big chains in the Keihan Mall and the Coms Garden underground mall, a hotel work cafe, a quiet study lounge, and a cafe that is open 24 hours. Almost every cafe here has both Wi-Fi and outlets. Osaka Business Park is a short walk south, in Chuo ward. Filter for Wi-Fi, outlets, or both.",
   },
 };
 

@@ -32,6 +32,7 @@
     "areaSlug": "naniwa",
     "ward": "Naniwa",
     "nearestStation": "Namba",
+    "walkMinutes": 5,
     "address": "2-1-4 Shikitsuhigashi, Naniwa-ku, Osaka (なんばEKIKAN / 大阪府大阪市浪速区敷津東2-1-4)",
     "hasWifi": true,
     "wifiType": "free",
@@ -129,20 +130,22 @@
     "areaSlug": "naniwa",
     "ward": "Naniwa",
     "nearestStation": "Namba",
+    "walkMinutes": 4,
     "address": "2-10-70 Nambanaka, Naniwa-ku, Osaka (なんばパークス T-terrace 2階 / 大阪府大阪市浪速区難波中2-10-70)",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
-    "powerDensity": "some",
+    "powerDensity": "counter",
     "laptopFriendly": true,
     "businessHours": "08:00-22:30",
     "priceBand": "¥¥",
-    "description": "Tea-focused Starbucks on the Namba Parks terrace level; one blog puts the usable outlets at the large table just inside the entrance, so arrive early for them.",
+    "description": "Tea-focused Starbucks on the 2nd-floor terrace of Namba Parks with about 115 seats, rebuilt in September 2025. Only the counter seats have outlets. Weekday daytime is usually the easiest time to find a seat.",
     "confidence": "medium",
-    "lastChecked": "2026-10-28",
+    "lastChecked": "2026-12-16",
     "sources": [
       "https://store.starbucks.co.jp/detail-4539/",
-      "https://delicious-experience.info/nanba-powercafe/"
+      "https://www.h9v.net/%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B9%E5%BA%97/",
+      "https://anna-media.jp/archives/1082619"
     ]
   },
   {
@@ -151,6 +154,7 @@
     "areaSlug": "naniwa",
     "ward": "Naniwa",
     "nearestStation": "Namba",
+    "walkMinutes": 3,
     "address": "2-11-35 Nambanaka, Naniwa-ku, Osaka (ヤマダ電機LABI1なんば1F / 大阪府大阪市浪速区難波中2-11-35)",
     "hasWifi": true,
     "wifiType": "free",
@@ -214,6 +218,7 @@
     "areaSlug": "naniwa",
     "ward": "Naniwa",
     "nearestStation": "Namba",
+    "walkMinutes": 10,
     "address": "2-4-7 Nambanaka, Naniwa-ku, Osaka (馬場ビル3F / 大阪府大阪市浪速区難波中2-4-7 馬場ビル3F)",
     "hasWifi": true,
     "wifiType": "free",
@@ -233,6 +238,7 @@
     "areaSlug": "naniwa",
     "ward": "Naniwa",
     "nearestStation": "Namba",
+    "walkMinutes": 5,
     "address": "2-1-4 Shikitsuhigashi, Naniwa-ku, Osaka (なんばEKIKAN / 大阪府大阪市浪速区敷津東2-1-4)",
     "hasWifi": true,
     "wifiType": "free",
@@ -263,6 +269,121 @@
     "sources": [
       "https://map.mcdonalds.co.jp/map/27040",
       "https://www.bushikaku.net/article/6689/"
+    ]
+  },
+  {
+    "name": "McDonald's JR Namba Station-mae (OCAT)",
+    "nameJa": "マクドナルド JR難波駅前店",
+    "areaSlug": "naniwa",
+    "ward": "Naniwa",
+    "nearestStation": "Namba",
+    "walkMinutes": 2,
+    "address": "1-4-1 Minatomachi B1, Naniwa-ku, Osaka (OCAT / 〒556-0017 大阪府大阪市浪速区湊町1-4-1 B1)",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": false,
+    "powerDensity": "none",
+    "businessHours": "6:30-23:00 daily",
+    "priceBand": "¥",
+    "description": "Basement McDonald's in the OCAT bus terminal building at JR Namba, with 55 seats and free Wi-Fi. It opens at 6:30, so it is handy before an early bus or train. Outlets are not listed.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://map.mcdonalds.co.jp/map/27146",
+      "https://www.navitime.co.jp/poi?spot=01133-27146",
+      "https://www.bushikaku.net/article/6689/"
+    ]
+  },
+  {
+    "name": "Tully's Coffee Yamada Denki Namba",
+    "nameJa": "タリーズコーヒー ヤマダ電機なんば店",
+    "areaSlug": "naniwa",
+    "ward": "Naniwa",
+    "nearestStation": "Namba",
+    "walkMinutes": 3,
+    "address": "2-11-35 Nambanaka 2F, Naniwa-ku, Osaka (〒556-0011 大阪府大阪市浪速区難波中2-11-35 2F)",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": false,
+    "powerDensity": "none",
+    "businessHours": "10:00-21:00 daily",
+    "priceBand": "¥",
+    "description": "Second-floor Tully's inside the LABI1 electronics store, three minutes from Namba Station, with free Wi-Fi. Outlets are not listed, but you can rent a phone battery (ChargeSpot) there.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://shop.tullys.co.jp/detail/1680338",
+      "https://shop.tullys.co.jp/osaka",
+      "https://delicious-experience.info/nanba-powercafe/"
+    ]
+  },
+  {
+    "name": "Starbucks Coffee Namba Parks 6F",
+    "nameJa": "スターバックス コーヒー なんばパークス6階店",
+    "areaSlug": "naniwa",
+    "ward": "Naniwa",
+    "nearestStation": "Namba",
+    "walkMinutes": 2,
+    "address": "2-10-70 Nambanaka, Naniwa-ku, Osaka (なんばパークス6階 / 〒556-0011 大阪府大阪市浪速区難波中2-10-70)",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": false,
+    "powerDensity": "none",
+    "laptopFriendly": false,
+    "businessHours": "10:00-22:30; irregular closing days",
+    "priceBand": "¥¥",
+    "description": "Starbucks made for families on the 6th floor of Namba Parks, with 91 seats and a play space for children. It has free Wi-Fi and is open until 22:30, but outlets are not listed, so it is better for a break than for work.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://store.starbucks.co.jp/detail-4570/",
+      "https://tabelog.com/en/osaka/A2701/A270202/27151624/",
+      "https://anna-media.jp/archives/1082619"
+    ]
+  },
+  {
+    "name": "Saint Marc Cafe Osaka Nipponbashi 4-chome",
+    "nameJa": "サンマルクカフェ 大阪日本橋四丁目店",
+    "areaSlug": "naniwa",
+    "ward": "Naniwa",
+    "nearestStation": "Nipponbashi",
+    "walkMinutes": 10,
+    "address": "4-8-12 Nipponbashi, Naniwa-ku, Osaka (大阪府大阪市浪速区日本橋4-8-12)",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": false,
+    "powerDensity": "none",
+    "laptopFriendly": false,
+    "businessHours": "8:00-20:00",
+    "priceBand": "¥",
+    "description": "Saint Marc cafe with 56 non-smoking seats on the south side of the Den Den Town electronics street, five minutes on foot from Ebisucho Station or ten from Nipponbashi Station. It has Wi-Fi, but the outlets are reported as blocked and not for customers, so come with a full battery.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://www.saint-marc-hd.com/saintmarccafe/shop/503/",
+      "https://oasis.mogya.com/spot/entry_40076"
+    ]
+  },
+  {
+    "name": "Hollys Cafe Namba",
+    "nameJa": "ホリーズカフェ なんば店",
+    "areaSlug": "naniwa",
+    "ward": "Naniwa",
+    "nearestStation": "Namba",
+    "address": "2-2-12 Nambanaka, Naniwa-ku, Osaka 556-0011, Arima Building 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "8:00-22:30 daily",
+    "priceBand": "¥",
+    "description": "Ground-floor Hollys near Nankai Namba Station, all non-smoking, with free Wi-Fi and outlets on the chain's own store list. It is open every day until 22:30.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://hollys-corp.jp/shop/",
+      "https://tabelog.com/grouplst/G01140/osaka/A2701/"
     ]
   }
 ]

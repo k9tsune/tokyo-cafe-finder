@@ -231,6 +231,11 @@ export const STATION_JA: Record<string, string> = {
   "Shin-Osaka Station": "新大阪駅",
   "Nishinakajima-Minamigata Station": "西中島南方駅",
   "Juso Station": "十三駅",
+  "Fukushima (Osaka) Station": "福島駅（大阪）",
+  "Shin-Fukushima Station": "新福島駅",
+  "Noda-Hanshin Station": "野田阪神駅",
+  "Kyobashi (Osaka) Station": "京橋駅（大阪）",
+  "Osaka Business Park Station": "大阪ビジネスパーク駅",
 };
 
 export function stationNameJa(name: string): string {
@@ -248,6 +253,13 @@ export const LINE_JA: Record<string, string> = {
   "Tokyo Monorail": "東京モノレール", "Tokyu Meguro": "東急目黒線", "Tokyu Oimachi": "東急大井町線",
   "Tokyu Toyoko": "東急東横線", "Tozai": "東西線", "Tsukuba Express": "つくばエクスプレス",
   "Yurakucho": "有楽町線", "Yurikamome": "ゆりかもめ",
+  // Osaka
+  "JR Osaka": "JR大阪駅", "JR Osaka Loop": "JR大阪環状線", "JR Tozai": "JR東西線", "JR Kyoto": "JR京都線",
+  "Midosuji": "御堂筋線", "Tanimachi": "谷町線", "Yotsubashi": "四つ橋線", "Chuo": "中央線",
+  "Sennichimae": "千日前線", "Sakaisuji": "堺筋線", "Nagahori Tsurumi-ryokuchi": "長堀鶴見緑地線",
+  "Hankyu": "阪急線", "Hankyu Kobe": "阪急神戸線", "Hankyu Takarazuka": "阪急宝塚線", "Hankyu Kyoto": "阪急京都線",
+  "Hanshin": "阪神本線", "Hanshin Namba": "阪神なんば線", "Keihan": "京阪線", "Nankai": "南海線",
+  "Kintetsu": "近鉄線", "Kintetsu Osaka": "近鉄大阪線", "Kintetsu Minami-Osaka": "近鉄南大阪線",
 };
 
 export function lineNameJa(name: string): string {

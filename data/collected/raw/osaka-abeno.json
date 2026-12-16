@@ -1,0 +1,387 @@
+[
+  {
+    "name": "Caffe Ciao Presso Abeno Harukas",
+    "nameJa": "カフェ チャオプレッソ あべのハルカス店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Osaka-Abenobashi",
+    "nearbyStations": [
+      "Tennoji"
+    ],
+    "walkMinutes": 1,
+    "address": "1-1-43 Abenosuji, Abeno-ku, Osaka, Abeno Harukas 17F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Weekdays 7:00-20:00; Sat/Sun/holidays 8:00-20:00",
+    "description": "A 95-seat station-tower cafe on the 17th floor whose single-person centre and window tables carry outlets, with paid one-person booths if you need quiet for calls.",
+    "confidence": "high",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://ciaopresso.com/shop/",
+      "https://tabi-cafe.com/9651/",
+      "https://office.yield-marketing.co.jp/coworking/recommended-tennoji-workcafe/",
+      "https://vokka.jp/19896",
+      "https://cafe-coffee-lab.com/37607.html"
+    ]
+  },
+  {
+    "name": "Ciao Presso & Cookhouse Abenobashi East Exit",
+    "nameJa": "チャオプレッソ＆クックハウス あべの橋駅東口店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Osaka-Abenobashi",
+    "nearbyStations": [
+      "Tennoji"
+    ],
+    "walkMinutes": 1,
+    "address": "Time's Place Abeno, outside the underground east ticket gates, Kintetsu Osaka-Abenobashi Station, Abeno-ku, Osaka",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "many",
+    "laptopFriendly": true,
+    "businessHours": "7:00-21:00 (last order 20:30); Sat/Sun/holidays 7:00-20:00",
+    "description": "A bakery and cafe in one, in the underground walkway outside the ticket gates. It has plenty of seats and outlets, and it is often fairly empty because few people notice it.",
+    "confidence": "high",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://ciaopresso.com/shop/",
+      "https://muginekoblog.online/sagyoubasho/"
+    ]
+  },
+  {
+    "name": "Ciao Presso & Cookhouse Abenobashi West Exit",
+    "nameJa": "チャオプレッソ＆クックハウス あべの橋駅西口店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Osaka-Abenobashi",
+    "nearbyStations": [
+      "Tennoji"
+    ],
+    "walkMinutes": 1,
+    "address": "1-1-43 Abenosuji, Abeno-ku, Osaka (outside the west ticket gates of Osaka-Abenobashi Station)",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "7:00-21:00 (last order 20:30)",
+    "description": "A smaller west-gate counterpart to the east-exit branch, useful when that one fills up, with the same operator-confirmed Wi-Fi and outlets.",
+    "confidence": "medium",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://ciaopresso.com/shop/"
+    ]
+  },
+  {
+    "name": "McDonald's Abeno Hoop",
+    "nameJa": "マクドナルド あべのHoop店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Osaka-Abenobashi",
+    "nearbyStations": [
+      "Tennoji"
+    ],
+    "walkMinutes": 2,
+    "address": "1-2-30 Abenosuji, Abeno-ku, Osaka, Abeno Hoop B1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "laptopFriendly": true,
+    "businessHours": "7:00-23:00",
+    "priceBand": "¥",
+    "description": "A bright 171-seat basement branch where the counter and solo seats carry the outlets; lunchtime fills with students, so mid-afternoon is the better window.",
+    "confidence": "high",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://map.mcdonalds.co.jp/map/27758",
+      "https://www.justnoles.com/%E3%81%82%E3%81%B9%E3%81%AE%EF%BD%88%EF%BD%8F%EF%BD%8F%EF%BD%90%E5%BA%97/",
+      "https://vokka.jp/19896"
+    ]
+  },
+  {
+    "name": "Kohikan Tennoji",
+    "nameJa": "珈琲館 天王寺店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Tennoji",
+    "nearbyStations": [
+      "Osaka-Abenobashi"
+    ],
+    "walkMinutes": 3,
+    "address": "1-5-36 Abenosuji, Abeno-ku, Osaka 545-0052, Abeno Center Building B2F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "7:30-22:00; Sat 8:00-22:00; Sun/holidays 8:00-21:00",
+    "description": "A quiet basement siphon-coffee house whose operator lists both free Wi-Fi and customer-use outlets, and it opens at 7:30 for early starts.",
+    "confidence": "high",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://c-united.co.jp/store/detail/086009/",
+      "https://office.yield-marketing.co.jp/coworking/recommended-tennoji-workcafe/",
+      "https://vokka.jp/19896"
+    ]
+  },
+  {
+    "name": "Komeda's Coffee Abeno",
+    "nameJa": "コメダ珈琲店 あべの店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Tennoji",
+    "nearbyStations": [
+      "Osaka-Abenobashi"
+    ],
+    "walkMinutes": 2,
+    "address": "1-6-1 Abenosuji, Abeno-ku, Osaka, Via Abeno Walk 105",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "7:00-23:00 (last order 22:30)",
+    "priceBand": "¥¥",
+    "description": "Roomy booth seating and a 7:00-to-23:00 day make this the longest-opening full-service cafe I verified with both Wi-Fi and outlets near Tennoji.",
+    "confidence": "high",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://asakatsu-shiyo.com/tennoji/",
+      "https://vokka.jp/19896"
+    ]
+  },
+  {
+    "name": "Holly's Cafe Abeno Hoop",
+    "nameJa": "ホリーズカフェ あべのHoop店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Osaka-Abenobashi",
+    "nearbyStations": [
+      "Tennoji"
+    ],
+    "walkMinutes": 1,
+    "address": "1-2-30 Abenosuji, Abeno-ku, Osaka 545-0052, Hoop B1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Sun-Thu 7:00-22:00; Fri, Sat and days before holidays 7:00-23:00",
+    "priceBand": "¥",
+    "description": "The operator lists free Wi-Fi and outlets across this 100-seat all-non-smoking branch, and it reportedly stays uncrowded even at weekends.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://hollys-corp.jp/shop/o_hoop/",
+      "https://hollys-corp.jp/shop/",
+      "https://muginekoblog.online/sagyoubasho/"
+    ]
+  },
+  {
+    "name": "UCC Cafe Plaza Kintetsu Abeno Harukas",
+    "nameJa": "UCCカフェプラザ 近鉄あべのハルカス店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Osaka-Abenobashi",
+    "nearbyStations": [
+      "Tennoji"
+    ],
+    "walkMinutes": 2,
+    "address": "1-1-43 Abenosuji, Abeno-ku, Osaka, Kintetsu Department Store Wing-kan 7F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "10:00-20:00",
+    "description": "A calm department-store coffee lounge inside the Harukas complex with free Wi-Fi and outlets, best for a daytime block rather than an early or late session.",
+    "confidence": "medium",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://vokka.jp/19896"
+    ]
+  },
+  {
+    "name": "Shimatoneriko Rojiura Coffee Roaster",
+    "nameJa": "SHIMATONERIKO 路地裏 COFFEE ROASTER",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Osaka-Abenobashi",
+    "nearbyStations": [
+      "Tennoji"
+    ],
+    "walkMinutes": 5,
+    "address": "2-3-5 Matsuzaki-cho, Abeno-ku, Osaka 545-0053",
+    "hasWifi": false,
+    "wifiType": "none",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "9:00-17:00, closed Tuesdays",
+    "priceBand": "¥¥",
+    "description": "A back-alley roastery that three separate roundups agree has charging outlets but no house Wi-Fi, so come tethered to your phone for offline work.",
+    "confidence": "medium",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://asakatsu-shiyo.com/tennoji/",
+      "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/",
+      "https://local-media.heteml.net/?p=34254"
+    ]
+  },
+  {
+    "name": "Grant Kopi",
+    "nameJa": "Grant Kopi",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Tennoji",
+    "nearbyStations": [
+      "Osaka-Abenobashi"
+    ],
+    "address": "2-1-1 Asahi-cho, Abeno-ku, Osaka, Abeno Marche 155",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "11:00-19:00, irregular closing days",
+    "description": "A small independent roaster in the Abeno Marche arcade beside the station that is reported to have both Wi-Fi and outlets, good for a short afternoon visit.",
+    "confidence": "medium",
+    "lastChecked": "2026-10-28",
+    "sources": [
+      "https://www.nap-camp.com/mag/50818"
+    ]
+  },
+  {
+    "name": "Kaikatsu Club Abeno Tennoji Ekimae",
+    "nameJa": "快活CLUB あべの天王寺駅前店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Tennoji",
+    "nearbyStations": [
+      "Osaka-Abenobashi"
+    ],
+    "walkMinutes": 1,
+    "address": "1-5-31 Abenosuji, Abeno-ku, Osaka, Kin'ei Apollo Building 7F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "many",
+    "laptopFriendly": true,
+    "open24h": true,
+    "businessHours": "24 hours, open all year",
+    "priceBand": "¥¥",
+    "description": "Manga kissa (a manga and internet cafe with private booths) on the 7th floor of the Apollo Building, right outside exit 14 of Tennoji Station. It is open all night, with free Wi-Fi, outlets, free drinks and free showers, and some rooms have a door that locks.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://www.kaikatsu.jp/shop/detail/20720.html",
+      "https://www.kaikatsu.jp/shop/detail/20946.html"
+    ]
+  },
+  {
+    "name": "Kaikatsu Club Abeno Tennoji Ekimae No. 2",
+    "nameJa": "快活CLUB あべの天王寺駅前2号店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Tennoji",
+    "nearbyStations": [
+      "Osaka-Abenobashi"
+    ],
+    "walkMinutes": 1,
+    "address": "1-1-61 Abenosuji, Abeno-ku, Osaka, Shinjuku Gochiso Building 8F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "many",
+    "laptopFriendly": true,
+    "priceBand": "¥¥",
+    "description": "The second Kaikatsu Club beside Tennoji Station, on the 8th floor, with private rooms that lock. Free Wi-Fi, outlets, free drinks and free showers are included, and you can bring in your own food.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://www.kaikatsu.jp/shop/detail/20946.html",
+      "https://note.com/li_fe_igaku/n/nea05337a503c"
+    ]
+  },
+  {
+    "name": "Starbucks Coffee Abeno Hoop",
+    "nameJa": "スターバックス コーヒー あべのHoop店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Osaka-Abenobashi",
+    "nearbyStations": [
+      "Tennoji"
+    ],
+    "walkMinutes": 1,
+    "address": "1-2-30 Abenosuji, Abeno-ku, Osaka, Hoop 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "laptopFriendly": true,
+    "businessHours": "7:00-23:00; irregular closing days",
+    "priceBand": "¥",
+    "description": "Ground-floor Starbucks in the Hoop building, one minute from Osaka-Abenobashi Station and open until 23:00. The outlets are at the window counter. It is often full in the evening, so come earlier if you need a seat.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://www.h9v.net/%E3%81%82%E3%81%B9%E3%81%AEhoop%E5%BA%97/"
+    ]
+  },
+  {
+    "name": "Starbucks Coffee Kintetsu Abeno Harukas",
+    "nameJa": "スターバックス コーヒー 近鉄あべのハルカス店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Osaka-Abenobashi",
+    "nearbyStations": [
+      "Tennoji"
+    ],
+    "walkMinutes": 3,
+    "address": "1-1-43 Abenosuji, Abeno-ku, Osaka, Abeno Harukas Kintetsu department store 3F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "laptopFriendly": false,
+    "businessHours": "10:00-20:00; irregular closing days",
+    "priceBand": "¥",
+    "description": "Small Starbucks on the 3rd floor of the Kintetsu department store at Abeno Harukas, with outlets at the counter seats. It is often full, and at busy times guests are asked to stay about one hour, so use it for a short visit.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://www.h9v.net/%E8%BF%91%E9%89%84%E3%81%82%E3%81%B9%E3%81%AE%E3%83%8F%E3%83%AB%E3%82%AB%E3%82%B9%E5%BA%97/"
+    ]
+  },
+  {
+    "name": "Saint Marc Cafe & Cha Abeno Q's Mall",
+    "nameJa": "サンマルクカフェ＆茶 あべのキューズモール",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Tennoji",
+    "nearbyStations": [
+      "Osaka-Abenobashi"
+    ],
+    "walkMinutes": 3,
+    "address": "1-6-1 Abenosuji, Abeno-ku, Osaka, Abeno Q's Mall B1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": false,
+    "powerDensity": "none",
+    "laptopFriendly": false,
+    "businessHours": "10:00-21:00",
+    "priceBand": "¥",
+    "description": "Basement cafe in the Abeno Q's Mall shopping centre with 50 non-smoking seats and Wi-Fi, three minutes from the south exit of JR Tennoji Station. The chain's store page does not list outlets, so charge your laptop first.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://www.saint-marc-hd.com/saintmarccafe/shop/987/",
+      "https://we-love-osaka.jp/qs-mall-cafe-study/"
+    ]
+  }
+]

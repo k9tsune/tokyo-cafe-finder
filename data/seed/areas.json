@@ -219,9 +219,17 @@
     "slug": "tennoji",
     "name": "Tennoji",
     "city": "osaka",
-    "introText": "Tennoji ward centres on the Tennoji and Osaka-Abenobashi station complex, including the cafes inside Abeno Harukas and the Mio and Hoop buildings — a few of which sit just over the line in Abeno ward, and each listing shows its real address. Uehommachi and Tamatsukuri add a quieter handful. Filter for Wi-Fi, outlets, or both.",
+    "introText": "Most cafes in Tennoji ward are close to Tennoji Station: in the Mio buildings, in the Abechika underground mall and beside Tennoji Park. Two more are at Uehommachi Station to the north. Abeno Harukas, Hoop and Q's Mall are just across the road in Abeno ward, so look at the Abeno page for the cafes inside them. Filter for Wi-Fi, outlets, or both.",
     "lat": 34.653,
     "lng": 135.518
+  },
+  {
+    "slug": "abeno",
+    "name": "Abeno",
+    "city": "osaka",
+    "introText": "Abeno ward starts right across the road from Tennoji Station. Most cafes here are in or next to three big buildings: Abeno Harukas, Hoop and Q's Mall. Nearly all of them have Wi-Fi, and most have outlets at some seats. If you need a private room or a place to work at night, there are also two manga and internet cafes by the station. Filter for Wi-Fi, outlets, or both.",
+    "lat": 34.642,
+    "lng": 135.515
   },
   {
     "slug": "yodogawa",
@@ -230,5 +238,21 @@
     "introText": "Yodogawa ward is Shin-Osaka — the shinkansen hub, where business-traveller cafes cluster inside and around the station buildings — plus local Juso and Nishinakajima-Minamigata. Good odds of an outlet near the platforms. Filter for Wi-Fi, outlets, or both.",
     "lat": 34.727,
     "lng": 135.488
+  },
+  {
+    "slug": "fukushima",
+    "name": "Fukushima",
+    "city": "osaka",
+    "introText": "Fukushima ward is one stop west of Osaka Station on the JR Osaka Loop Line, and you can also walk here from Umeda in about 15 to 20 minutes. The cafes are in two groups: small coffee shops and hotel cafes around Fukushima and Shin-Fukushima stations, and a mix of shopping-centre and local cafes around Noda-Hanshin. About half of them are independent, so check the closing day first. Filter for Wi-Fi, outlets, or both.",
+    "lat": 34.6945,
+    "lng": 135.48
+  },
+  {
+    "slug": "miyakojima",
+    "name": "Miyakojima",
+    "city": "osaka",
+    "introText": "The cafes listed for Miyakojima ward are all around Kyobashi, a busy station where the JR Osaka Loop Line meets the Keihan line to Kyoto. You can choose from big chains in the Keihan Mall and the Coms Garden underground mall, a hotel work cafe, a quiet study lounge, and a cafe that is open 24 hours. Almost every cafe here has both Wi-Fi and outlets. Osaka Business Park is a short walk south, in Chuo ward. Filter for Wi-Fi, outlets, or both.",
+    "lat": 34.701,
+    "lng": 135.53
   }
 ]
