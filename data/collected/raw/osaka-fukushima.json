@@ -1,0 +1,228 @@
+[
+  {
+    "name": "Mondial Kaffee 328 Gold Rush",
+    "nameJa": "MONDIAL KAFFEE 328 GOLD RUSH",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Shin-Fukushima",
+    "nearbyStations": [
+      "Fukushima (Osaka)"
+    ],
+    "walkMinutes": 1,
+    "address": "2-8-22 Fukushima, Fukushima-ku, Osaka, Fukuda Building 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "8:00-23:00 (last order 22:30); irregular closing days",
+    "priceBand": "¥",
+    "description": "Popular 25-seat coffee shop one minute from Shin-Fukushima Station, open from 8:00 until 23:00. It has free Wi-Fi and outlets, but it is small, so avoid the busy hours if you plan to work.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabelog.com/osaka/A2701/A270108/27088252/dtlrvwlst/B497796424/",
+      "https://tabelog.com/keywords/wifi/osaka/C27103/kwdLst/cafe/",
+      "https://retty.me/area/PRE27/ARE618/SUB8903/STAN3457/PUR63/"
+    ]
+  },
+  {
+    "name": "Bar Moxy Osaka Shin Umeda",
+    "nameJa": "バー モクシー（モクシー大阪新梅田）",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Fukushima (Osaka)",
+    "nearbyStations": [
+      "Shin-Fukushima"
+    ],
+    "walkMinutes": 5,
+    "address": "7-22-1 Fukushima, Fukushima-ku, Osaka, Moxy Osaka Shin Umeda 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "many",
+    "laptopFriendly": true,
+    "open24h": true,
+    "businessHours": "Bar 24 hours; food 11:30-21:30",
+    "priceBand": "¥¥",
+    "description": "The bar and cafe on the ground floor of the Moxy hotel is open to everyone, not only hotel guests. There are outlets at the counter and at the big shared table, and people come here in the daytime to work on laptops.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://umedafukushimanews.com/post-210505-moxy/",
+      "https://keinnosuke-gourmet.com/20210221-2/",
+      "https://nov-travel.jp/moxy-osaka-shinumeda-2024/",
+      "https://tabelog.com/keywords/wifi/osaka/C27103/kwdLst/cafe/"
+    ]
+  },
+  {
+    "name": "Tully's Coffee Hotel Hanshin Osaka",
+    "nameJa": "タリーズコーヒー ホテル阪神大阪店",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Fukushima (Osaka)",
+    "nearbyStations": [
+      "Shin-Fukushima"
+    ],
+    "walkMinutes": 2,
+    "address": "5-6-16 Fukushima, Fukushima-ku, Osaka 553-0003, Hotel Hanshin Osaka 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": false,
+    "powerDensity": "none",
+    "laptopFriendly": true,
+    "businessHours": "7:00-22:00 daily",
+    "priceBand": "¥",
+    "description": "Tully's on the ground floor of Hotel Hanshin, two minutes from JR Fukushima Station, with sofa, table and counter seats and free Wi-Fi. It is less crowded on weekday afternoons. Its official page does not list outlets, so bring a full battery.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://shop.tullys.co.jp/detail/1000838",
+      "https://retty.me/area/PRE27/ARE618/SUB8903/STAN3457/PUR63/",
+      "https://tabelog.com/keywords/wifi/osaka/C27103/kwdLst/cafe/"
+    ]
+  },
+  {
+    "name": "Akutagawa Coffee",
+    "nameJa": "芥川珈琲",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Shin-Fukushima",
+    "nearbyStations": [
+      "Fukushima (Osaka)"
+    ],
+    "walkMinutes": 1,
+    "address": "2-9-23 Fukushima, Fukushima-ku, Osaka",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Mon-Sat 10:00-21:45 (last order 21:30); Sun/holidays 9:00-20:00 (last order 19:30)",
+    "priceBand": "¥",
+    "description": "Calm, softly lit coffee shop in a renovated traditional house that is more than 110 years old, a few steps from Shin-Fukushima Station. It has 20 seats, free Wi-Fi and outlets, and you can order curry too.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabelog.com/en/osaka/A2701/A270108/27091476/",
+      "https://tabelog.com/keywords/wifi/osaka/C27103/kwdLst/cafe/",
+      "https://note.com/tsuyoblog/n/n42d3b7db2280"
+    ]
+  },
+  {
+    "name": "Imas Cafe",
+    "nameJa": "イマスカフェ",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Noda-Hanshin",
+    "nearbyStations": [
+      "Fukushima (Osaka)",
+      "Shin-Fukushima"
+    ],
+    "walkMinutes": 7,
+    "address": "1-1-5 Sagisu, Fukushima-ku, Osaka, 2F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Wed, Thu, Sun 11:00-20:00; Fri, Sat 11:00-22:00; closed Mon and Tue",
+    "priceBand": "¥",
+    "description": "Korean-style cafe hidden above a ground floor that looks like a barber shop. You order downstairs, then go up to the counter and sofa seats, where free Wi-Fi and outlets are available.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabelog.com/osaka/A2701/A270108/27103333/dtlrvwlst/B417250502/",
+      "https://tabelog.com/keywords/wifi/osaka/C27103/kwdLst/cafe/"
+    ]
+  },
+  {
+    "name": "Starbucks Coffee Soyora Ebie",
+    "nameJa": "スターバックス コーヒー そよら海老江店",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Noda-Hanshin",
+    "walkMinutes": 9,
+    "address": "1-5-52 Ebie, Fukushima-ku, Osaka, Soyora Ebie 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "laptopFriendly": true,
+    "businessHours": "8:00-22:00; irregular closing days",
+    "priceBand": "¥",
+    "description": "Starbucks in the Soyora Ebie shopping centre with free Wi-Fi and outlets at eight window seats. Many people study here and Saturdays are crowded, so a weekday morning is the best time to find a seat.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://www.h9v.net/%E3%81%9D%E3%82%88%E3%82%89%E6%B5%B7%E8%80%81%E6%B1%9F%E5%BA%97/"
+    ]
+  },
+  {
+    "name": "Tully's Coffee Noda Hanshin WISTE",
+    "nameJa": "タリーズコーヒー 野田阪神ウイステ店",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Noda-Hanshin",
+    "walkMinutes": 1,
+    "address": "1-1-23 Ebie, Fukushima-ku, Osaka, Noda Hanshin WISTE 1F",
+    "hasPower": true,
+    "powerDensity": "many",
+    "laptopFriendly": true,
+    "businessHours": "8:00-21:00",
+    "priceBand": "¥",
+    "description": "Tully's on the ground floor of the WISTE shopping centre at Noda-Hanshin Station, where a visitor reported many seats with outlets. I could not confirm Wi-Fi at this branch, so ask the staff or use your phone.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://oasis.mogya.com/spot/tullys_1055",
+      "https://shop.tullys.co.jp/osaka"
+    ]
+  },
+  {
+    "name": "Jako",
+    "nameJa": "ジャコー",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Noda-Hanshin",
+    "walkMinutes": 2,
+    "address": "2-14-16 Yoshino, Fukushima-ku, Osaka, 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": false,
+    "powerDensity": "none",
+    "laptopFriendly": false,
+    "businessHours": "6:30-21:00 daily; closed at New Year",
+    "priceBand": "¥",
+    "description": "Large kissaten (a traditional Japanese coffee house) with 72 non-smoking seats, two minutes from Noda-Hanshin Station and open from 6:30. One visitor reports free Wi-Fi, but outlets are not mentioned, so come with a full battery.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabelog.com/osaka/A2701/A270108/27041166/dtlrvwlst/?type=0",
+      "https://tabelog.com/keywords/wifi/osaka/C27103/kwdLst/cafe/"
+    ]
+  },
+  {
+    "name": "yam;",
+    "nameJa": "yam;（ヤム）",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Noda-Hanshin",
+    "walkMinutes": 12,
+    "address": "3-1-2 Ohiraki, Room 114, Fukushima-ku, Osaka",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Mon-Fri 10:00-18:00; Sat/Sun 9:00-18:00; irregular closing days",
+    "priceBand": "¥¥",
+    "description": "Quiet cafe that opened in May 2025, about 12 minutes on foot from Noda-Hanshin Station. Visitors say it has Wi-Fi and outlets and is good for people who come alone to do desk work.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabelog.com/osaka/A2701/A270108/27149510/dtlrvwlst/?type=0",
+      "https://tabelog.com/keywords/wifi/osaka/C27103/kwdLst/cafe/"
+    ]
+  }
+]

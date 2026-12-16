@@ -1524,6 +1524,28 @@
     "lng": 139.628603
   },
   {
+    "slug": "osaka-abenobashi-station",
+    "name": "Osaka-Abenobashi Station",
+    "lineNames": [
+      "Kintetsu Minami-Osaka"
+    ],
+    "areaSlug": "abeno",
+    "lat": 34.6457,
+    "lng": 135.5136
+  },
+  {
+    "slug": "tennoji-station",
+    "name": "Tennoji Station",
+    "lineNames": [
+      "JR Osaka Loop",
+      "Midosuji",
+      "Tanimachi"
+    ],
+    "areaSlug": "tennoji",
+    "lat": 34.6464,
+    "lng": 135.5135
+  },
+  {
     "slug": "honmachi-station",
     "name": "Honmachi Station",
     "lineNames": [
@@ -1637,6 +1659,61 @@
     "areaSlug": "chuo-osaka",
     "lat": 34.6766,
     "lng": 135.5302
+  },
+  {
+    "slug": "osaka-business-park-station",
+    "name": "Osaka Business Park Station",
+    "lineNames": [
+      "Nagahori Tsurumi-ryokuchi"
+    ],
+    "areaSlug": "chuo-osaka",
+    "lat": 34.6911,
+    "lng": 135.53
+  },
+  {
+    "slug": "kyobashi-osaka-station",
+    "name": "Kyobashi (Osaka) Station",
+    "lineNames": [
+      "JR Osaka Loop",
+      "JR Tozai",
+      "Keihan",
+      "Nagahori Tsurumi-ryokuchi"
+    ],
+    "areaSlug": "miyakojima",
+    "lat": 34.6966,
+    "lng": 135.5343
+  },
+  {
+    "slug": "shin-fukushima-station",
+    "name": "Shin-Fukushima Station",
+    "lineNames": [
+      "JR Tozai"
+    ],
+    "areaSlug": "fukushima",
+    "lat": 34.6956,
+    "lng": 135.4867
+  },
+  {
+    "slug": "fukushima-osaka-station",
+    "name": "Fukushima (Osaka) Station",
+    "lineNames": [
+      "JR Osaka Loop",
+      "Hanshin"
+    ],
+    "areaSlug": "fukushima",
+    "lat": 34.6972,
+    "lng": 135.4867
+  },
+  {
+    "slug": "noda-hanshin-station",
+    "name": "Noda-Hanshin Station",
+    "lineNames": [
+      "Sennichimae",
+      "Hanshin"
+    ],
+    "areaSlug": "fukushima",
+    "lat": 34.6942,
+    "lng": 135.4755
   },
   {
     "slug": "umeda-station",
@@ -1776,28 +1853,6 @@
     "areaSlug": "nishi",
     "lat": 34.6766,
     "lng": 135.4929
-  },
-  {
-    "slug": "tennoji-station",
-    "name": "Tennoji Station",
-    "lineNames": [
-      "JR Osaka Loop",
-      "Midosuji",
-      "Tanimachi"
-    ],
-    "areaSlug": "tennoji",
-    "lat": 34.6464,
-    "lng": 135.5135
-  },
-  {
-    "slug": "osaka-abenobashi-station",
-    "name": "Osaka-Abenobashi Station",
-    "lineNames": [
-      "Kintetsu Minami-Osaka"
-    ],
-    "areaSlug": "tennoji",
-    "lat": 34.6457,
-    "lng": 135.5136
   },
   {
     "slug": "uehommachi-station",

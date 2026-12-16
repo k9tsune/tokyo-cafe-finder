@@ -652,5 +652,128 @@
     "sources": [
       "https://c-united.co.jp/store/detail/085009/"
     ]
+  },
+  {
+    "name": "Cafe Veloce Osaka Business Park Ekimae",
+    "nameJa": "カフェ・ベローチェ 大阪ビジネスパーク駅前店",
+    "areaSlug": "chuo-osaka",
+    "ward": "Chuo",
+    "nearestStation": "Osaka Business Park",
+    "nearbyStations": [
+      "Kyobashi (Osaka)"
+    ],
+    "walkMinutes": 1,
+    "address": "1-3-7 Shiromi, Chuo-ku, Osaka, Matsushita IMP Building 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Mon-Fri 7:00-21:00; Sat/Sun/holidays 7:00-19:00",
+    "priceBand": "¥",
+    "description": "Cheap Veloce by exit 4 of Osaka Business Park Station, with free Wi-Fi and many counter seats with dividers. Some seats have outlets. It gets crowded when there is an event at Osaka-jo Hall.",
+    "confidence": "high",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://asakatsu-shiyo.com/kyobashi/",
+      "https://odekeke.com/kyobashi-study-cafe/",
+      "https://note.com/li_fe_igaku/n/nea05337a503c"
+    ]
+  },
+  {
+    "name": "Komeda's Coffee OBP Twin 21",
+    "nameJa": "コメダ珈琲店 OBPツイン21店",
+    "areaSlug": "chuo-osaka",
+    "ward": "Chuo",
+    "nearestStation": "Osaka Business Park",
+    "nearbyStations": [
+      "Kyobashi (Osaka)"
+    ],
+    "walkMinutes": 4,
+    "address": "2-1-61 Shiromi, Chuo-ku, Osaka, Twin 21 MID Tower 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "7:00-23:00 daily",
+    "priceBand": "¥¥",
+    "description": "Roomy Komeda coffee house on the ground floor of the Twin 21 office towers, with free Wi-Fi and outlets. It is open from 7:00 to 23:00, but staff may set a time limit when it is busy.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://asakatsu-shiyo.com/kyobashi/"
+    ]
+  },
+  {
+    "name": "Starbucks Coffee OBP Matsushita IMP Building",
+    "nameJa": "スターバックス コーヒー OBP松下IMPビル店",
+    "areaSlug": "chuo-osaka",
+    "ward": "Chuo",
+    "nearestStation": "Osaka Business Park",
+    "nearbyStations": [
+      "Kyobashi (Osaka)"
+    ],
+    "walkMinutes": 6,
+    "address": "1-3-7 Shiromi, Chuo-ku, Osaka, Matsushita IMP Building 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Mon-Fri 7:30-22:00; Sat/Sun/holidays 8:00-22:00",
+    "priceBand": "¥",
+    "description": "Small Starbucks in the Matsushita IMP office building near Osaka Castle Park, with free Wi-Fi, outlets and a few seats outside.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://asakatsu-shiyo.com/kyobashi/"
+    ]
+  },
+  {
+    "name": "Hollys Cafe Namba 1-chome",
+    "nameJa": "ホリーズカフェ なんば1丁目店",
+    "areaSlug": "chuo-osaka",
+    "ward": "Chuo",
+    "nearestStation": "Namba",
+    "walkMinutes": 5,
+    "address": "1-9-9 Namba, Chuo-ku, Osaka 542-0076, Namba 1-chome Ikeda Building 1F-3F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "7:00-23:30 (last order 23:00)",
+    "priceBand": "¥",
+    "description": "Three-floor Hollys with 106 non-smoking seats, five minutes from Namba Station on the Midosuji Line. It has free Wi-Fi and outlets and stays open until 23:30, so it works for an evening session.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://hollys-corp.jp/shop/namba_ichichome/",
+      "https://hollys-corp.jp/shop/"
+    ]
+  },
+  {
+    "name": "Hollys Cafe NAMBA Nan-nan",
+    "nameJa": "ホリーズカフェ NAMBAなんなん店",
+    "areaSlug": "chuo-osaka",
+    "ward": "Chuo",
+    "nearestStation": "Namba",
+    "walkMinutes": 1,
+    "address": "Namba 5-chome, Chuo-ku, Osaka 542-0076, NAMBA Nan-nan underground mall No. 9",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "8:00-22:00; closed on the third Thursday of even months",
+    "priceBand": "¥",
+    "description": "Non-smoking Hollys in the NAMBA Nan-nan underground mall beside Namba Station, with free Wi-Fi and outlets. It is a useful stop on a rainy day because you do not need to go outside.",
+    "confidence": "medium",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://hollys-corp.jp/shop/",
+      "https://tabelog.com/grouplst/G01140/osaka/A2701/"
+    ]
   }
 ]

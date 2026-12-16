@@ -5,91 +5,20 @@
     "areaSlug": "naniwa",
     "ward": "Naniwa",
     "nearestStation": "Namba",
+    "walkMinutes": 5,
     "address": "2-3-18 Nambanaka, Naniwa-ku, Osaka (嵜本ベーカリー2F / 大阪府大阪市浪速区難波中2-3-18)",
     "hasPower": true,
     "powerDensity": "counter",
-    "businessHours": "11:00-19:00",
+    "businessHours": "Mon-Fri 8:30-18:00 (last order 17:00); Sat/Sun/holidays 8:30-19:00 (last order 18:00)",
     "priceBand": "¥¥",
     "description": "Upstairs cafe over a well-known shokupan bakery, where the face-to-face counter row is the seating with power; Wi-Fi could not be confirmed.",
     "confidence": "low",
-    "lastChecked": "2026-10-28",
+    "lastChecked": "2026-12-16",
     "sources": [
+      "https://shokupan-sakimoto.com/shop/bakery-cafe-osaka/",
       "https://delicious-experience.info/nanba-powercafe/"
-    ]
-  },
-  {
-    "name": "McDonald's JR Namba Station-mae (OCAT)",
-    "nameJa": "マクドナルド JR難波駅前店",
-    "areaSlug": "naniwa",
-    "ward": "Naniwa",
-    "nearestStation": "Namba",
-    "address": "1-4-1 Minatomachi B1, Naniwa-ku, Osaka (OCAT / 〒556-0017 大阪府大阪市浪速区湊町1-4-1 B1)",
-    "hasWifi": true,
-    "wifiType": "free",
-    "businessHours": "06:30-23:00 per the official hours table (the same page's service tags also claim 24-hour operation — contradictory, confirm locally)",
-    "priceBand": "¥",
-    "description": "Basement branch inside the OCAT bus terminal complex at JR Namba, useful mainly for its 6:30 opening and free Wi-Fi before an early departure; outlets are not advertised.",
-    "confidence": "low",
-    "lastChecked": "2026-10-28",
-    "sources": [
-      "https://map.mcdonalds.co.jp/map/27146",
-      "https://www.bushikaku.net/article/6689/"
-    ]
-  },
-  {
-    "name": "Tully's Coffee Yamada Denki Namba",
-    "nameJa": "タリーズコーヒー ヤマダ電機なんば店",
-    "areaSlug": "naniwa",
-    "ward": "Naniwa",
-    "nearestStation": "Namba",
-    "address": "2-11-35 Nambanaka 2F, Naniwa-ku, Osaka (〒556-0011 大阪府大阪市浪速区難波中2-11-35 2F)",
-    "hasWifi": true,
-    "wifiType": "free",
-    "businessHours": "10:00-21:00 daily (LO 15 min before close)",
-    "priceBand": "¥",
-    "description": "Second-floor Tully's inside the LABI1 electronics store, non-smoking with free chain Wi-Fi and a ChargeSpot rental locker; seat outlets are not listed, so plan to run on battery.",
-    "confidence": "low",
-    "lastChecked": "2026-10-28",
-    "sources": [
-      "https://shop.tullys.co.jp/detail/1680338",
-      "https://delicious-experience.info/nanba-powercafe/"
-    ]
-  },
-  {
-    "name": "Starbucks Coffee Namba Parks 6F",
-    "nameJa": "スターバックス コーヒー なんばパークス6階店",
-    "areaSlug": "naniwa",
-    "ward": "Naniwa",
-    "nearestStation": "Namba",
-    "address": "2-10-70 Nambanaka, Naniwa-ku, Osaka (なんばパークス6階 / 〒556-0011 大阪府大阪市浪速区難波中2-10-70)",
-    "hasWifi": true,
-    "wifiType": "free",
-    "businessHours": "10:00-22:30; irregular closing days",
-    "priceBand": "¥¥",
-    "description": "The upper-floor Starbucks in Namba Parks, open until 22:30 with the usual free chain Wi-Fi; unlike the second-floor store, no source confirms power at the seats.",
-    "confidence": "low",
-    "lastChecked": "2026-10-28",
-    "sources": [
-      "https://store.starbucks.co.jp/detail-4570/"
-    ]
-  },
-  {
-    "name": "Saint Marc Cafe Osaka Nipponbashi 4-chome",
-    "nameJa": "サンマルクカフェ 大阪日本橋四丁目店",
-    "areaSlug": "naniwa",
-    "ward": "Naniwa",
-    "nearestStation": "Ebisucho",
-    "address": "4-8-12 Nipponbashi, Naniwa-ku, Osaka (大阪府大阪市浪速区日本橋4-8-12)",
-    "hasWifi": true,
-    "wifiType": "free",
-    "businessHours": "08:00-20:00",
-    "priceBand": "¥",
-    "description": "All-non-smoking branch of the chocolate-croissant chain on the southern stretch of Den Den Town, with an 8am opening and official Wi-Fi; outlets are not on its equipment list.",
-    "confidence": "low",
-    "lastChecked": "2026-10-28",
-    "sources": [
-      "https://www.saint-marc-hd.com/saintmarccafe/shop/503/"
-    ]
+    ],
+    "holdReason": "Open (official page, new hours). But outlets come from one 2022 blog only, and no source mentions Wi-Fi. Needs a current source for outlets."
   },
   {
     "name": "KROOME COFFEE",
@@ -107,10 +36,12 @@
     "priceBand": "¥¥",
     "description": "Quiet first-floor-up coffee shop in the western half of the ward near Sakuragawa, open to 22:00 and listed under a charging-and-Wi-Fi heading, though the write-up gives no detail on how many seats have sockets.",
     "confidence": "low",
-    "lastChecked": "2026-10-28",
+    "lastChecked": "2026-12-16",
     "sources": [
-      "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
-    ]
+      "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/",
+      "https://www.hanako-soba.com/kroome_coffee/"
+    ],
+    "holdReason": "Wi-Fi and charging appear only in one article's headline tag, not in its text. A second page does not mention them, and the two pages disagree on the closing day (Monday or Wednesday)."
   },
   {
     "name": "ESTACION CAFE time",
@@ -123,15 +54,560 @@
     "hasWifi": true,
     "wifiType": "free",
     "laptopFriendly": true,
-    "businessHours": "7:00-22:00",
+    "businessHours": "7:00-22:00 (one directory says 6:30-22:00)",
     "priceBand": "¥",
     "description": "Third-floor station cafe right at the shinkansen central gate with free Wi-Fi and plenty of tables, best treated as a Wi-Fi-and-coffee stop since its outlet situation is unclear.",
     "confidence": "low",
-    "lastChecked": "2026-10-28",
+    "lastChecked": "2026-12-16",
     "sources": [
-      "https://www.bthacks.com/10867/",
       "https://asakatsu-shiyo.com/shin_osaka/",
+      "https://oasis.mogya.com/spot/estacion_shinosaka",
+      "https://www.bthacks.com/10867/",
       "https://www.mapple.net/original/365102/"
-    ]
+    ],
+    "holdReason": "Wi-Fi is confirmed. Outlets conflict: asakatsu-shiyo.com says both 'no' and 'some seats' on the same page, and oasis.mogya.com says yes without a date."
+  },
+  {
+    "name": "Hollys Cafe Abeno AIT Building",
+    "nameJa": "ホリーズカフェ あべのAITビル店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Abeno",
+    "address": "2-1-29 Abenosuji, Abeno-ku, Osaka, Abeno AIT Building 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "businessHours": "8:00-19:30; irregular closing days",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://hollys-corp.jp/shop/",
+      "https://tabelog.com/grouplst/G01140/osaka/A2701/"
+    ],
+    "holdReason": "Official list: free Wi-Fi, no outlet mark. Walking time is not known, and Abeno Station has fewer than 5 cafes of its own."
+  },
+  {
+    "name": "Starbucks Coffee Abeno Q's Mall",
+    "nameJa": "スターバックス コーヒー あべのキューズモール店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Tennoji",
+    "address": "1-6-1 Abenosuji, Abeno-ku, Osaka, Abeno Q's Mall",
+    "businessHours": "10:00-22:00",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabelog.com/en/osaka/A2701/A270203/27123476/"
+    ],
+    "holdReason": "Open, but Wi-Fi and outlets were not confirmed for this branch. h9v.net has a page for it."
+  },
+  {
+    "name": "Tully's Coffee & TEA Abeno Q's Mall",
+    "nameJa": "タリーズコーヒー ＆TEA あべのキューズモール店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Tennoji",
+    "address": "1-6-1 Abenosuji, Abeno-ku, Osaka, Abeno Q's Mall 1F",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://shop.tullys.co.jp/osaka"
+    ],
+    "holdReason": "Open (official list, closes at 21:00), but Wi-Fi and outlets were not confirmed. tullys.info has an outlet page but could not be reached."
+  },
+  {
+    "name": "Wa Cafe Tsumugi Kintetsu Abeno Harukas",
+    "nameJa": "和カフェTsumugi 近鉄あべのハルカス店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Osaka-Abenobashi",
+    "address": "1-1-43 Abenosuji, Abeno-ku, Osaka, Kintetsu department store 3.5F",
+    "businessHours": "10:00-20:00",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://shop.pronto.co.jp/detail/9034/"
+    ],
+    "holdReason": "The official page lists neither Wi-Fi nor outlets."
+  },
+  {
+    "name": "Self-Cafe Abeno Minami",
+    "nameJa": "セルフカフェ あべの南店",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Nishitanabe",
+    "address": "1-21-13 Harimacho, Abeno-ku, Osaka, DM Building 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://selfcafe.jp/"
+    ],
+    "holdReason": "Official list gives the address only; hours, seats and nearest station are not checked. It needs 4 more cafes around Nishitanabe / Showacho for a station page."
+  },
+  {
+    "name": "Cafe & coworking space CLIP",
+    "nameJa": "Cafe & coworking space CLIP",
+    "areaSlug": "abeno",
+    "ward": "Abeno",
+    "nearestStation": "Showacho",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://note.com/norinorimylife/n/nb1f5e4426d93"
+    ],
+    "holdReason": "Cafe on 1F, paid coworking on 2F, right at Showacho Station exit 4. The article does not state Wi-Fi, outlets or hours."
+  },
+  {
+    "name": "Gusto Noda Hanshin",
+    "nameJa": "ガスト 野田阪神店",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Noda-Hanshin",
+    "address": "4-29-27 Yoshino, Fukushima-ku, Osaka",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://oasis.mogya.com/spot/skylark_018754"
+    ],
+    "holdReason": "One undated directory lists outlets, Wi-Fi and hours to 3:00. Check the hours and the walking time on the official page first."
+  },
+  {
+    "name": "blossom",
+    "nameJa": "blossom",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Shin-Fukushima",
+    "walkMinutes": 8,
+    "address": "3-6-6 Fukushima, Fukushima-ku, Osaka, 1F",
+    "businessHours": "11:00-17:00; closed Sun and holidays",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
+    ],
+    "holdReason": "Wi-Fi and charging appear only in one article's headline tag, not in its text."
+  },
+  {
+    "name": "sou",
+    "nameJa": "sou",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Shin-Fukushima",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabelog.com/keywords/wifi/osaka/C27103/kwdLst/cafe/"
+    ],
+    "holdReason": "One Tabelog visitor says free Wi-Fi. Address, hours and outlets are not checked."
+  },
+  {
+    "name": "Tully's Coffee JCHO Osaka Hospital",
+    "nameJa": "タリーズコーヒー JCHO大阪病院店",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Shin-Fukushima",
+    "address": "4-2-78 Fukushima, Fukushima-ku, Osaka",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://shop.tullys.co.jp/osaka"
+    ],
+    "holdReason": "Inside a hospital. The official list gives only the address and a 19:00 close; Wi-Fi and outlets are not confirmed."
+  },
+  {
+    "name": "Tully's Coffee Keihan Kyobashi Station Katamachi Exit",
+    "nameJa": "タリーズコーヒー 京阪京橋駅片町口店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "address": "2-1-38 Higashinodamachi, Miyakojima-ku, Osaka",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://shop.tullys.co.jp/osaka"
+    ],
+    "holdReason": "Open (official list, closes at 21:00), but Wi-Fi and outlets were not confirmed."
+  },
+  {
+    "name": "Cafe Eikokuya Kyobashi Coms Garden",
+    "nameJa": "カフェ 英國屋 京橋コムズガーデン店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "walkMinutes": 2,
+    "address": "2-6-1 Higashinodamachi, Miyakojima-ku, Osaka, Coms Garden B2F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://odekeke.com/kyobashi-study-cafe/"
+    ],
+    "holdReason": "Recommended for laptop work with Wi-Fi, but the only source is from October 2023. Check that it is still open."
+  },
+  {
+    "name": "Mister Donut Coms Garden Shop",
+    "nameJa": "ミスタードーナツ コムズガーデンショップ",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "walkMinutes": 2,
+    "address": "2-6-1 Higashinodamachi, Miyakojima-ku, Osaka, Coms Garden B2F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://odekeke.com/kyobashi-study-cafe/"
+    ],
+    "holdReason": "Wi-Fi, but the only source is from October 2023. Check that it is still open."
+  },
+  {
+    "name": "Saint Marc Cafe Kyobashi Coms Garden",
+    "nameJa": "サンマルクカフェ 京橋コムズガーデン店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "walkMinutes": 1,
+    "address": "2-6-1 Higashinodamachi, Miyakojima-ku, Osaka, Coms Garden B2F",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://odekeke.com/kyobashi-study-cafe/"
+    ],
+    "holdReason": "Possible closure: listed in October 2023, missing from a November 2026 list that shows Komeda in the same mall."
+  },
+  {
+    "name": "Rapoppo Farm Keihan Kyobashi Station",
+    "nameJa": "らぽっぽファーム 京阪京橋駅店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "address": "2-1-38 Higashinodamachi, Miyakojima-ku, Osaka, Keihan Kyobashi Station 3F",
+    "businessHours": "10:00-21:00",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://odekeke.com/kyobashi-study-cafe/",
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ],
+    "holdReason": "Inside the Keihan ticket gates, so you need a ticket to enter. Wi-Fi is stated by one user-made list only."
+  },
+  {
+    "name": "TORAJA COFFEE Keihan Mall",
+    "nameJa": "TORAJA COFFEE 京阪モール店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "address": "2-1-38 Higashinodamachi, Miyakojima-ku, Osaka, Keihan Mall 1F",
+    "businessHours": "Mon-Sat 7:30-22:00; Sun 8:00-22:00",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ],
+    "holdReason": "Only source is plugmap.dev, a user-made list with no visits confirmed. Needs a real second source for Wi-Fi and outlets."
+  },
+  {
+    "name": "GIRAFFE Kyobashi Higashiguchi",
+    "nameJa": "GIRAFFE 京橋東口店",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "address": "2-4-14 Higashinodamachi, Miyakojima-ku, Osaka",
+    "businessHours": "7:30-23:00",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ],
+    "holdReason": "Only source is plugmap.dev, a user-made list with no visits confirmed. Needs a real second source for Wi-Fi and outlets."
+  },
+  {
+    "name": "Grosvenor Cafe",
+    "nameJa": "グロヴナーカフェ",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "address": "1-6-16 Higashinodamachi, Miyakojima-ku, Osaka, 1F",
+    "businessHours": "11:00-19:20; closed Wed",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ],
+    "holdReason": "Only source is plugmap.dev, a user-made list with no visits confirmed. Needs a real second source for Wi-Fi and outlets."
+  },
+  {
+    "name": "NAGARABBIT CAFE",
+    "nameJa": "NAGARABBIT CAFE",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "address": "2-7-25 Katamachi, Miyakojima-ku, Osaka, 2F",
+    "businessHours": "Tue-Fri 11:00-22:00",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ],
+    "holdReason": "Only source is plugmap.dev, a user-made list with no visits confirmed. Needs a real second source for Wi-Fi and outlets."
+  },
+  {
+    "name": "Kissa Megumi",
+    "nameJa": "喫茶 恵",
+    "areaSlug": "miyakojima",
+    "ward": "Miyakojima",
+    "nearestStation": "Kyobashi (Osaka)",
+    "address": "2-4 Katamachi, Miyakojima-ku, Osaka",
+    "businessHours": "Mon-Fri 7:00-19:00; Sat/Sun 9:00-17:00",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ],
+    "holdReason": "Only source is plugmap.dev, a user-made list with no visits confirmed. Needs a real second source for Wi-Fi and outlets."
+  },
+  {
+    "name": "Ueshima Coffee Ten OBP",
+    "nameJa": "上島珈琲店 OBP店",
+    "areaSlug": "chuo-osaka",
+    "ward": "Chuo",
+    "nearestStation": "Osaka Business Park",
+    "address": "2-1-61 Shiromi, Chuo-ku, Osaka, Twin 21 1F",
+    "businessHours": "Mon-Fri 7:00-18:00; Sat 8:00-18:00; Sun 9:00-18:00",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://plugmap.dev/area/osaka/kyobashi"
+    ],
+    "holdReason": "Only source is plugmap.dev (no visits confirmed). Check the official store page."
+  },
+  {
+    "name": "Hollys Cafe Sakaisuji-Honmachi",
+    "nameJa": "ホリーズカフェ 堺筋本町店",
+    "areaSlug": "chuo-osaka",
+    "ward": "Chuo",
+    "nearestStation": "Sakaisuji-Honmachi",
+    "address": "2-1-6 Honmachi, Chuo-ku, Osaka, Sakaisuji-Honmachi Center Building 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "businessHours": "Mon-Fri 6:30-23:00; Sat/Sun/holidays 6:30-21:00; irregular closing days",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://hollys-corp.jp/shop/",
+      "https://tabelog.com/grouplst/G01140/osaka/A2701/"
+    ],
+    "holdReason": "Ready except for the walking time: the official list shows free Wi-Fi and outlets."
+  },
+  {
+    "name": "Hollys Cafe Kitahama Minami",
+    "nameJa": "ホリーズカフェ 北浜南店",
+    "areaSlug": "chuo-osaka",
+    "ward": "Chuo",
+    "nearestStation": "Sakaisuji-Honmachi",
+    "address": "1-7 Awajimachi, Chuo-ku, Osaka, 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "businessHours": "Mon-Fri 7:00-21:00; Sat/Sun/holidays 8:00-20:00",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://hollys-corp.jp/shop/",
+      "https://tabelog.com/grouplst/G01140/osaka/A2701/"
+    ],
+    "holdReason": "Ready except for the walking time: the official list shows free Wi-Fi and outlets."
+  },
+  {
+    "name": "Self-Cafe Tenmabashi Kita",
+    "nameJa": "セルフカフェ 天満橋北店",
+    "areaSlug": "chuo-osaka",
+    "ward": "Chuo",
+    "nearestStation": "Tenmabashi",
+    "address": "1-3-49 Otemae, Chuo-ku, Osaka, Dawn Center 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://selfcafe.jp/"
+    ],
+    "holdReason": "Official list gives the address only; hours, seats and walking time are not checked."
+  },
+  {
+    "name": "world tea labo",
+    "nameJa": "world tea labo",
+    "areaSlug": "chuo-osaka",
+    "ward": "Chuo",
+    "nearestStation": "Yodoyabashi",
+    "walkMinutes": 1,
+    "address": "3-1-14 Kitahama, Chuo-ku, Osaka, Takara Yodoyabashi Building 101",
+    "hasWifi": true,
+    "wifiType": "free",
+    "businessHours": "10:00-19:00 (last order 18:30)",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
+    ],
+    "holdReason": "Free Wi-Fi is stated; charging appears only in the headline tag. Needs a second source for outlets."
+  },
+  {
+    "name": "Cafe Seeds",
+    "nameJa": "Cafe Seeds",
+    "areaSlug": "ikuno",
+    "ward": "Ikuno",
+    "nearestStation": "Tsuruhashi",
+    "walkMinutes": 5,
+    "address": "1-6-34 Tsuruhashi, Ikuno-ku, Osaka, 1F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "businessHours": "9:00-17:00 (last order 16:30); closed Sun",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
+    ],
+    "holdReason": "Good lead for the Ikuno ward page, which needs at least 5 cafes: Wi-Fi and USB outlets at 11 counter seats."
+  },
+  {
+    "name": "TAJIMA COFFEE",
+    "nameJa": "TAJIMA COFFEE",
+    "areaSlug": "ikuno",
+    "ward": "Ikuno",
+    "nearestStation": "Tobu-shijo-mae",
+    "walkMinutes": 15,
+    "address": "4-4-37 Tajima, Ikuno-ku, Osaka",
+    "businessHours": "9:00-19:00 (last order 18:00)",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
+    ],
+    "holdReason": "Ikuno ward page needs at least 5 cafes. Wi-Fi and charging appear only in the headline tag."
+  },
+  {
+    "name": "Hollys Cafe Life Tatsumi",
+    "nameJa": "ホリーズカフェ ライフ巽店",
+    "areaSlug": "ikuno",
+    "ward": "Ikuno",
+    "nearestStation": "",
+    "address": "1-22-2 Tatsuminaka, Ikuno-ku, Osaka, Life Tatsumi 4F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "businessHours": "9:00-20:00",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://hollys-corp.jp/shop/"
+    ],
+    "holdReason": "Ikuno ward page needs at least 5 cafes. The official list shows free Wi-Fi and outlets; the station is not checked."
+  },
+  {
+    "name": "Cafe samika",
+    "nameJa": "Cafe samika",
+    "areaSlug": "joto",
+    "ward": "Joto",
+    "nearestStation": "Sekime-Takadono",
+    "walkMinutes": 1,
+    "address": "5-6-6 Sekime, Joto-ku, Osaka, Sekime Takadono WILL Building 3F",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "businessHours": "11:00-14:00 (last order 13:30); closed Sat, Sun and holidays",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
+    ],
+    "holdReason": "Joto ward page needs at least 5 cafes. Outlets at the counter; Wi-Fi is not stated and the Saturday hours conflict."
+  },
+  {
+    "name": "Self-Cafe Gamo 4-chome",
+    "nameJa": "セルフカフェ 蒲生四丁目店",
+    "areaSlug": "joto",
+    "ward": "Joto",
+    "nearestStation": "Gamo 4-chome",
+    "address": "1-7-2 Imafukunishi, Joto-ku, Osaka, Gamo 4-chome Ekimae Building 2F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://selfcafe.jp/"
+    ],
+    "holdReason": "Joto ward page needs at least 5 cafes. Official list gives the address only."
+  },
+  {
+    "name": "Hollys Cafe Cross City Bentencho",
+    "nameJa": "ホリーズカフェ クロスシティ弁天町店",
+    "areaSlug": "minato-osaka",
+    "ward": "Minato",
+    "nearestStation": "Bentencho",
+    "address": "1-3-1 Benten, Minato-ku, Osaka, Cross City Bentencho 3F",
+    "hasWifi": true,
+    "wifiType": "free",
+    "businessHours": "7:30-22:00; irregular closing days",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://hollys-corp.jp/shop/"
+    ],
+    "holdReason": "Minato ward page needs at least 5 cafes. Free Wi-Fi, no outlet mark. Smoking is allowed, so people under 20 cannot enter. (Tokyo already uses the slug 'minato'.)"
+  },
+  {
+    "name": "Tully's Coffee The Park Front Hotel at Universal Studios Japan",
+    "nameJa": "タリーズコーヒー ザ パーク フロント ホテル店",
+    "areaSlug": "konohana",
+    "ward": "Konohana",
+    "nearestStation": "Universal City",
+    "address": "6-2-52 Shimaya, Konohana-ku, Osaka, 3F",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://shop.tullys.co.jp/osaka"
+    ],
+    "holdReason": "Good lead for the Konohana (Universal Studios Japan) ward page, which needs at least 5 cafes. Wi-Fi and outlets are not confirmed."
+  },
+  {
+    "name": "Good Siphon Coffee Fukushima",
+    "nameJa": "グッドサイフォンコーヒー 福島店",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Shin-Fukushima",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabelog.com/osaka/A2701/A270108/27097794/dtlrvwlst/B432800900/"
+    ],
+    "holdReason": "CLOSED (marked closed on Tabelog). Old blogs still recommend it. Do not add."
+  },
+  {
+    "name": "Boulangerie Cafe de B",
+    "nameJa": "ブーランジェリー カフェドビー",
+    "areaSlug": "fukushima",
+    "ward": "Fukushima",
+    "nearestStation": "Fukushima (Osaka)",
+    "confidence": "low",
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://tabelog.com/osaka/A2701/A270108/27097890/dtlrvwlst/B432913294/",
+      "https://keinnosuke-gourmet.com/20201127/"
+    ],
+    "holdReason": "CLOSED (marked closed on Tabelog). Old blogs still recommend it. Do not add."
   }
 ]
