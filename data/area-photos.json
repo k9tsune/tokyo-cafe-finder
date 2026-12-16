@@ -201,5 +201,26 @@
     "author": "EXECUTOR",
     "license": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:Shin-Ōsaka_Station.jpg"
+  },
+  "abeno": {
+    "file": "Abeno_Harukas_from_Tsutenkaku_Tower_@_Shinsekai_@_Osaka_(13382473483).jpg",
+    "title": "Abeno Harukas, Abeno, Osaka",
+    "author": "Guilhem Vellut",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abeno_Harukas_from_Tsutenkaku_Tower_@_Shinsekai_@_Osaka_(13382473483).jpg"
+  },
+  "fukushima": {
+    "file": "Hotarumachi-20080503-01.jpg",
+    "title": "Hotarumachi, Fukushima, Osaka",
+    "author": "Inoue-hiro",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hotarumachi-20080503-01.jpg"
+  },
+  "miyakojima": {
+    "file": "Cherry_blossom_borders_of_Okawa_River_in_Osaka;_April_2015.jpg",
+    "title": "Cherry blossoms in Kema Sakuranomiya Park on the Okawa River, Miyakojima, Osaka",
+    "author": "Tatters ✾ (Flickr)",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cherry_blossom_borders_of_Okawa_River_in_Osaka;_April_2015.jpg"
   }
 }
