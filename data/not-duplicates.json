@@ -1,5 +1,5 @@
 {
-  "_about": "Pairs that scripts/check-duplicates.mjs reports, but that are really two different shops. Add a pair only after checking, for example two floors of one mall that each have their own store page.",
+  "_about": "Look-alikes that scripts/check-duplicates.mjs reports, but that are really two different places. pairs = cafes (for example two floors of one mall, each with its own store page). stationPairs = stations (for example two lines at one interchange, each with its own station name). Add a pair only after checking.",
   "pairs": [
     {
       "a": "starbucks-tea-and-cafe-namba-parks-2f",
@@ -15,6 +15,13 @@
       "a": "starbucks-jr-tokyo-station-nihombashi-guchi",
       "b": "starbucks-gransta-tokyo-b1",
       "why": "Two Starbucks at Tokyo Station that share a postal address: the Nihombashi exit shop and the Gransta B1 shop inside the ticket gates, with separate official store pages."
+    }
+  ],
+  "stationPairs": [
+    {
+      "a": "awajicho-station",
+      "b": "ogawamachi-station",
+      "why": "Two stations at one interchange: Awajicho (Marunouchi Line) and Ogawamachi (Toei Shinjuku Line) have different names and are both used in searches."
     }
   ]
 }

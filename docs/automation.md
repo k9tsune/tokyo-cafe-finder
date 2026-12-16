@@ -34,8 +34,9 @@ with one click on GitHub.
 - **HotPepper is not used.** Its terms forbid sign-up by an agent and earning income from its data without Recruit's written OK, and the site plans to monetize.
 
 **Protect Tokyo SEO.** Never change or delete an existing URL. Never change the title or heading *templates* of existing page types. Data-driven count changes in titles are fine.
-- One exception: two pages for the same place, such as one station under two spellings (Kita-senju / Kitasenju, merged 2026-12-05).
+- One exception: two pages for the same place, such as one station under two spellings (Kita-senju / Kitasenju, merged 2026-12-05; Hatagatadai / Hatanodai, 2026-12-16), or a station exit listed as a station (Shinjuku (West Exit), 2026-12-16). `node scripts/check-duplicates.mjs` finds both.
   - Use the official spelling in the raw data, so the extra page goes away.
+  - A station page also goes away when the last of its cafes closes, because a station page exists only while at least one of its cafes is shown. Redirect it to the nearest station page (Ogikubo (South Exit), 2026-12-16).
   - Add a permanent redirect from the old address to the kept page in `redirects()` in `next.config.js`, for both the EN and the `/ja` page.
   - List the merge in the PR's FLAGGED section, so the owner sees it.
 - The same goes for one cafe listed twice under two spellings (26 merged 2026-12-16). `node scripts/check-duplicates.mjs` finds them.
@@ -64,7 +65,7 @@ with one click on GitHub.
    - The exceptions:
      - a cafe marked `{ "closed": true }` in `data/cafe-details.json`
      - a merged page with a permanent redirect in `next.config.js` (or `data/merged-cafes.json`) to a page that still exists
-3. `node scripts/check-duplicates.mjs` prints `OK`, so no cafe is listed twice.
+3. `node scripts/check-duplicates.mjs` prints `OK`, so no cafe or station is listed twice.
 4. The Vercel check on the PR's head commit is `success`. That's the preview build.
 5. After the owner merges, the Vercel check on `main` should reach `success`. That's the production deploy.
 

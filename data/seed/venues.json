@@ -3595,11 +3595,11 @@
     "address": "1-5-11 Nishi-Shinjuku, Shinjuku-ku, Tokyo",
     "areaSlug": "shinjuku",
     "stationSlugs": [
-      "shinjuku-west-exit-station"
+      "shinjuku-station"
     ],
     "lat": 35.689729,
     "lng": 139.700464,
-    "nearestStation": "Shinjuku (West Exit) Station",
+    "nearestStation": "Shinjuku Station",
     "walkMinutes": 5,
     "businessHours": "Unmanned self-service; open long hours (varies by store)",
     "priceBand": "¥",
@@ -9384,11 +9384,11 @@
     "address": "4-6-5 Hatanodai, Silver Heights 1F, Shinagawa-ku, Tokyo",
     "areaSlug": "shinagawa",
     "stationSlugs": [
-      "hatagatadai-station"
+      "hatanodai-station"
     ],
     "lat": 35.6013,
     "lng": 139.7031,
-    "nearestStation": "Hatagatadai Station",
+    "nearestStation": "Hatanodai Station",
     "walkMinutes": null,
     "businessHours": "9:00-19:00, closed Thursdays",
     "priceBand": "¥¥",

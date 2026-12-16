@@ -43,7 +43,10 @@ const venues = (venuesData as unknown as Venue[])
 // Areas and stations use curated (Wikimedia) photos or the generated skyline
 // tile only. They never use Google Places photos.
 const areas = areasData as unknown as Area[];
-const stations = stationsData as unknown as Station[];
+// A station is shown only while at least one of its cafes is shown. A station
+// whose cafes have all closed gets no empty page, search entry or sitemap line.
+const shownStationSlugs = new Set(venues.flatMap((v) => v.stationSlugs));
+const stations = (stationsData as unknown as Station[]).filter((s) => shownStationSlugs.has(s.slug));
 
 // Built-once indexes so per-page lookups are O(1)/O(k) instead of scanning the
 // whole dataset each time — keeps SSG build time linear as coverage grows.
