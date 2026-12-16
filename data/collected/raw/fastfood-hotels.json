@@ -329,7 +329,7 @@
     "nearestStation": "Shibuya Station",
     "walkMinutes": null,
     "address": "1-13-5 Shibuya, Shibuya-ku, Tokyo",
-    "hasWifi": false,
+    "hasWifi": null,
     "wifiType": "none",
     "hasPower": true,
     "powerDensity": "some",

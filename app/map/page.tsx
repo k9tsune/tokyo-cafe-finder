@@ -20,8 +20,8 @@ export default function MapPage() {
       name: v.name,
       lat: v.lat as number,
       lng: v.lng as number,
-      wifi: v.hasWifi,
-      power: v.hasPower,
+      wifi: v.hasWifi === true,
+      power: v.hasPower === true,
       hours: v.businessHours,
     }));
 

@@ -41,10 +41,12 @@ type Dict = {
     freeWifi: string;
     wifiPaid: string;
     noWifi: string;
+    wifiUnknown: string;
     outletsMany: string;
     outletsSome: string;
     outletsCounter: string;
     noOutlets: string;
+    outletsUnknown: string;
     laptopFriendly: string;
     directions: string;
     details: string;
@@ -107,10 +109,12 @@ const en: Dict = {
     freeWifi: "Free Wi-Fi",
     wifiPaid: "Wi-Fi (paid)",
     noWifi: "No Wi-Fi",
+    wifiUnknown: "Wi-Fi not confirmed",
     outletsMany: "Outlets (many)",
     outletsSome: "Outlets (some)",
     outletsCounter: "Outlets (counter)",
     noOutlets: "No outlets",
+    outletsUnknown: "Outlets not confirmed",
     laptopFriendly: "Laptop-friendly",
     directions: "Directions →",
     details: "Details",
@@ -204,10 +208,12 @@ const ja: Dict = {
     freeWifi: "無料Wi-Fi",
     wifiPaid: "Wi-Fi（有料）",
     noWifi: "Wi-Fiなし",
+    wifiUnknown: "Wi-Fi未確認",
     outletsMany: "電源（多め）",
     outletsSome: "電源あり",
     outletsCounter: "電源（カウンター）",
     noOutlets: "電源なし",
+    outletsUnknown: "電源未確認",
     laptopFriendly: "PC作業OK",
     directions: "ルート →",
     details: "詳細",

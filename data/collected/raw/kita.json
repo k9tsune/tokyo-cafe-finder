@@ -146,7 +146,7 @@
     "address": "4-5-23 Higashi-Jujo, Kita-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": false,
+    "hasPower": null,
     "powerDensity": "none",
     "laptopFriendly": true,
     "businessHours": "Daily 7:00-20:00",

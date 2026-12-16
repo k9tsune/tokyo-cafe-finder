@@ -57,10 +57,10 @@ export function generateStaticParams() {
 }
 
 // Japanese value helpers (built from the same verified fields as the English page).
-const wifiWord = (v: { hasWifi: boolean; wifiType?: string }) =>
-  !v.hasWifi ? "なし" : v.wifiType === "free" ? "無料" : "有料";
-const powerWord = (v: { hasPower: boolean; powerDensity?: string }) =>
-  !v.hasPower ? "なし" : v.powerDensity === "many" ? "多め" : v.powerDensity === "some" ? "あり" : "カウンターのみ";
+const wifiWord = (v: { hasWifi: boolean | null; wifiType?: string }) =>
+  v.hasWifi === null ? "未確認" : !v.hasWifi ? "なし" : v.wifiType === "free" ? "無料" : "有料";
+const powerWord = (v: { hasPower: boolean | null; powerDensity?: string }) =>
+  v.hasPower === null ? "未確認" : !v.hasPower ? "なし" : v.powerDensity === "many" ? "多め" : v.powerDensity === "some" ? "あり" : "カウンターのみ";
 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const v = getVenue(params.slug);
@@ -71,8 +71,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const amenity = amenityJa(v);
   const walk = walkJa(v, stJa);
   const title = amenity ? `${name}｜${amenity}・${walk}` : `${name}｜${stJa}周辺のカフェ`;
-  const wifiTxt = v.hasWifi ? (v.wifiType === "free" ? "Wi-Fi無料" : "Wi-Fi有料") : "Wi-Fiなし";
-  const powerTxt = v.hasPower ? "電源あり" : "電源なし";
+  const wifiTxt = v.hasWifi === null ? "Wi-Fi未確認" : v.hasWifi ? (v.wifiType === "free" ? "Wi-Fi無料" : "Wi-Fi有料") : "Wi-Fiなし";
+  const powerTxt = v.hasPower === null ? "電源未確認" : v.hasPower ? "電源あり" : "電源なし";
   const checked = checkedLabel([v], "ja");
   const description = [
     `${wifiTxt}・${powerTxt}`,
@@ -114,27 +114,31 @@ export default function CafePageJa({ params }: { params: { slug: string } }) {
   const access = cafeAccess(v.slug);
   const menu = cafeMenu(v.slug);
 
-  const wifiTxt = !v.hasWifi ? "Wi-Fiなし" : v.wifiType === "free" ? "無料Wi-Fiあり" : "Wi-Fiあり（有料）";
-  const powerTxt = !v.hasPower ? "電源なし" : v.powerDensity === "many" ? "電源多め" : v.powerDensity === "some" ? "電源あり" : "電源はカウンターのみ";
+  const wifiTxt = v.hasWifi === null ? "Wi-Fi未確認" : !v.hasWifi ? "Wi-Fiなし" : v.wifiType === "free" ? "無料Wi-Fiあり" : "Wi-Fiあり（有料）";
+  const powerTxt = v.hasPower === null ? "電源未確認" : !v.hasPower ? "電源なし" : v.powerDensity === "many" ? "電源多め" : v.powerDensity === "some" ? "電源あり" : "電源はカウンターのみ";
 
   const faq = [
     {
       q: `${name}にWi-Fiはありますか？`,
       a: v.hasWifi
         ? `はい。${name}では${v.wifiType === "free" ? "無料" : "有料"}のWi-Fiが使えます（${v.lastChecked}時点）。`
-        : `いいえ。${name}にお客様用のWi-Fiはありません（${v.lastChecked}時点）。`,
+        : v.hasWifi === null
+          ? `確認できていません。調べた情報源には、${name}のWi-Fiについての記載がありませんでした（${v.lastChecked}時点）。`
+          : `いいえ。${name}にお客様用のWi-Fiはありません（${v.lastChecked}時点）。`,
     },
     {
       q: `${name}に電源（コンセント）はありますか？`,
       a: v.hasPower
         ? `はい。${name}には電源があります（${v.powerDensity === "many" ? "多くの席" : v.powerDensity === "some" ? "一部の席" : "カウンター"}）。${v.lastChecked}時点。`
-        : `いいえ。お客様が使える電源はありません（${v.lastChecked}時点）。`,
+        : v.hasPower === null
+          ? `確認できていません。調べた情報源には、電源（コンセント）についての記載がありませんでした（${v.lastChecked}時点）。`
+          : `いいえ。お客様が使える電源はありません（${v.lastChecked}時点）。`,
     },
     {
       q: `${name}はノートパソコンでの作業に向いていますか？`,
       a: v.laptopFriendly
-        ? `はい。${v.hasWifi ? "Wi-Fi" : "Wi-Fiなし"}・${v.hasPower ? "電源あり" : "電源なし"}で、${station}の近くで作業に使えます。`
-        : `長時間の作業より、短い利用に向いています。${v.hasPower ? "" : "電源はなく、"}時間帯によっては混雑することもあります。`,
+        ? `はい。${v.hasWifi === null ? "Wi-Fi未確認" : v.hasWifi ? "Wi-Fi" : "Wi-Fiなし"}・${v.hasPower === null ? "電源未確認" : v.hasPower ? "電源あり" : "電源なし"}で、${station}の近くで作業に使えます。`
+        : `長時間の作業より、短い利用に向いています。${v.hasPower === false ? "電源はなく、" : v.hasPower === null ? "電源は未確認で、" : ""}時間帯によっては混雑することもあります。`,
     },
   ];
 
@@ -194,13 +198,13 @@ export default function CafePageJa({ params }: { params: { slug: string } }) {
         const prose = cafeDetails(v.slug)?.descJa || cafeDescJa(v.slug, v.name, v.nameJa);
         return (
           <p className="lede" style={{ marginTop: 14 }}>
-            {prose || `${station}から徒歩${v.walkMinutes}分。${wifiTxt}・${powerTxt}。`}
+            {prose || `${v.walkMinutes != null ? `${station}から徒歩${v.walkMinutes}分` : `${station}の近く`}。${wifiTxt}・${powerTxt}。`}
           </p>
         );
       })()}
 
       <div className="facts">
-        <div><span className="k">最寄り駅： </span>{station}（徒歩{v.walkMinutes}分）</div>
+        <div><span className="k">最寄り駅： </span>{station}{v.walkMinutes != null ? `（徒歩${v.walkMinutes}分）` : ""}</div>
         <div><span className="k">Wi-Fi： </span>{wifiWord(v)}</div>
         <div><span className="k">電源： </span>{powerWord(v)}</div>
         <div><span className="k">営業時間： </span>{v.businessHours || "—"}</div>
@@ -216,7 +220,7 @@ export default function CafePageJa({ params }: { params: { slug: string } }) {
         const lines = primary.lineNames?.length ? `（${primary.lineNames.map(lineNameJa).join("、")}）` : "";
         return (
           <p className="access" style={{ marginTop: 12 }}>
-            <strong>アクセス：</strong>{stationNameJa(primary.name)}{lines}から徒歩約{v.walkMinutes}分です。
+            <strong>アクセス：</strong>{stationNameJa(primary.name)}{lines}{v.walkMinutes != null ? `から徒歩約${v.walkMinutes}分です。` : "が最寄り駅です。"}
             {others.length ? `${others.map((s) => stationNameJa(s.name)).join("・")}からも徒歩圏内です。` : ""}
           </p>
         );
@@ -231,7 +235,7 @@ export default function CafePageJa({ params }: { params: { slug: string } }) {
             const lines = primary?.lineNames?.length ? `（${primary.lineNames.map(lineNameJa).join("、")}）` : "";
             return primary ? (
               <p style={{ margin: "0 0 8px", fontWeight: 700 }}>
-                {stationNameJa(primary.name)}{lines} ・ 徒歩{v.walkMinutes}分
+                {stationNameJa(primary.name)}{lines}{v.walkMinutes != null ? ` ・ 徒歩${v.walkMinutes}分` : ""}
               </p>
             ) : null;
           })()}

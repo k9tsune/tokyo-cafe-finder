@@ -66,13 +66,14 @@ export function amenityJa(v: Venue): string | null {
 }
 
 export function walkEn(v: Venue): string {
-  return v.walkMinutes > 0
+  return v.walkMinutes != null && v.walkMinutes > 0
     ? `${v.walkMinutes} min from ${v.nearestStation}`
     : `near ${v.nearestStation}`;
 }
 
 export function walkJa(v: Venue, stationJa: string): string {
-  return v.walkMinutes > 0 ? `${stationJa}から徒歩${v.walkMinutes}分` : `${stationJa}すぐ`;
+  // Unknown walk time: say "near" (の近く), not "right by" (すぐ), which we can't confirm.
+  return v.walkMinutes != null && v.walkMinutes > 0 ? `${stationJa}から徒歩${v.walkMinutes}分` : `${stationJa}の近く`;
 }
 
 /** Counts used across ward/station snippets. */

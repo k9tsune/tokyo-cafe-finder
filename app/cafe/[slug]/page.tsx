@@ -59,8 +59,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const amenity = amenityEn(v);
   const walk = walkEn(v);
   const title = amenity ? `${v.name} — ${amenity}, ${walk}` : `${v.name} — cafe near ${v.nearestStation}`;
-  const wifiTxt = v.hasWifi ? (v.wifiType === "free" ? "Free Wi-Fi" : "Paid Wi-Fi") : "No Wi-Fi";
-  const powerTxt = v.hasPower ? `outlets (${v.powerDensity})` : "no outlets";
+  const wifiTxt = v.hasWifi === null ? "Wi-Fi not confirmed" : v.hasWifi ? (v.wifiType === "free" ? "Free Wi-Fi" : "Paid Wi-Fi") : "No Wi-Fi";
+  const powerTxt = v.hasPower === null ? "outlets not confirmed" : v.hasPower ? `outlets (${v.powerDensity})` : "no outlets";
   const checked = checkedLabel([v], "en");
   const description = [
     `${wifiTxt}, ${powerTxt}`,
@@ -154,9 +154,9 @@ export default function CafePage({ params }: { params: { slug: string } }) {
       <p className="lede" style={{ marginTop: 14 }}>{v.description}</p>
 
       <div className="facts">
-        <div><span className="k">Nearest station: </span>{v.nearestStation} ({v.walkMinutes} min walk)</div>
-        <div><span className="k">Wi-Fi: </span>{v.hasWifi ? (v.wifiType === "free" ? "Free" : "Paid") : "No"}</div>
-        <div><span className="k">Power outlets: </span>{v.hasPower ? v.powerDensity : "No"}</div>
+        <div><span className="k">Nearest station: </span>{v.nearestStation}{v.walkMinutes != null ? ` (${v.walkMinutes} min walk)` : ""}</div>
+        <div><span className="k">Wi-Fi: </span>{v.hasWifi === null ? "Not confirmed" : v.hasWifi ? (v.wifiType === "free" ? "Free" : "Paid") : "No"}</div>
+        <div><span className="k">Power outlets: </span>{v.hasPower === null ? "Not confirmed" : v.hasPower ? v.powerDensity : "No"}</div>
         <div><span className="k">Hours: </span>{v.businessHours || "—"}</div>
         <div><span className="k">Address: </span>{v.address}</div>
         <div><span className="k">Typical busyness: </span>{v.typicalBusyness || "—"}</div>
@@ -170,7 +170,7 @@ export default function CafePage({ params }: { params: { slug: string } }) {
         const lines = primary.lineNames?.length ? ` (${primary.lineNames.join(", ")})` : "";
         return (
           <p className="access" style={{ marginTop: 12 }}>
-            <strong>Getting there:</strong> {primary.name}{lines} is about {v.walkMinutes} minute{v.walkMinutes === 1 ? "" : "s"} away on foot.
+            <strong>Getting there:</strong> {primary.name}{lines} {v.walkMinutes != null ? `is about ${v.walkMinutes} minute${v.walkMinutes === 1 ? "" : "s"} away on foot.` : "is the nearest station."}
             {others.length ? ` It's also within walking distance of ${others.map((s) => s.name).join(" and ")}.` : ""}
           </p>
         );
@@ -185,7 +185,7 @@ export default function CafePage({ params }: { params: { slug: string } }) {
             const lines = primary?.lineNames?.length ? ` (${primary.lineNames.join(", ")})` : "";
             return primary ? (
               <p style={{ margin: "0 0 8px", fontWeight: 700 }}>
-                {primary.name}{lines} · {v.walkMinutes} min walk
+                {primary.name}{lines}{v.walkMinutes != null ? ` · ${v.walkMinutes} min walk` : ""}
               </p>
             ) : null;
           })()}

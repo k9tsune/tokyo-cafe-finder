@@ -100,7 +100,7 @@
     "address": "9-3-3 Higashi-Kasai, Ario Kasai 2F, Edogawa-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": false,
+    "hasPower": null,
     "powerDensity": "none",
     "laptopFriendly": false,
     "businessHours": "",

@@ -5,9 +5,10 @@ import type { Venue, Area, Station } from "./types";
 import { SITE } from "./site";
 
 export function cafeJsonLd(v: Venue, city = "Tokyo") {
+  // Only state what a source confirms; an unconfirmed feature is left out.
   const amenities = [
-    { "@type": "LocationFeatureSpecification", name: "Wi-Fi", value: v.hasWifi },
-    { "@type": "LocationFeatureSpecification", name: "Power outlets", value: v.hasPower },
+    ...(v.hasWifi === null ? [] : [{ "@type": "LocationFeatureSpecification", name: "Wi-Fi", value: v.hasWifi }]),
+    ...(v.hasPower === null ? [] : [{ "@type": "LocationFeatureSpecification", name: "Power outlets", value: v.hasPower }]),
   ];
   return {
     "@context": "https://schema.org",
@@ -19,7 +20,7 @@ export function cafeJsonLd(v: Venue, city = "Tokyo") {
       ? { geo: { "@type": "GeoCoordinates", latitude: v.lat, longitude: v.lng } }
       : {}),
     ...(v.businessHours ? { openingHours: v.businessHours } : {}),
-    amenityFeature: amenities,
+    ...(amenities.length ? { amenityFeature: amenities } : {}),
     // Freshness signal — AI engines (Gemini / AI Overviews) weight dateModified.
     dateModified: v.lastChecked,
     url: `${SITE.url}/cafe/${v.slug}`,
@@ -35,19 +36,23 @@ export function cafeFaqJsonLd(v: Venue) {
       q: `Does ${v.name} have Wi-Fi?`,
       a: v.hasWifi
         ? `Yes — ${v.name} has ${v.wifiType === "free" ? "free" : v.wifiType} Wi-Fi (last checked ${v.lastChecked}).`
-        : `No — ${v.name} does not offer customer Wi-Fi (last checked ${v.lastChecked}).`,
+        : v.hasWifi === null
+          ? `Not confirmed — none of the sources we checked says whether ${v.name} has customer Wi-Fi (last checked ${v.lastChecked}).`
+          : `No — ${v.name} does not offer customer Wi-Fi (last checked ${v.lastChecked}).`,
     },
     {
       q: `Does ${v.name} have power outlets?`,
       a: v.hasPower
         ? `Yes — ${v.name} has power outlets (${v.powerDensity === "many" ? "at many seats" : v.powerDensity === "some" ? "at some seats" : "at the counter"}), last checked ${v.lastChecked}.`
-        : `No — ${v.name} does not have usable power outlets for customers (last checked ${v.lastChecked}).`,
+        : v.hasPower === null
+          ? `Not confirmed — none of the sources we checked says whether ${v.name} has power outlets for customers (last checked ${v.lastChecked}).`
+          : `No — ${v.name} does not have usable power outlets for customers (last checked ${v.lastChecked}).`,
     },
     {
       q: `Is ${v.name} a good place to work on a laptop?`,
       a: v.laptopFriendly
-        ? `Yes — with ${v.hasWifi ? "Wi-Fi" : "no Wi-Fi"} and ${v.hasPower ? "power outlets" : "no outlets"}, it works for a laptop session near ${v.nearestStation}.`
-        : `It's better for a short visit than a long work session — ${v.hasPower ? "" : "no outlets, "}and it can be busy.`,
+        ? `Yes — with ${v.hasWifi === null ? "Wi-Fi not confirmed" : v.hasWifi ? "Wi-Fi" : "no Wi-Fi"} and ${v.hasPower === null ? "outlets not confirmed" : v.hasPower ? "power outlets" : "no outlets"}, it works for a laptop session near ${v.nearestStation}.`
+        : `It's better for a short visit than a long work session — ${v.hasPower === false ? "no outlets, " : v.hasPower === null ? "outlets aren't confirmed, " : ""}and it can be busy.`,
     },
   ];
   return faqJsonLd(qa);

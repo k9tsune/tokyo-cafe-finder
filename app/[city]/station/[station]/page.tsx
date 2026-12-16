@@ -24,8 +24,8 @@ export function generateMetadata({ params }: { params: { city: string; station: 
   if (!cty || !s || cityOfArea(s.areaSlug) !== cty.slug) return {};
   const venues = getVenuesByStation(s.slug);
   const c = counts(venues);
-  // walkMinutes 0 means "not known", so leave those out when finding the closest.
-  const walks = venues.map((v) => v.walkMinutes).filter((m) => m > 0);
+  // walkMinutes null means "not known", so leave those out when finding the closest.
+  const walks = venues.map((v) => v.walkMinutes).filter((m): m is number => m != null && m > 0);
   const nearest = walks.length ? Math.min(...walks) : 0;
   const checked = checkedLabel(venues, "en");
   return withSocial({

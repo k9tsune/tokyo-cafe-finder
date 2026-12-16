@@ -32,7 +32,7 @@
     "address": "3-49-3 Kameari, Ario Kameari, Katsushika-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": false,
+    "hasPower": null,
     "powerDensity": "none",
     "laptopFriendly": false,
     "businessHours": "09:30-22:30",

@@ -33,7 +33,8 @@ export function decide(existing, proposed) {
     existing &&
     OUTLET_RARE_CHAINS.includes(existing.chainName) &&
     proposed.hasPower === true &&
-    existing.hasPower === false
+    // false ("none") or null ("not confirmed"): either way a new "yes" needs a check.
+    existing.hasPower !== true
   ) {
     reasons.push(`outlet flip on ${existing.chainName} (branch-level — verify)`);
   }

@@ -33,6 +33,10 @@ default.
    - Every cafe needs at least one real **source URL**. Never fabricate.
    - Write ORIGINAL one-sentence summaries. Never copy source text (guardrail).
    - Set **confidence** honestly (high = 2+ agreeing sources); flag conflicts.
+   - **Wi-Fi, outlets and walk time: record only what a source says.**
+     - `hasWifi` / `hasPower`: `true` when a source confirms it, `false` only when a source says there is none, and `null` when no source says either way or sources disagree.
+     - `null` shows on the site as "not confirmed". Never store `false` just because a source is silent: "not listed" or "not documented" means `null`.
+     - `walkMinutes`: `null` when no source gives it. The site then shows no walk time instead of "0 min".
    - Prefer official pages and recent, corroborating sources.
    - **Japanese description (for the /ja site).** For each cafe, also write an
      ORIGINAL 1–2 sentence Japanese description from Japanese-language research

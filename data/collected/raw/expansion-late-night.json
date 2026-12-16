@@ -219,7 +219,7 @@
     "address": "Jingumae, Shibuya-ku, Tokyo (on Meiji-dori toward Harajuku)",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": false,
+    "hasPower": null,
     "powerDensity": "none",
     "laptopFriendly": true,
     "businessHours": "10:00-5:00",
