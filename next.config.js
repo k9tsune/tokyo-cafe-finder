@@ -37,6 +37,13 @@ const nextConfig = {
       // 2026-12-16: Oshiage station also had a second page as "Oshiage (Skytree)".
       { source: "/tokyo/station/oshiage-skytree-station", destination: "/tokyo/station/oshiage-station", permanent: true },
       { source: "/ja/tokyo/station/oshiage-skytree-station", destination: "/ja/tokyo/station/oshiage-station", permanent: true },
+      // 2026-12-16: station exits listed as stations, and a misread station name (旗の台 is Hatanodai).
+      { source: "/tokyo/station/shinjuku-west-exit-station", destination: "/tokyo/station/shinjuku-station", permanent: true },
+      { source: "/ja/tokyo/station/shinjuku-west-exit-station", destination: "/ja/tokyo/station/shinjuku-station", permanent: true },
+      { source: "/tokyo/station/ogikubo-south-exit-station", destination: "/tokyo/station/ogikubo-station", permanent: true },
+      { source: "/ja/tokyo/station/ogikubo-south-exit-station", destination: "/ja/tokyo/station/ogikubo-station", permanent: true },
+      { source: "/tokyo/station/hatagatadai-station", destination: "/tokyo/station/hatanodai-station", permanent: true },
+      { source: "/ja/tokyo/station/hatagatadai-station", destination: "/ja/tokyo/station/hatanodai-station", permanent: true },
       // 2026-12-16: cafes listed twice. The removed listing's page goes to the kept one.
       ...Object.entries(mergedCafes).flatMap(([from, to]) => [
         { source: `/cafe/${from}`, destination: `/cafe/${to}`, permanent: true },

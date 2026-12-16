@@ -92,6 +92,11 @@ default.
 - A cafe may show for **multiple stations**: set `nearestStation` (primary) plus
   an optional `nearbyStations: [...]` array, listing only other stations that are
   ALSO within ~15 minutes. `stationSlugs` in the seed is built from both.
+- **Station names are station names.** Every different spelling makes a separate station page.
+  - Never use an exit: "Shinjuku", not "Shinjuku (West Exit)". Mention the exit in the description or the access directions instead.
+  - Use the official reading and spelling, the same as the other cafes at that station: "Hatanodai" for 旗の台, not "Hatagatadai".
+  - `node scripts/check-duplicates.mjs` reports two station pages at the same spot, and station names with "Exit".
+- A station page exists only while at least one of its cafes is shown (`lib/db.ts`). If the last cafe at a station closes, its page goes: redirect it to the nearest station page (see `docs/automation.md`).
 - Station coordinates: precise values live in `data/station-coords.json` (keyed by
   station slug) and take precedence over the curated `STATIONS` lookup in
   `build-seed.mjs`. Add new stations there (or to the lookup for lines/area).

@@ -680,14 +680,6 @@
     "lng": 139.739303
   },
   {
-    "slug": "shinjuku-west-exit-station",
-    "name": "Shinjuku (West Exit) Station",
-    "lineNames": [],
-    "areaSlug": "shinjuku",
-    "lat": 35.689729,
-    "lng": 139.700464
-  },
-  {
     "slug": "waseda-station",
     "name": "Waseda Station",
     "lineNames": [],
@@ -1282,8 +1274,8 @@
     "lng": 139.606981
   },
   {
-    "slug": "hatagatadai-station",
-    "name": "Hatagatadai Station",
+    "slug": "hatanodai-station",
+    "name": "Hatanodai Station",
     "lineNames": [],
     "areaSlug": "shinagawa",
     "lat": 35.6013,
@@ -1408,14 +1400,6 @@
     "areaSlug": "shinjuku",
     "lat": 35.700875,
     "lng": 139.700261
-  },
-  {
-    "slug": "hatanodai-station",
-    "name": "Hatanodai Station",
-    "lineNames": [],
-    "areaSlug": "shinagawa",
-    "lat": 35.6013,
-    "lng": 139.7031
   },
   {
     "slug": "samezu-station",

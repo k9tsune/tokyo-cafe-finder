@@ -1,24 +1,33 @@
-// Finds cafes that are listed twice: the same shop under two spellings, such as
-// "Excelsior Caffe X" and "Excelsior Cafe X", or two English names for one
-// Japanese name. Run it after `node scripts/build-seed.mjs`:
+// Finds places that are listed twice. Run it after `node scripts/build-seed.mjs`:
 //
 //   node scripts/check-duplicates.mjs
 //
-// It prints OK, or lists the pairs and exits with code 1.
-// Pairs that look alike but are really two shops (for example two floors of one
-// mall) go in data/not-duplicates.json, so they are not reported again.
+// Cafes: the same shop under two spellings, such as "Excelsior Caffe X" and
+// "Excelsior Cafe X", or two English names for one Japanese name.
+// Stations: two station pages at the same spot (one station under two
+// spellings), or a station exit listed as a station ("Shinjuku (West Exit)").
+//
+// It prints OK, or lists the problems and exits with code 1.
+// Pairs that look alike but are really two places (for example two floors of one
+// mall, or two stations at one interchange) go in data/not-duplicates.json, so
+// they are not reported again.
 import { readFileSync } from "node:fs";
 
 const read = (p, fallback) => {
   try { return JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), "utf8")); } catch { return fallback; }
 };
 const venues = read("data/seed/venues.json", []);
+const stations = read("data/seed/stations.json", []);
 const details = read("data/cafe-details.json", {});
-const allowed = new Set((read("data/not-duplicates.json", { pairs: [] }).pairs || []).map((p) => [p.a, p.b].sort().join(" ~ ")));
+const notDuplicates = read("data/not-duplicates.json", {});
+const pairId = (a, b) => [a, b].sort().join(" ~ ");
+const allowedCafes = new Set((notDuplicates.pairs || []).map((p) => pairId(p.a, p.b)));
+const allowedStations = new Set((notDuplicates.stationPairs || []).map((p) => pairId(p.a, p.b)));
 
 // Closed cafes are hidden from the site, so they can't be shown twice.
 const live = venues.filter((v) => !(details[v.slug] && details[v.slug].closed));
 
+// ---- Cafes ----
 // The name keys ignore spelling details: case, accents, spaces, punctuation, and
 // the words cafe / caffe / coffee / shop / store (コーヒー / 珈琲 / カフェ and a final 店).
 const enKey = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "")
@@ -52,8 +61,8 @@ for (const [why, keyOf] of checks) {
   for (const list of groups.values()) {
     for (let i = 0; i < list.length; i++) {
       for (let j = i + 1; j < list.length; j++) {
-        const id = [list[i].slug, list[j].slug].sort().join(" ~ ");
-        if (allowed.has(id)) continue;
+        const id = pairId(list[i].slug, list[j].slug);
+        if (allowedCafes.has(id)) continue;
         if (!pairs.has(id)) pairs.set(id, { a: list[i], b: list[j], why: new Set() });
         pairs.get(id).why.add(why);
       }
@@ -61,15 +70,47 @@ for (const [why, keyOf] of checks) {
   }
 }
 
-if (!pairs.size) {
-  console.log(`OK: no cafe is listed twice (${live.length} cafes checked).`);
-} else {
-  console.log(`Found ${pairs.size} possible duplicate listing(s):\n`);
-  for (const { a, b, why } of pairs.values()) {
-    console.log(`- ${[...why].join(", ")}`);
-    for (const v of [a, b]) console.log(`    ${v.slug} | ${v.name} | ${v.nameJa || ""} | ${v.nearestStation} | ${v.address}`);
+// ---- Stations ----
+// Only stations that have a page: at least one of their cafes is shown (see lib/db.ts).
+const shownSlugs = new Set(live.flatMap((v) => v.stationSlugs || []));
+const shown = stations.filter((s) => shownSlugs.has(s.slug));
+const metres = (a, b) => {
+  const R = 6371000, rad = (x) => (x * Math.PI) / 180;
+  const h = Math.sin(rad(b.lat - a.lat) / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(rad(b.lng - a.lng) / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+};
+const stationProblems = [];
+for (const s of shown) {
+  if (/\b(exit|entrance)\b/i.test(s.name)) stationProblems.push(`${s.slug} | "${s.name}" is a station exit, not a station`);
+}
+for (let i = 0; i < shown.length; i++) {
+  for (let j = i + 1; j < shown.length; j++) {
+    const a = shown[i], b = shown[j];
+    if (typeof a.lat !== "number" || typeof b.lat !== "number") continue;
+    if (allowedStations.has(pairId(a.slug, b.slug))) continue;
+    const m = metres(a, b);
+    if (m < 60) stationProblems.push(`${a.slug} | ${b.slug} | two station pages ${Math.round(m)} m apart: "${a.name}" and "${b.name}"`);
   }
-  console.log("\nSame shop? Combine the two raw records into one and add the removed slug to data/merged-cafes.json (see docs/automation.md).");
-  console.log("Really two shops (for example two floors of one mall)? Add the pair to data/not-duplicates.json.");
+}
+
+// ---- Report ----
+if (!pairs.size && !stationProblems.length) {
+  console.log(`OK: no cafe is listed twice (${live.length} cafes checked), and no station has two pages (${shown.length} stations checked).`);
+} else {
+  if (pairs.size) {
+    console.log(`Found ${pairs.size} possible duplicate cafe listing(s):\n`);
+    for (const { a, b, why } of pairs.values()) {
+      console.log(`- ${[...why].join(", ")}`);
+      for (const v of [a, b]) console.log(`    ${v.slug} | ${v.name} | ${v.nameJa || ""} | ${v.nearestStation} | ${v.address}`);
+    }
+    console.log("\nSame shop? Combine the two raw records into one and add the removed slug to data/merged-cafes.json (see docs/automation.md).");
+    console.log("Really two shops (for example two floors of one mall)? Add the pair to data/not-duplicates.json.\n");
+  }
+  if (stationProblems.length) {
+    console.log(`Found ${stationProblems.length} station page problem(s):\n`);
+    for (const p of stationProblems) console.log(`- ${p}`);
+    console.log("\nSame station? Use its official name in the raw data (\"Shinjuku\", not \"Shinjuku (West Exit)\") and redirect the old station page in next.config.js.");
+    console.log("Really two stations (for example two lines at one interchange)? Add the pair to stationPairs in data/not-duplicates.json.");
+  }
   process.exit(1);
 }
