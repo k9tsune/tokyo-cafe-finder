@@ -427,29 +427,5 @@
     "sources": [
       "https://map.mcdonalds.co.jp/map/13101"
     ]
-  },
-  {
-    "name": "Coffee Aristocrat Edinburgh",
-    "nameJa": "珈琲貴族エジンバラ",
-    "areaSlug": "shinjuku",
-    "ward": "Shinjuku",
-    "nearestStation": "Shinjuku-sanchome",
-    "walkMinutes": 1,
-    "address": "3-2-4 Shinjuku, Shinjuku M&E Square Building 2F, Shinjuku-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "24 hours",
-    "priceBand": "¥¥",
-    "description": "A 24-hour classic kissaten (a traditional Japanese coffee house) by Shinjuku-sanchome Station with free Wi-Fi and power outlets you may use, good for a calm late-night stop.",
-    "confidence": "high",
-    "lastChecked": "2026-08-01",
-    "open24h": true,
-    "sources": [
-      "https://edinburgh.jp/shop/",
-      "https://tekutekuretro.life/coffee-kizoku-edinburgh/"
-    ]
   }
 ]

@@ -252,28 +252,6 @@
     ]
   },
   {
-    "name": "Selfcafe Otsuka Ekiminami",
-    "nameJa": "セルフカフェ 大塚駅南口店",
-    "areaSlug": "toshima",
-    "ward": "Toshima",
-    "nearestStation": "Otsuka",
-    "walkMinutes": 1,
-    "address": "Otsuka Green Bldg 6F, 2-46-3 Minami-Otsuka, Toshima-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "many",
-    "laptopFriendly": true,
-    "businessHours": "6:00-24:00",
-    "priceBand": "¥",
-    "description": "An unmanned subscription-style self-serve cafe built for working, with free Wi-Fi and outlets at every seat and very cheap per-cup pricing.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://selfcafe.jp/blog/cafe/202512051846/"
-    ]
-  },
-  {
     "name": "Doutor Coffee Mejiro Ekimae",
     "nameJa": "ドトールコーヒーショップ 目白駅前店",
     "areaSlug": "toshima",

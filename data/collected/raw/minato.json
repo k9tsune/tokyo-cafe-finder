@@ -334,27 +334,5 @@
     "sources": [
       "https://office.yield-marketing.co.jp/coworking/recommended-tamachi-workcafe/"
     ]
-  },
-  {
-    "name": "Ueshima Coffee Ten Aoyama",
-    "nameJa": "上島珈琲店 青山店",
-    "areaSlug": "minato",
-    "ward": "Minato",
-    "nearestStation": "Omotesando",
-    "walkMinutes": 2,
-    "address": "3-5-14 Kita-Aoyama, Aoyama Suzuki Glass Building 1F, Minato-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "counter",
-    "laptopFriendly": true,
-    "businessHours": "Weekday 7:30-21:00, Weekend 8:00-21:00",
-    "priceBand": "¥¥",
-    "description": "A calm coffee-chain branch on the Minato side of Omotesando with registration-based Wi-Fi and outlets at counter seats.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-omotesando-workcafe/"
-    ]
   }
 ]

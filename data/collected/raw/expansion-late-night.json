@@ -55,7 +55,7 @@
     "ward": "Shinjuku",
     "nearestStation": "Shinjuku-sanchome",
     "walkMinutes": 1,
-    "address": "3-2-4 Shinjuku, 2F, Shinjuku-ku, Tokyo",
+    "address": "3-2-4 Shinjuku, Shinjuku M&E Square Building 2F, Shinjuku-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
@@ -70,7 +70,9 @@
       "https://edinburgh.jp/",
       "https://blog.gaijinpot.com/the-best-24-hour-coffee-shops-and-internet-cafes-in-tokyo/",
       "https://jiyujin.me/coffee-kizoki-edinburgh/",
-      "https://fudge.jp/onkul/onlifestyle/334014/"
+      "https://fudge.jp/onkul/onlifestyle/334014/",
+      "https://edinburgh.jp/shop/",
+      "https://tekutekuretro.life/coffee-kizoku-edinburgh/"
     ]
   },
   {
@@ -98,28 +100,6 @@
     ]
   },
   {
-    "name": "McDonald's Higashi-Shinjuku Station",
-    "nameJa": "マクドナルド 東新宿駅前店",
-    "areaSlug": "shinjuku",
-    "ward": "Shinjuku",
-    "nearestStation": "Higashi-Shinjuku",
-    "walkMinutes": 1,
-    "address": "Shinjuku-ku, Tokyo (Higashi-Shinjuku Station A3 exit)",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": false,
-    "powerDensity": "none",
-    "laptopFriendly": true,
-    "businessHours": "24 hours (closed Sun-Mon 22:00-6:00 for cleaning)",
-    "priceBand": "¥",
-    "description": "A 24-hour McDonald's right by Higashi-Shinjuku Station with free Wi-Fi and about 87 seats over two floors, cheap for a late-night stop even though there are no power outlets.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://www.mapple.net/original/466918/"
-    ]
-  },
-  {
     "name": "Jonathan's Shibuya Shin-Minamiguchi",
     "nameJa": "ジョナサン 渋谷駅新南口店",
     "areaSlug": "shibuya",
@@ -138,7 +118,8 @@
     "confidence": "medium",
     "lastChecked": "2026-08-01",
     "sources": [
-      "https://oasis.mogya.com/spot/skylark_020389"
+      "https://oasis.mogya.com/spot/skylark_020389",
+      "https://www.watch.impress.co.jp/docs/news/1387993.html"
     ]
   },
   {

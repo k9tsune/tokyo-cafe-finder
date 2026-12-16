@@ -5,7 +5,7 @@
     "areaSlug": "shibuya",
     "ward": "Shibuya",
     "nearestStation": "Shibuya Station",
-    "walkMinutes": 3,
+    "walkMinutes": 5,
     "address": "1-21-3 Jinnan, Shibuya MODI, Shibuya-ku, Tokyo 150-0041",
     "hasWifi": true,
     "wifiType": "free",
@@ -20,7 +20,10 @@
     "sources": [
       "https://everyday-starbucks.com/2023/01/02/power-supply-tokyo/",
       "https://r.gnavi.co.jp/dnnr8x6c0000/",
-      "https://store.starbucks.co.jp/detail-1341/"
+      "https://store.starbucks.co.jp/detail-1341/",
+      "https://everyday-starbucks.com/2022/11/18/shibuya-modi/",
+      "https://number333.org/2016/01/05/shibuya-wifi-cafe-starbucks-modi/",
+      "https://haveagood.holiday/plans/585834"
     ]
   },
   {
@@ -198,7 +201,7 @@
     "areaSlug": "shinagawa",
     "ward": "Shinagawa",
     "nearestStation": "Osaki Station",
-    "walkMinutes": 1,
+    "walkMinutes": 2,
     "address": "1-11-1 Osaki, Gate City Plaza 1F, Shinagawa-ku, Tokyo 141-0032",
     "hasWifi": true,
     "wifiType": "free",
@@ -213,7 +216,9 @@
     "sources": [
       "https://everyday-starbucks.com/2023/01/02/power-supply-tokyo/",
       "https://r.gnavi.co.jp/hhx8ndaa0000/",
-      "https://store.starbucks.co.jp/detail-32/"
+      "https://store.starbucks.co.jp/detail-32/",
+      "https://goworkship.com/magazine/osaki-cafe-dengen-wifi/",
+      "https://maiuma.com/osaki-starbucks-dengen/"
     ]
   },
   {
@@ -246,7 +251,7 @@
     "areaSlug": "chuo",
     "ward": "Chuo",
     "nearestStation": "Ginza Station",
-    "walkMinutes": null,
+    "walkMinutes": 4,
     "address": "3-7-6 Ginza, CIRCLES Ginza, Chuo-ku, Tokyo 104-0061",
     "hasWifi": true,
     "wifiType": "free",
@@ -261,7 +266,8 @@
     "sources": [
       "https://travel.watch.impress.co.jp/docs/news/1268423.html",
       "https://www.starbucks.co.jp/press_release/pr2020-3547.php",
-      "https://store.starbucks.co.jp/detail-1879/"
+      "https://store.starbucks.co.jp/detail-1879/",
+      "https://tabelog.com/matome/21109/"
     ]
   },
   {
@@ -292,20 +298,22 @@
     "nameJa": "スターバックス コーヒー 東京スカイツリータウン・ソラマチ東6階店",
     "areaSlug": "sumida",
     "ward": "Sumida",
-    "nearestStation": "Oshiage (Skytree) Station",
-    "walkMinutes": 3,
+    "nearestStation": "Oshiage",
+    "walkMinutes": 5,
     "address": "1-1-2 Oshiage, Tokyo Skytree Town East 6F, Sumida-ku, Tokyo 131-0045",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": null,
-    "powerDensity": "none",
+    "hasPower": true,
+    "powerDensity": "counter",
     "laptopFriendly": true,
-    "businessHours": "10:00-23:00 daily",
+    "businessHours": "10:00-23:00 (LO 22:30)",
     "priceBand": "¥¥",
-    "description": "A Starbucks in the Skytree Town mall with free Wi-Fi; power outlets are not confirmed here, so bring a charged laptop.",
-    "confidence": "medium",
+    "description": "A Solamachi-mall Starbucks with free Wi-Fi and outlets confined mainly to the counter seats, some facing the Skytree, so grab a powered spot early on busy days.",
+    "confidence": "high",
     "lastChecked": "2026-08-01",
     "sources": [
+      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/",
+      "https://dwifi.mapion.co.jp/b/d_wifi/info/BA832391",
       "https://r.gnavi.co.jp/m97mbcgz0000/",
       "https://store.starbucks.co.jp/detail-1038/"
     ]
@@ -353,7 +361,8 @@
     "lastChecked": "2026-08-01",
     "sources": [
       "https://r.gnavi.co.jp/dxunwas30000/",
-      "https://store.starbucks.co.jp/detail-474/"
+      "https://store.starbucks.co.jp/detail-474/",
+      "https://search-maps.com/charge_wifi/wifi_near_station/%E5%BE%8C%E6%A5%BD%E5%9C%92/"
     ]
   },
   {
@@ -457,15 +466,18 @@
     "address": "1-1-1 Akabane, Beans Akabane, Kita-ku, Tokyo 115-0045",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": null,
-    "powerDensity": "none",
+    "hasPower": true,
+    "powerDensity": "some",
     "laptopFriendly": true,
     "businessHours": "Weekdays 7:00-22:30, weekends and holidays 8:00-22:30",
     "priceBand": "¥¥",
-    "description": "A Starbucks in the Beans Akabane station building with free Wi-Fi; power outlets are not confirmed here, so bring a charged laptop.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "description": "A station-building Starbucks inside the Beans Akabane complex with public Wi-Fi and outlet-equipped seating, though it gets crowded at peak commuter times.",
+    "confidence": "high",
+    "lastChecked": "2026-11-01",
     "sources": [
+      "https://dwifi.mapion.co.jp/b/d_wifi/info/BA807151",
+      "https://xn--hckh0ks74xei0b.jp/",
+      "https://selectra.jp/telecom/portable-wifi/starbucks-wifi",
       "https://r.gnavi.co.jp/c86e81yk0000/",
       "https://store.starbucks.co.jp/detail-118/"
     ]
@@ -582,28 +594,6 @@
     "sources": [
       "https://r.gnavi.co.jp/fx5khg140000/",
       "https://store.starbucks.co.jp/detail-1688/"
-    ]
-  },
-  {
-    "name": "Starbucks Tobu Narimasu Station",
-    "nameJa": "スターバックス コーヒー 東武成増駅店",
-    "areaSlug": "itabashi",
-    "ward": "Itabashi",
-    "nearestStation": "Narimasu Station",
-    "walkMinutes": 1,
-    "address": "2-13-1 Narimasu, EQUiA Narimasu 2F, Itabashi-ku, Tokyo 175-0094",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": null,
-    "powerDensity": "none",
-    "laptopFriendly": true,
-    "businessHours": "7:00-22:30 daily",
-    "priceBand": "¥¥",
-    "description": "A Starbucks at the Narimasu station building with free Wi-Fi; power outlets are not confirmed here, so bring a charged laptop.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://r.gnavi.co.jp/cxz2xaza0000/"
     ]
   }
 ]

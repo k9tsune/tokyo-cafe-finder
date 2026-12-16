@@ -1,29 +1,5 @@
 [
   {
-    "name": "Starbucks Coffee Beans Akabane",
-    "nameJa": "スターバックス コーヒー ビーンズ赤羽店",
-    "areaSlug": "kita",
-    "ward": "Kita",
-    "nearestStation": "Akabane",
-    "walkMinutes": 1,
-    "address": "1-1-1 Akabane, Beans Akabane, Kita-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "",
-    "priceBand": "¥¥",
-    "description": "A station-building Starbucks inside the Beans Akabane complex with public Wi-Fi and outlet-equipped seating, though it gets crowded at peak commuter times.",
-    "confidence": "high",
-    "lastChecked": "2026-11-01",
-    "sources": [
-      "https://dwifi.mapion.co.jp/b/d_wifi/info/BA807151",
-      "https://xn--hckh0ks74xei0b.jp/",
-      "https://selectra.jp/telecom/portable-wifi/starbucks-wifi"
-    ]
-  },
-  {
     "name": "Doutor Coffee Shop Beans Akabane",
     "nameJa": "ドトールコーヒーショップ ビーンズ赤羽店",
     "areaSlug": "kita",
@@ -39,11 +15,12 @@
     "businessHours": "",
     "priceBand": "¥",
     "description": "A cheap Doutor in the Beans Akabane station building offering Wi-Fi and some outlet seats, popular with commuters for short work sessions.",
-    "confidence": "medium",
+    "confidence": "high",
     "lastChecked": "2026-11-01",
     "sources": [
       "https://dwifi.mapion.co.jp/b/d_wifi/info/BA842792",
-      "https://selectra.jp/telecom/portable-wifi/doutor-wifi"
+      "https://selectra.jp/telecom/portable-wifi/doutor-wifi",
+      "https://search-maps.com/charge_wifi/stores/16eea7189a9/"
     ]
   },
   {

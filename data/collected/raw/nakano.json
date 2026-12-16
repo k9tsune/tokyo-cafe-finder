@@ -6,13 +6,13 @@
     "ward": "Nakano",
     "nearestStation": "Nakano",
     "walkMinutes": 5,
-    "address": "Book First Nakano 2F, Nakano-ku, Tokyo",
+    "address": "4-3-1 Nakano, Book First Nakano 2F, Nakano-ku, Tokyo (north exit)",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "many",
     "laptopFriendly": true,
-    "businessHours": "10:00-21:00",
+    "businessHours": "10:00-21:00 (last order 20:30)",
     "priceBand": "¥¥",
     "description": "A spacious 100-seat cafe inside the Book First bookstore with outlets at nearly every seat, widely cited as one of Nakano's best spots for laptop work.",
     "confidence": "high",
@@ -20,7 +20,8 @@
     "sources": [
       "https://office.yield-marketing.co.jp/coworking/recommended-nakano-workcafe/",
       "https://aumo.jp/articles/20522",
-      "https://tabi-zemi.com/tokyo_cafe/"
+      "https://tabi-zemi.com/tokyo_cafe/",
+      "https://r.gnavi.co.jp/7eu78uw60000/"
     ]
   },
   {
@@ -208,19 +209,20 @@
     "ward": "Nakano",
     "nearestStation": "Nakano",
     "walkMinutes": 5,
-    "address": "Nakano Sun Quall Bldg 1F, Nakano-ku, Tokyo",
+    "address": "4-3-1 Nakano, Nakano Sunquore 1F, Nakano-ku, Tokyo (north exit)",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "10:00-19:30",
+    "businessHours": "10:00-19:30 (closed Saturdays)",
     "priceBand": "¥¥",
     "description": "A quiet 31-seat cafe in the Nakano Sun Quall building with free Wi-Fi and outlets available at some seats.",
-    "confidence": "medium",
+    "confidence": "high",
     "lastChecked": "2026-08-01",
     "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-nakano-workcafe/"
+      "https://office.yield-marketing.co.jp/coworking/recommended-nakano-workcafe/",
+      "https://goworkship.com/magazine/nakano-cafe-dengen-wifi/"
     ]
   },
   {

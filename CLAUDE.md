@@ -37,6 +37,9 @@ default.
      - `hasWifi` / `hasPower`: `true` when a source confirms it, `false` only when a source says there is none, and `null` when no source says either way or sources disagree.
      - `null` shows on the site as "not confirmed". Never store `false` just because a source is silent: "not listed" or "not documented" means `null`.
      - `walkMinutes`: `null` when no source gives it. The site then shows no walk time instead of "0 min".
+   - **One listing per shop.** Before adding a cafe, search the raw files for its Japanese name and street address.
+     - The same shop must not get a second record under another spelling (Caffe/Cafe, Shin-Minamiguchi/Shinnan-guchi, Coffee Kizoku/Coffee Aristocrat). Add the new source to the existing record instead.
+     - After `build-seed`, `node scripts/check-duplicates.mjs` must print OK. How to combine a duplicate is in `docs/automation.md`.
    - Prefer official pages and recent, corroborating sources.
    - **Japanese description (for the /ja site).** For each cafe, also write an
      ORIGINAL 1–2 sentence Japanese description from Japanese-language research

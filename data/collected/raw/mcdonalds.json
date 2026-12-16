@@ -213,20 +213,21 @@
     "ward": "Shinjuku",
     "nearestStation": "Higashi-Shinjuku Station",
     "walkMinutes": 1,
-    "address": "Shinjuku, Shinjuku-ku, Tokyo",
+    "address": "Shinjuku-ku, Tokyo (Higashi-Shinjuku Station A3 exit)",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "counter",
+    "hasPower": null,
+    "powerDensity": "none",
     "laptopFriendly": true,
-    "businessHours": "Hours vary; check official site",
+    "businessHours": "24 hours (closed Sun-Mon 22:00-6:00 for cleaning)",
     "priceBand": "¥",
-    "description": "By Higashi-Shinjuku Station, this branch has free Wi-Fi and power outlets at some seats for work.",
+    "description": "A McDonald's right by Higashi-Shinjuku Station with free Wi-Fi and 87 seats over two floors. It is open 24 hours apart from a late-night cleaning break, so check the hours before a late visit. Sources disagree about power outlets, so bring a charged laptop.",
     "confidence": "medium",
     "lastChecked": "2026-08-01",
     "sources": [
       "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/",
-      "https://www.mcdonalds.co.jp/shop/mcdwifi/"
+      "https://www.mcdonalds.co.jp/shop/mcdwifi/",
+      "https://www.mapple.net/original/466918/"
     ]
   },
   {

@@ -22,28 +22,6 @@
     ]
   },
   {
-    "name": "Starbucks Coffee CIRCLES Ginza",
-    "nameJa": "スターバックスコーヒー 銀座サークルズ店",
-    "areaSlug": "chuo",
-    "ward": "Chuo",
-    "nearestStation": "Ginza Station",
-    "walkMinutes": 4,
-    "address": "Ginza 3-7-6 CIRCLES Bldg, Chuo-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "Daily 7:00-22:30",
-    "priceBand": "¥¥",
-    "description": "This Ginza Starbucks offers free Wi-Fi plus free private booths and a separate paid Think Lab focus-work area, making it flexible for remote work.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://tabelog.com/matome/21109/"
-    ]
-  },
-  {
     "name": "Starbucks Coffee Ginza Five",
     "nameJa": "スターバックスコーヒー 銀座ファイブ店",
     "areaSlug": "chuo",
@@ -129,29 +107,6 @@
     "lastChecked": "2026-08-01",
     "sources": [
       "https://tabelog.com/matome/21109/"
-    ]
-  },
-  {
-    "name": "Excelsior Cafe Nihonbashi 1-chome",
-    "nameJa": "エクセルシオールカフェ 日本橋一丁目店",
-    "areaSlug": "chuo",
-    "ward": "Chuo",
-    "nearestStation": "Nihonbashi Station",
-    "walkMinutes": 2,
-    "address": "Nihonbashi 1-2-6 Kuroeya Kokubu Bldg 1F, Chuo-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "Weekdays 7:00-22:00, Sat/Sun/Hol 8:00-21:00",
-    "priceBand": "¥",
-    "description": "A large 84-seat Excelsior a couple of minutes from Nihonbashi Station with free Wi-Fi and outlets at counter and table seats, opening early for morning work.",
-    "confidence": "high",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-nihonbashi-workcafe/",
-      "https://shop.doutor.co.jp/doutor/spot/detail?code=5000115"
     ]
   },
   {

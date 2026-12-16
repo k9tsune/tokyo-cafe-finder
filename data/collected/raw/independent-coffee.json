@@ -287,29 +287,6 @@
     ]
   },
   {
-    "name": "en",
-    "nameJa": "鷰 en",
-    "areaSlug": "taito",
-    "ward": "Taito",
-    "nearestStation": "Kuramae",
-    "walkMinutes": 3,
-    "address": "Kuramae, Taito-ku, Tokyo",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "Morning to evening (hours vary)",
-    "priceBand": "¥¥",
-    "description": "A riverside coffee stand with free Wi-Fi and power outlets at the big second-floor table, good for laptop work.",
-    "confidence": "high",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://tagata.me/kuramae-wifi-dengen/",
-      "https://www.kamometomachi.com/en-cafe"
-    ]
-  },
-  {
     "name": "Splendor Coffee",
     "nameJa": "スプレンダーコーヒー",
     "areaSlug": "taito",
@@ -435,28 +412,6 @@
     "businessHours": "12:00-23:00 (closed Tuesdays)",
     "priceBand": "¥¥",
     "description": "A small cultural cafe with free Wi-Fi and power outlets at all seats, open late for evening work.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://goworkship.com/magazine/kitasenju-cafe-wifi-dengen/"
-    ]
-  },
-  {
-    "name": "SD Coffee",
-    "nameJa": "エスディコーヒー 北千住",
-    "areaSlug": "adachi",
-    "ward": "Adachi",
-    "nearestStation": "Kita-senju",
-    "walkMinutes": 3,
-    "address": "4-19-11 Senju, Surpass Building 1F, Adachi-ku, Tokyo (west exit)",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "some",
-    "laptopFriendly": true,
-    "businessHours": "11:30-18:00 (closed Tuesdays)",
-    "priceBand": "¥¥",
-    "description": "A design-focused coffee shop with free Wi-Fi and power outlets, calm for daytime laptop work.",
     "confidence": "medium",
     "lastChecked": "2026-08-01",
     "sources": [
