@@ -371,7 +371,7 @@
     "address": "1-6-1 Abenosuji, Abeno-ku, Osaka, Abeno Q's Mall B1F",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": false,
+    "hasPower": null,
     "powerDensity": "none",
     "laptopFriendly": false,
     "businessHours": "10:00-21:00",

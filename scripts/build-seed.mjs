@@ -342,13 +342,15 @@ async function main() {
       stationSlugs,
       ...(primaryCoords ? { lat: primaryCoords.lat, lng: primaryCoords.lng } : {}),
       nearestStation: stationName || r.nearestStation,
-      walkMinutes: typeof r.walkMinutes === "number" ? r.walkMinutes : 0,
+      // null = unknown: the page then shows no walk time, and lists it after cafes with a known one.
+      walkMinutes: typeof r.walkMinutes === "number" ? r.walkMinutes : null,
       businessHours: r.businessHours || undefined,
       chainName: r.chainName || undefined,
       priceBand: r.priceBand || undefined,
-      hasWifi: !!r.hasWifi,
+      // true or false only when a source says so; null = not confirmed (shown as "not confirmed").
+      hasWifi: typeof r.hasWifi === "boolean" ? r.hasWifi : null,
       wifiType: r.wifiType || (r.hasWifi ? "free" : "none"),
-      hasPower: !!r.hasPower,
+      hasPower: typeof r.hasPower === "boolean" ? r.hasPower : null,
       powerDensity: r.powerDensity || "none",
       laptopFriendly: !!r.laptopFriendly,
       open24h: isOpen24h(r),

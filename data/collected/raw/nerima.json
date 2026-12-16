@@ -146,7 +146,7 @@
     "address": "5-1-1 Hikarigaoka, Hikarigaoka IMA, Nerima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": false,
+    "hasPower": null,
     "powerDensity": "none",
     "laptopFriendly": true,
     "businessHours": "",

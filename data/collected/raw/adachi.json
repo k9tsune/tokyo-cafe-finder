@@ -190,7 +190,7 @@
     "address": "4-8-1 Yanaka, LalaTerrace Kita-Ayase 2F, Adachi-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": false,
+    "hasPower": null,
     "powerDensity": "none",
     "laptopFriendly": true,
     "businessHours": "",

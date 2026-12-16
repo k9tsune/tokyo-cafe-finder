@@ -30,7 +30,8 @@ export default function CafeCard({ v, locale = "en", cover }: { v: Venue; locale
           {v.laptopFriendly && <span className="badge alt">{c.laptopFriendly}</span>}
         </div>
         <p className="meta">
-          {station} · {locale === "ja" ? c.walk(v.walkMinutes) : `${v.walkMinutes} min walk`}
+          {station}
+          {v.walkMinutes != null ? ` · ${locale === "ja" ? c.walk(v.walkMinutes) : `${v.walkMinutes} min walk`}` : ""}
           {v.priceBand ? ` · ${v.priceBand}` : ""}
           {locale === "en" && v.typicalBusyness ? ` · usually ${v.typicalBusyness}` : ""}
         </p>

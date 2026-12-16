@@ -559,7 +559,7 @@
     "address": "1-7-1 Nishi-Gotanda, Shinagawa-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": false,
+    "hasPower": null,
     "powerDensity": "none",
     "laptopFriendly": false,
     "businessHours": "Weekdays 7:00-23:00, Sat/Sun 8:00-21:30",

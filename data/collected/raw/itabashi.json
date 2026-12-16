@@ -54,7 +54,7 @@
     "address": "2-13-1 Narimasu, EQUiA Narimasu 2F, Itabashi-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": false,
+    "hasPower": null,
     "powerDensity": "none",
     "laptopFriendly": true,
     "businessHours": "7:00-22:30",

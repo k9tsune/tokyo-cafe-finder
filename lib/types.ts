@@ -18,16 +18,19 @@ export interface Venue {
   lat?: number;          // optional: station-level approx; map uses text query
   lng?: number;
   nearestStation: string;
-  walkMinutes: number;
+  /** Minutes on foot from nearestStation. null = no source gives it (shown as no walk time). */
+  walkMinutes: number | null;
   businessHours?: string;
   chainName?: string;
   priceBand?: "¥" | "¥¥" | "¥¥¥";
   googlePlaceId?: string; // the ONLY Google-derived field we store long-term
 
   // Utility layer — the stuff people actually search for.
-  hasWifi: boolean;
+  /** true = a source confirms it, false = a source says there is none, null = not confirmed. */
+  hasWifi: boolean | null;
   wifiType: WifiType;
-  hasPower: boolean;
+  /** true = a source confirms it, false = a source says there are none, null = not confirmed. */
+  hasPower: boolean | null;
   powerDensity: PowerDensity;
   laptopFriendly: boolean;
   open24h?: boolean;    // open 24 hours (from data)
