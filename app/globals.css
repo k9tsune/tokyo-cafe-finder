@@ -35,9 +35,14 @@
   --shadow: 0 2px 6px rgba(23, 23, 28, .06), 0 8px 24px rgba(23, 23, 28, .05);
   --shadow-lg: 0 6px 16px rgba(23, 23, 28, .10), 0 18px 48px rgba(23, 23, 28, .10);
 
-  --radius: 14px;
-  --radius-sm: 10px;
+  --radius: 6px;
+  --radius-sm: 4px;
   --radius-pill: 999px;
+  --radius-tag: 2px;
+  /* Train-ticket controls: size of the cut corners (see the end of this file). */
+  --cut: 7px;
+  /* Fill for unselected buttons and tabs (they have no outline, see the end of this file). */
+  --tab-bg: color-mix(in srgb, var(--fg) 12%, var(--surface));
   --maxw: 920px;
 
   /* Rubik for the UI (clean, readable, gently rounded); Baloo 2 for the wordmark. */
@@ -352,7 +357,7 @@ img, iframe { max-width: 100%; }
   padding: 6px;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: var(--radius);
   box-shadow: 0 10px 28px rgba(0, 0, 0, .16);
   z-index: 60;
 }
@@ -613,7 +618,7 @@ h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 .2em; font-weight: 700; }
   padding: 11px 12px;
   background: none;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
   font-size: .96rem;
   color: var(--fg);
@@ -1168,7 +1173,7 @@ h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 .2em; font-weight: 700; }
    theme's --fg, which is light in dark mode and would be unreadable here).
    !important so it wins over MapLibre's own styles and theme inheritance. */
 .maplibregl-popup-content {
-  border-radius: 10px; padding: 11px 13px; font-family: var(--font);
+  border-radius: var(--radius); padding: 11px 13px; font-family: var(--font);
   box-shadow: var(--shadow); font-size: .9rem;
   background: #ffffff !important;
 }
@@ -1255,3 +1260,40 @@ h3 { font-size: 1.1rem; line-height: 1.3; margin: 0 0 .2em; font-weight: 700; }
 .friendly-test .card-grid > a:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(23, 23, 28, .18); }
 .friendly-test .cover-text { padding: 14px 18px 16px; }
 .friendly-test h2 { font-size: 1.55rem; letter-spacing: -.01em; }
+
+/* ==========================================================================
+   Train-ticket controls (chosen 2026-12-06). Buttons, chips and menu tabs
+   have cut corners, like a Japanese train ticket (kippu).
+   - The cut is a clip-path, which would also cut off a border or an outside
+     focus ring. So these controls use a fill instead of an outline, and the
+     keyboard focus ring is drawn inside them.
+   - Cards and panels use small corners (--radius 6px) and tags 2px, so the
+     whole site has one corner style.
+   ========================================================================== */
+.need-chip, .chip, .searchbar button[type="submit"], .near-me button, .dir-link,
+.directions-btn, .map-nearme, .theme-toggle, .site-header nav a,
+.site-header .nav-city > summary {
+  border-radius: 0;
+  box-shadow: none;
+  clip-path: polygon(var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut),
+    100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, var(--cut) 100%,
+    0 calc(100% - var(--cut)), 0 var(--cut));
+  /* The cut would leave a broken outline at the corners, so never show one. */
+  border-color: transparent !important;
+}
+.dir-link, .site-header nav a, .site-header .nav-city > summary { --cut: 6px; }
+/* Unselected controls get a soft fill. Selected chips and main buttons keep
+   their coral fill from the rules above. */
+.need-chip, .chip, .near-me button, .theme-toggle, .dir-link.ghost,
+.site-header nav a, .site-header .nav-city > summary {
+  background: var(--tab-bg);
+}
+.need-chip:not(.on):hover, .chip:not(.on):hover { background: var(--accent-soft); }
+:is(.need-chip, .chip, .searchbar button[type="submit"], .near-me button, .dir-link,
+.directions-btn, .map-nearme, .theme-toggle, .site-header nav a,
+.site-header .nav-city > summary):focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: -5px;
+}
+.searchbar input { border-radius: 2px; }
+.badge, .suggestions .tag, .match, .seg { border-radius: var(--radius-tag); }
