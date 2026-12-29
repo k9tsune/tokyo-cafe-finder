@@ -1,7 +1,6 @@
 {
   "_note": "Hand-curated, source-cited access directions + menu for a small set of cafes. Every fact traces to a real source (see access.sources / menu.sourceUrl). Do NOT add entries without sources. Rendered by lib/cafe-details.ts on the EN and JA cafe pages; cafes without an entry simply show the default access line. A `{ \"closed\": true }` entry drops a permanently-closed venue from the whole site (db.ts).",
   "metoa-cafe-and-kitchen": { "closed": true },
-  "reboot-cafe-ogikubo": { "closed": true },
   "the-city-bakery-ginza": { "closed": true },
   "good-sound-coffee": { "closed": true },
   "sekai-cafe-asakusa": { "closed": true },

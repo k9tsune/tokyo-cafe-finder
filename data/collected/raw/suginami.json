@@ -1,7 +1,7 @@
 [
   {
     "name": "Reboot Cafe Ogikubo",
-    "nameJa": "Reboot Cafe 荻窪",
+    "nameJa": "REBOOT CAFE 荻窪",
     "areaSlug": "suginami",
     "ward": "Suginami",
     "nearestStation": "Ogikubo",
@@ -12,14 +12,16 @@
     "hasPower": true,
     "powerDensity": "many",
     "laptopFriendly": true,
-    "businessHours": "Mon-Fri 13:00-24:00; Sat/Sun/Hol 10:00-24:00",
+    "businessHours": "Mon-Fri 13:00-24:00, Sat/Sun/holidays 10:00-24:00 (hours vary by source)",
     "priceBand": "¥¥",
-    "description": "A purpose-built focus-work cafe near Ogikubo's south exit where every one of its roughly 21 spacious desk seats has its own power outlet and free Wi-Fi.",
-    "confidence": "high",
+    "description": "A cafe made for focused work, one minute from Ogikubo Station's south exit. Each of its roughly 21 roomy desk seats has its own power outlet, and Wi-Fi is free.",
+    "confidence": "medium",
     "lastChecked": "2026-08-01",
     "sources": [
       "https://office.yield-marketing.co.jp/coworking/recommended-ogikubo-workcafe/",
-      "https://tabelog.com/en/tokyo/A1319/A131906/13291649/"
+      "https://tabelog.com/en/tokyo/A1319/A131906/13291649/",
+      "https://www.tasru-media.com/cafe_space/1004/",
+      "https://officepass.nikkei.com/user/office-detail.php?product_id=1765"
     ]
   },
   {

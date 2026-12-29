@@ -1,5 +1,5 @@
 {
-  "_about": "Cafe listings merged into another listing because they were the same shop listed twice. Key = removed page slug, value = the slug it now redirects to (English and Japanese pages, permanent). next.config.js reads this file; scripts/seo-check.mjs then accepts the removed pages. Added 2026-12-16.",
+  "_about": "Cafe listings merged into another listing because they were the same shop listed twice. Key = removed page slug, value = the slug it now redirects to (English and Japanese pages, permanent). next.config.js reads this file; scripts/seo-check.mjs then accepts the removed pages. First entries 2026-12-16.",
   "redirects": {
     "excelsior-cafe-kanda-kita-guchi": "excelsior-caffe-kanda-kitaguchi",
     "excelsior-cafe-nihonbashi-1-chome": "excelsior-caffe-nihonbashi-1-chome",
@@ -26,6 +26,7 @@
     "starbucks-korakuen-laqua": "starbucks-tokyo-dome-city-laqua",
     "toki-cafe": "toki-cafe-kagurazaka",
     "grain-coffee-roaster-kamata": "grain-coffee-roaster-kanhachi-kamata",
-    "starbucks-tobu-narimasu-station": "starbucks-coffee-equia-narimasu"
+    "starbucks-tobu-narimasu-station": "starbucks-coffee-equia-narimasu",
+    "reboot-cafe-ogikubo-2": "reboot-cafe-ogikubo"
   }
 }

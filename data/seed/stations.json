@@ -712,14 +712,6 @@
     "lng": 139.730644
   },
   {
-    "slug": "ogikubo-south-exit-station",
-    "name": "Ogikubo (South Exit) Station",
-    "lineNames": [],
-    "areaSlug": "suginami",
-    "lat": 35.704523,
-    "lng": 139.620109
-  },
-  {
     "slug": "hirai-station",
     "name": "Hirai Station",
     "lineNames": [],

@@ -24,8 +24,10 @@ const pairId = (a, b) => [a, b].sort().join(" ~ ");
 const allowedCafes = new Set((notDuplicates.pairs || []).map((p) => pairId(p.a, p.b)));
 const allowedStations = new Set((notDuplicates.stationPairs || []).map((p) => pairId(p.a, p.b)));
 
-// Closed cafes are hidden from the site, so they can't be shown twice.
-const live = venues.filter((v) => !(details[v.slug] && details[v.slug].closed));
+// Closed cafes are hidden from the site, but they are still compared: a copy of a
+// closed cafe that is still shown must be reported (Reboot Cafe Ogikubo, 2026).
+const isClosed = (v) => !!(details[v.slug] && details[v.slug].closed);
+const live = venues.filter((v) => !isClosed(v));
 
 // ---- Cafes ----
 // The name keys ignore spelling details: case, accents, spaces, punctuation, and
@@ -54,13 +56,14 @@ const checks = [
 const pairs = new Map();
 for (const [why, keyOf] of checks) {
   const groups = new Map();
-  for (const v of live) {
+  for (const v of venues) {
     const k = keyOf(v);
     if (k) groups.set(k, [...(groups.get(k) || []), v]);
   }
   for (const list of groups.values()) {
     for (let i = 0; i < list.length; i++) {
       for (let j = i + 1; j < list.length; j++) {
+        if (isClosed(list[i]) && isClosed(list[j])) continue; // both hidden: nothing is shown twice
         const id = pairId(list[i].slug, list[j].slug);
         if (allowedCafes.has(id)) continue;
         if (!pairs.has(id)) pairs.set(id, { a: list[i], b: list[j], why: new Set() });
@@ -101,9 +104,10 @@ if (!pairs.size && !stationProblems.length) {
     console.log(`Found ${pairs.size} possible duplicate cafe listing(s):\n`);
     for (const { a, b, why } of pairs.values()) {
       console.log(`- ${[...why].join(", ")}`);
-      for (const v of [a, b]) console.log(`    ${v.slug} | ${v.name} | ${v.nameJa || ""} | ${v.nearestStation} | ${v.address}`);
+      for (const v of [a, b]) console.log(`    ${v.slug}${isClosed(v) ? " (marked closed)" : ""} | ${v.name} | ${v.nameJa || ""} | ${v.nearestStation} | ${v.address}`);
     }
     console.log("\nSame shop? Combine the two raw records into one and add the removed slug to data/merged-cafes.json (see docs/automation.md).");
+    console.log("One copy marked closed? The other copy is still shown. If the cafe has closed, mark that copy closed too; if it is open, combine them and remove the closed mark.");
     console.log("Really two shops (for example two floors of one mall)? Add the pair to data/not-duplicates.json.\n");
   }
   if (stationProblems.length) {
