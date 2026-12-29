@@ -85,7 +85,6 @@ export const STATION_JA: Record<string, string> = {
   "Toranomon Station": "虎ノ門駅",
   "Yotsuya Station": "四ツ谷駅",
   "Iidabashi Station": "飯田橋駅",
-  "Ogikubo (South Exit) Station": "荻窪駅（南口）",
   "Hirai Station": "平井駅",
   "Koiwa Station": "小岩駅",
   "Nishi-Kasai Station": "西葛西駅",

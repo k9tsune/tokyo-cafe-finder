@@ -65,6 +65,9 @@ default.
    - **Permanently-closed venues.** If research shows a cafe has closed, do NOT hand-edit
      it out of the 500KB seed — add `"<slug>": { "closed": true }` to
      `data/cafe-details.json`; `lib/db.ts` then drops it from every listing, page and count.
+     - Mark it closed only when a source says the shop has closed (閉店 / 閉業), and put that source in the PR.
+     - On Tabelog, リニューアル (renewed) and 移転 (moved) are not closures. Reboot Cafe Ogikubo was hidden from August to December 2026 because of this.
+     - `node scripts/check-duplicates.mjs` reports a copy of a closed cafe that is still shown.
 2. **Rebuild.** Run `node scripts/build-seed.mjs` to regenerate `data/seed/*.json`
    from the raw files, stamping `lastChecked` with today's date.
 3. **Gate (auto-approval).** `decide(existing, proposed)` in `enrich.mjs`:

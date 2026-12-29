@@ -387,30 +387,6 @@
     ]
   },
   {
-    "name": "Reboot Cafe Ogikubo",
-    "nameJa": "REBOOT CAFE 荻窪",
-    "areaSlug": "suginami",
-    "ward": "Suginami",
-    "nearestStation": "Ogikubo (South Exit)",
-    "walkMinutes": 1,
-    "address": "5-30-12 Ogikubo, Suginami-ku, Tokyo (Gloria Bldg Ogikubo B1F)",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "many",
-    "laptopFriendly": true,
-    "businessHours": "Mon-Fri 13:00-24:00, Sat/Sun/holidays 10:00-24:00 (hours vary by source)",
-    "priceBand": "¥¥",
-    "description": "A work-focused cafe one minute from Ogikubo station made for concentrating, with a power outlet at every seat and free Wi-Fi.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
-    "sources": [
-      "https://tabelog.com/en/tokyo/A1319/A131906/13291649/",
-      "https://www.tasru-media.com/cafe_space/1004/",
-      "https://officepass.nikkei.com/user/office-detail.php?product_id=1765"
-    ]
-  },
-  {
     "name": "SHARE LOUNGE Ginza Tsutaya Books (GINZA SIX)",
     "nameJa": "シェアラウンジ 銀座 蔦屋書店",
     "areaSlug": "chuo",

@@ -3869,34 +3869,6 @@
   },
   {
     "id": "w-0139",
-    "slug": "reboot-cafe-ogikubo",
-    "name": "Reboot Cafe Ogikubo",
-    "nameJa": "REBOOT CAFE 荻窪",
-    "address": "5-30-12 Ogikubo, Suginami-ku, Tokyo (Gloria Bldg Ogikubo B1F)",
-    "areaSlug": "suginami",
-    "stationSlugs": [
-      "ogikubo-south-exit-station"
-    ],
-    "lat": 35.704523,
-    "lng": 139.620109,
-    "nearestStation": "Ogikubo (South Exit) Station",
-    "walkMinutes": 1,
-    "businessHours": "Mon-Fri 13:00-24:00, Sat/Sun/holidays 10:00-24:00 (hours vary by source)",
-    "priceBand": "¥¥",
-    "hasWifi": true,
-    "wifiType": "free",
-    "hasPower": true,
-    "powerDensity": "many",
-    "laptopFriendly": true,
-    "open24h": false,
-    "openLate": true,
-    "description": "A work-focused cafe one minute from Ogikubo station made for concentrating, with a power outlet at every seat and free Wi-Fi.",
-    "lastChecked": "2026-08-01",
-    "confidence": "medium",
-    "sourceUrl": "https://tabelog.com/en/tokyo/A1319/A131906/13291649/"
-  },
-  {
-    "id": "w-0140",
     "slug": "share-lounge-ginza-tsutaya-books-ginza-six",
     "name": "SHARE LOUNGE Ginza Tsutaya Books (GINZA SIX)",
     "nameJa": "シェアラウンジ 銀座 蔦屋書店",
@@ -3924,7 +3896,7 @@
     "sourceUrl": "https://www.sharelounge.jp/store/2033"
   },
   {
-    "id": "w-0141",
+    "id": "w-0140",
     "slug": "tullys-coffee-shapo-loco-hirai",
     "name": "Tully's Coffee Shapo Loco Hirai",
     "nameJa": "タリーズコーヒー シャポーロコ平井店",
@@ -3953,7 +3925,7 @@
     "instagram": "https://www.instagram.com/tullyscoffeejapan/"
   },
   {
-    "id": "w-0142",
+    "id": "w-0141",
     "slug": "doutor-coffee-koiwa-south-exit",
     "name": "Doutor Coffee Koiwa South Exit",
     "nameJa": "ドトールコーヒーショップ 小岩駅南口店",
@@ -3982,7 +3954,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0143",
+    "id": "w-0142",
     "slug": "doutor-coffee-shapo-koiwa",
     "name": "Doutor Coffee Shapo Koiwa",
     "nameJa": "ドトールコーヒーショップ シャポー小岩店",
@@ -4011,7 +3983,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0144",
+    "id": "w-0143",
     "slug": "komeda-coffee-kasai-south-exit",
     "name": "Komeda Coffee Kasai South Exit",
     "nameJa": "コメダ珈琲店 葛西南口店",
@@ -4040,7 +4012,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0145",
+    "id": "w-0144",
     "slug": "kohikan-ario-kasai",
     "name": "Kohikan Ario Kasai",
     "nameJa": "珈琲館 アリオ葛西店",
@@ -4068,7 +4040,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0146",
+    "id": "w-0145",
     "slug": "doutor-coffee-nishi-kasai-south-exit",
     "name": "Doutor Coffee Nishi-Kasai South Exit",
     "nameJa": "ドトールコーヒーショップ 西葛西南口店",
@@ -4096,7 +4068,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0147",
+    "id": "w-0146",
     "slug": "doutor-coffee-mizue",
     "name": "Doutor Coffee Mizue",
     "nameJa": "ドトールコーヒーショップ 瑞江店",
@@ -4124,7 +4096,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0148",
+    "id": "w-0147",
     "slug": "the-city-bakery-ginza",
     "name": "THE CITY BAKERY Ginza",
     "nameJa": "ザ・シティ ベーカリー 銀座",
@@ -4155,7 +4127,7 @@
     "instagram": "https://www.instagram.com/citybakery_ginza/"
   },
   {
-    "id": "w-0149",
+    "id": "w-0148",
     "slug": "the-city-bakery-atre-shinagawa",
     "name": "THE CITY BAKERY Atre Shinagawa",
     "nameJa": "ザ・シティ ベーカリー アトレ品川",
@@ -4184,7 +4156,7 @@
     "instagram": "https://www.instagram.com/citybakery_shinagawa/"
   },
   {
-    "id": "w-0150",
+    "id": "w-0149",
     "slug": "dean-and-deluca-cafe-tokyo-midtown-hibiya",
     "name": "DEAN & DELUCA Cafe Tokyo Midtown Hibiya",
     "nameJa": "ディーン&デルーカ カフェ 東京ミッドタウン日比谷",
@@ -4213,7 +4185,7 @@
     "instagram": "https://www.instagram.com/deandeluca_jp/"
   },
   {
-    "id": "w-0152",
+    "id": "w-0151",
     "slug": "dean-and-deluca-cafe-shibuya-stream",
     "name": "DEAN & DELUCA Cafe Shibuya Stream",
     "nameJa": "ディーン&デルーカ カフェ 渋谷ストリーム",
@@ -4242,7 +4214,7 @@
     "instagram": "https://www.instagram.com/deandeluca_jp/"
   },
   {
-    "id": "w-0153",
+    "id": "w-0152",
     "slug": "dean-and-deluca-cafe-tokyo-college-of-music-nakameguro-daikanyama-camp",
     "name": "DEAN & DELUCA Cafe Tokyo College of Music Nakameguro-Daikanyama Campus",
     "nameJa": "ディーン&デルーカ カフェ 東京音楽大学 中目黒・代官山キャンパス",
@@ -4272,7 +4244,7 @@
     "instagram": "https://www.instagram.com/deandeluca_jp/"
   },
   {
-    "id": "w-0154",
+    "id": "w-0153",
     "slug": "sarutahiko-coffee-marunouchi",
     "name": "Sarutahiko Coffee Marunouchi",
     "nameJa": "猿田彦珈琲 丸の内",
@@ -4301,7 +4273,7 @@
     "instagram": "https://www.instagram.com/sarutahikocoffee/"
   },
   {
-    "id": "w-0155",
+    "id": "w-0154",
     "slug": "365-nichi-to-coffee-tamagawa-takashimaya",
     "name": "365 nichi to COFFEE Tamagawa Takashimaya",
     "nameJa": "365日とCOFFEE 玉川髙島屋S・C店",
@@ -4329,7 +4301,7 @@
     "sourceUrl": "https://note.com/blue_lantern/n/n8767fb586fbd"
   },
   {
-    "id": "w-0156",
+    "id": "w-0155",
     "slug": "andcoffee-maison-kayser-tamachi",
     "name": "&COFFEE MAISON KAYSER Tamachi",
     "nameJa": "&COFFEE MAISON KAYSER 田町店",
@@ -4358,7 +4330,7 @@
     "sourceUrl": "https://goworkship.com/magazine/tamachi-cafe-dengen-wifi/"
   },
   {
-    "id": "w-0157",
+    "id": "w-0156",
     "slug": "andcoffee-maison-kayser-otemachi-one",
     "name": "&COFFEE MAISON KAYSER Otemachi One",
     "nameJa": "&COFFEE MAISON KAYSER Otemachi One店",
@@ -4387,7 +4359,7 @@
     "sourceUrl": "https://otemachi-one.com/shopandrestaurant/s_000068.html"
   },
   {
-    "id": "w-0158",
+    "id": "w-0157",
     "slug": "bricolage-bread-and-co",
     "name": "bricolage bread & co.",
     "nameJa": "ブリコラージュ ブレッド アンド カンパニー",
@@ -4417,7 +4389,7 @@
     "instagram": "https://www.instagram.com/bricolage_bread_and_company/"
   },
   {
-    "id": "w-0159",
+    "id": "w-0158",
     "slug": "le-pain-quotidien-shibakoen",
     "name": "Le Pain Quotidien Shibakoen",
     "nameJa": "ル・パン・コティディアン 芝公園店",
@@ -4446,7 +4418,7 @@
     "instagram": "https://www.instagram.com/lpq_japan/"
   },
   {
-    "id": "w-0160",
+    "id": "w-0159",
     "slug": "saint-marc-cafe-ebisu-west-exit",
     "name": "Saint Marc Cafe Ebisu West Exit",
     "nameJa": "サンマルクカフェ 恵比寿西口店",
@@ -4475,7 +4447,7 @@
     "instagram": "https://www.instagram.com/saint_marc_cafe_official/"
   },
   {
-    "id": "w-0162",
+    "id": "w-0161",
     "slug": "kfc-shinjuku-west-exit",
     "name": "KFC Shinjuku West Exit",
     "nameJa": "ケンタッキーフライドチキン 新宿西口店",
@@ -4504,7 +4476,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_6740"
   },
   {
-    "id": "w-0163",
+    "id": "w-0162",
     "slug": "kfc-ikebukuro-west-exit",
     "name": "KFC Ikebukuro West Exit",
     "nameJa": "ケンタッキーフライドチキン 池袋西口店",
@@ -4532,7 +4504,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_6756"
   },
   {
-    "id": "w-0164",
+    "id": "w-0163",
     "slug": "kfc-takadanobaba",
     "name": "KFC Takadanobaba",
     "nameJa": "ケンタッキーフライドチキン 高田馬場店",
@@ -4558,7 +4530,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_6695"
   },
   {
-    "id": "w-0165",
+    "id": "w-0164",
     "slug": "kfc-ebisu-station-mae",
     "name": "KFC Ebisu Station-mae",
     "nameJa": "ケンタッキーフライドチキン 恵比寿駅前店",
@@ -4586,7 +4558,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_7506"
   },
   {
-    "id": "w-0166",
+    "id": "w-0165",
     "slug": "kfc-shibuya-dogenzaka",
     "name": "KFC Shibuya Dogenzaka",
     "nameJa": "ケンタッキーフライドチキン 渋谷道玄坂店",
@@ -4614,7 +4586,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_7568"
   },
   {
-    "id": "w-0167",
+    "id": "w-0166",
     "slug": "kfc-akihabara",
     "name": "KFC Akihabara",
     "nameJa": "ケンタッキーフライドチキン 秋葉原店",
@@ -4642,7 +4614,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_7596"
   },
   {
-    "id": "w-0168",
+    "id": "w-0167",
     "slug": "kfc-shimbashi",
     "name": "KFC Shimbashi",
     "nameJa": "ケンタッキーフライドチキン 新橋店",
@@ -4670,7 +4642,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_7582"
   },
   {
-    "id": "w-0169",
+    "id": "w-0168",
     "slug": "kfc-gotanda",
     "name": "KFC Gotanda",
     "nameJa": "ケンタッキーフライドチキン 五反田店",
@@ -4698,7 +4670,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_7491"
   },
   {
-    "id": "w-0170",
+    "id": "w-0169",
     "slug": "kfc-nihonbashi-ningyocho",
     "name": "KFC Nihonbashi Ningyocho",
     "nameJa": "ケンタッキーフライドチキン 日本橋人形町店",
@@ -4726,7 +4698,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/kfc_4309"
   },
   {
-    "id": "w-0171",
+    "id": "w-0170",
     "slug": "kfc-denenchofu",
     "name": "KFC Denenchofu",
     "nameJa": "ケンタッキーフライドチキン 田園調布店",
@@ -4754,7 +4726,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_6686"
   },
   {
-    "id": "w-0172",
+    "id": "w-0171",
     "slug": "kfc-keio-sasazuka",
     "name": "KFC Keio Sasazuka",
     "nameJa": "ケンタッキーフライドチキン 京王笹塚店",
@@ -4780,7 +4752,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/kfc_4353"
   },
   {
-    "id": "w-0173",
+    "id": "w-0172",
     "slug": "kfc-asakusa",
     "name": "KFC Asakusa",
     "nameJa": "ケンタッキーフライドチキン 浅草店",
@@ -4808,7 +4780,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_6720"
   },
   {
-    "id": "w-0174",
+    "id": "w-0173",
     "slug": "jonathans-shinjuku-nishiguchi-ogado",
     "name": "Jonathan's Shinjuku Nishiguchi Ogado",
     "nameJa": "ジョナサン 新宿西口大ガード店",
@@ -4836,7 +4808,7 @@
     "sourceUrl": "https://store-info.skylark.co.jp/jonathan/map/020500/"
   },
   {
-    "id": "w-0175",
+    "id": "w-0174",
     "slug": "gusto-shinjuku-yasukuni-dori",
     "name": "Gusto Shinjuku Yasukuni-dori",
     "nameJa": "ガスト 新宿靖国通店",
@@ -4864,7 +4836,7 @@
     "sourceUrl": "https://store-info.skylark.co.jp/gusto/map/018933/"
   },
   {
-    "id": "w-0176",
+    "id": "w-0175",
     "slug": "coffee-kizoku-edinburgh",
     "name": "Coffee Kizoku Edinburgh",
     "nameJa": "珈琲貴族エジンバラ",
@@ -4892,7 +4864,7 @@
     "sourceUrl": "https://edinburgh.jp/"
   },
   {
-    "id": "w-0177",
+    "id": "w-0176",
     "slug": "dennys-shinjuku-chuo-koen",
     "name": "Denny's Shinjuku Chuo Koen",
     "nameJa": "デニーズ 新宿中央公園店",
@@ -4920,7 +4892,7 @@
     "sourceUrl": "https://shop.dennys.jp/map/2669/"
   },
   {
-    "id": "w-0178",
+    "id": "w-0177",
     "slug": "jonathans-shibuya-shin-minamiguchi",
     "name": "Jonathan's Shibuya Shin-Minamiguchi",
     "nameJa": "ジョナサン 渋谷駅新南口店",
@@ -4948,7 +4920,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/skylark_020389"
   },
   {
-    "id": "w-0179",
+    "id": "w-0178",
     "slug": "gusto-shibuya-udagawacho",
     "name": "Gusto Shibuya Udagawacho",
     "nameJa": "ガスト 渋谷宇田川町店",
@@ -4976,7 +4948,7 @@
     "sourceUrl": "https://store-info.skylark.co.jp/gusto/map/017883/"
   },
   {
-    "id": "w-0180",
+    "id": "w-0179",
     "slug": "hailey5-cafe-shibuya",
     "name": "Hailey'5 Cafe Shibuya",
     "nameJa": "Hailey'5 Cafe 渋谷店",
@@ -5004,7 +4976,7 @@
     "sourceUrl": "https://blog.gaijinpot.com/the-best-24-hour-coffee-shops-and-internet-cafes-in-tokyo/"
   },
   {
-    "id": "w-0181",
+    "id": "w-0180",
     "slug": "saizeriya-shibuya-tokyu-hands-mae",
     "name": "Saizeriya Shibuya Tokyu Hands-mae",
     "nameJa": "サイゼリヤ 渋谷東急ハンズ前店",
@@ -5032,7 +5004,7 @@
     "sourceUrl": "https://local-street.tokyo/shibuya-24-hour-cafe-family-restaurant/"
   },
   {
-    "id": "w-0182",
+    "id": "w-0181",
     "slug": "bamiyan-jingumae",
     "name": "Bamiyan Jingumae",
     "nameJa": "バーミヤン 神宮前店",
@@ -5060,7 +5032,7 @@
     "sourceUrl": "https://local-street.tokyo/shibuya-24-hour-cafe-family-restaurant/"
   },
   {
-    "id": "w-0184",
+    "id": "w-0183",
     "slug": "dennys-higashi-ginza",
     "name": "Denny's Higashi-Ginza",
     "nameJa": "デニーズ 東銀座店",
@@ -5088,7 +5060,7 @@
     "sourceUrl": "https://machishiru.jp/ginza-famiresu/"
   },
   {
-    "id": "w-0185",
+    "id": "w-0184",
     "slug": "gusto-ikebukuro-nishiguchi",
     "name": "Gusto Ikebukuro Nishiguchi",
     "nameJa": "ガスト 池袋西口店",
@@ -5116,7 +5088,7 @@
     "sourceUrl": "https://store-info.skylark.co.jp/gusto/map/017885/"
   },
   {
-    "id": "w-0186",
+    "id": "w-0185",
     "slug": "tsubakiya-coffee-ikebukuro-charyo",
     "name": "Tsubakiya Coffee Ikebukuro Charyo",
     "nameJa": "椿屋珈琲 池袋茶寮",
@@ -5144,7 +5116,7 @@
     "sourceUrl": "https://local-street.tokyo/open-24-hours-in-ikebukuro/"
   },
   {
-    "id": "w-0187",
+    "id": "w-0186",
     "slug": "saizeriya-ikebukuro-60-kaidori",
     "name": "Saizeriya Ikebukuro 60-kaidori",
     "nameJa": "サイゼリヤ 池袋東口60階通り店",
@@ -5172,7 +5144,7 @@
     "sourceUrl": "https://local-street.tokyo/open-24-hours-in-ikebukuro/"
   },
   {
-    "id": "w-0188",
+    "id": "w-0187",
     "slug": "gusto-mita-keio-daigakumae",
     "name": "Gusto Mita Keio Daigakumae",
     "nameJa": "ガスト 三田慶応大学前店",
@@ -5200,7 +5172,7 @@
     "sourceUrl": "https://store-info.skylark.co.jp/gusto/map/017886/"
   },
   {
-    "id": "w-0189",
+    "id": "w-0188",
     "slug": "kaikatsu-club-shinjuku-kabukicho",
     "name": "Kaikatsu Club Shinjuku Kabukicho",
     "nameJa": "快活CLUB 新宿歌舞伎町店",
@@ -5228,7 +5200,7 @@
     "sourceUrl": "https://ekimaemap.com/shinjuku/%E5%BF%AB%E6%B4%BBclub-%E6%96%B0%E5%AE%BF%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E5%BA%97/"
   },
   {
-    "id": "w-0190",
+    "id": "w-0189",
     "slug": "kaikatsu-club-shibuya-center-gai",
     "name": "Kaikatsu Club Shibuya Center-gai",
     "nameJa": "快活CLUB 渋谷センター街店",
@@ -5256,7 +5228,7 @@
     "sourceUrl": "https://www.kaikatsu.jp/shop/detail/20949.html"
   },
   {
-    "id": "w-0191",
+    "id": "w-0190",
     "slug": "kaikatsu-club-ikebukuro-east-exit-ekimae",
     "name": "Kaikatsu Club Ikebukuro East Exit Ekimae",
     "nameJa": "快活CLUB 池袋東口駅前店",
@@ -5284,7 +5256,7 @@
     "sourceUrl": "https://www.kaikatsu.jp/shop/detail/20312.html"
   },
   {
-    "id": "w-0192",
+    "id": "w-0191",
     "slug": "kaikatsu-club-akihabara-ekimae",
     "name": "Kaikatsu Club Akihabara Ekimae",
     "nameJa": "快活CLUB 秋葉原駅前店",
@@ -5312,7 +5284,7 @@
     "sourceUrl": "https://www.kaikatsu.jp/shop/detail/20315.html"
   },
   {
-    "id": "w-0193",
+    "id": "w-0192",
     "slug": "gran-cyber-cafe-bagus-shinjuku",
     "name": "Gran Cyber Cafe Bagus Shinjuku",
     "nameJa": "グランサイバーカフェ バグース 新宿店",
@@ -5340,7 +5312,7 @@
     "sourceUrl": "https://japan-dev.com/blog/internet-cafe-tokyo-for-work-remotely"
   },
   {
-    "id": "w-0194",
+    "id": "w-0193",
     "slug": "gran-cyber-cafe-bagus-shibuya-bunkamura-dori",
     "name": "Gran Cyber Cafe Bagus Shibuya Bunkamura-dori",
     "nameJa": "グランサイバーカフェ バグース 渋谷文化村通り店",
@@ -5368,7 +5340,7 @@
     "sourceUrl": "https://www.tablecheck.com/en/grancybercafe-bagus-shibuyabunkamura"
   },
   {
-    "id": "w-0195",
+    "id": "w-0194",
     "slug": "jiyu-kukan-next-ikebukuro-west-exit-rosa",
     "name": "Jiyu Kukan NEXT Ikebukuro West Exit ROSA",
     "nameJa": "自遊空間 NEXT池袋西口ROSA店",
@@ -5396,7 +5368,7 @@
     "sourceUrl": "https://www.hotpepper.jp/strJ001100539/"
   },
   {
-    "id": "w-0196",
+    "id": "w-0195",
     "slug": "manboo-plus-shibuya-center-gai",
     "name": "Manboo Plus Shibuya Center-gai",
     "nameJa": "マンボープラス 渋谷センター街店",
@@ -5424,7 +5396,7 @@
     "sourceUrl": "https://manboo.co.jp/stores/plus_shibuya.php"
   },
   {
-    "id": "w-0197",
+    "id": "w-0196",
     "slug": "manboo-net-room-shinjuku-main-store",
     "name": "Manboo Net Room Shinjuku Main Store",
     "nameJa": "ネットルーム マンボー 新宿総本店",
@@ -5452,7 +5424,7 @@
     "sourceUrl": "https://manboo.co.jp/stores/nr_sohon.php"
   },
   {
-    "id": "w-0198",
+    "id": "w-0197",
     "slug": "customa-cafe-kabukicho",
     "name": "Customa Cafe Kabukicho",
     "nameJa": "カスタマカフェ 歌舞伎町店",
@@ -5480,7 +5452,7 @@
     "sourceUrl": "https://rakutama.com/shop/kabukicho.html"
   },
   {
-    "id": "w-0199",
+    "id": "w-0198",
     "slug": "customa-cafe-ueno",
     "name": "Customa Cafe Ueno",
     "nameJa": "カスタマカフェ 上野店",
@@ -5508,7 +5480,7 @@
     "sourceUrl": "https://rakutama.com/shop/ueno.html"
   },
   {
-    "id": "w-0200",
+    "id": "w-0199",
     "slug": "dice-shibuya-chitose-kaikan",
     "name": "DiCE Shibuya Chitose Kaikan",
     "nameJa": "DiCE 渋谷ちとせ会館店",
@@ -5536,7 +5508,7 @@
     "sourceUrl": "https://www.diskcity.co.jp/shop/shibuya/equipment.php"
   },
   {
-    "id": "w-0201",
+    "id": "w-0200",
     "slug": "dice-ikebukuro",
     "name": "DiCE Ikebukuro",
     "nameJa": "DiCE 池袋店",
@@ -5564,7 +5536,7 @@
     "sourceUrl": "https://www.hotpepper.jp/strJ000765406/"
   },
   {
-    "id": "w-0203",
+    "id": "w-0202",
     "slug": "aprecio-shinjuku-hygeia",
     "name": "Aprecio Shinjuku Hygeia",
     "nameJa": "アプレシオ 新宿ハイジア店",
@@ -5592,7 +5564,7 @@
     "sourceUrl": "https://aprecio.co.jp/shop/shinjuku/serviceguide"
   },
   {
-    "id": "w-0204",
+    "id": "w-0203",
     "slug": "mcdonalds-roppongi-hills",
     "name": "McDonald's Roppongi Hills",
     "nameJa": "マクドナルド 六本木ヒルズ店",
@@ -5620,7 +5592,7 @@
     "sourceUrl": "https://map.mcdonalds.co.jp/map/13922"
   },
   {
-    "id": "w-0205",
+    "id": "w-0204",
     "slug": "mcdonalds-ueno-okachimachi",
     "name": "McDonald's Ueno-Okachimachi",
     "nameJa": "マクドナルド 上野御徒町店",
@@ -5648,7 +5620,7 @@
     "sourceUrl": "https://map.mcdonalds.co.jp/map/13958"
   },
   {
-    "id": "w-0206",
+    "id": "w-0205",
     "slug": "mcdonalds-ikebukuro-east-exit",
     "name": "McDonald's Ikebukuro East Exit",
     "nameJa": "マクドナルド 池袋東口店",
@@ -5676,7 +5648,7 @@
     "sourceUrl": "https://map.mcdonalds.co.jp/map/13101"
   },
   {
-    "id": "w-0207",
+    "id": "w-0206",
     "slug": "share-lounge-marunouchi-tsutaya-books",
     "name": "SHARE LOUNGE Marunouchi Tsutaya Books",
     "nameJa": "SHARE LOUNGE 丸の内 蔦屋書店",
@@ -5704,7 +5676,7 @@
     "sourceUrl": "https://foodsaketokyo.com/2023/02/25/marunouchi-tsutaya-share-lounge/"
   },
   {
-    "id": "w-0208",
+    "id": "w-0207",
     "slug": "jimbocho-book-center",
     "name": "Jimbocho Book Center",
     "nameJa": "神保町ブックセンター",
@@ -5732,7 +5704,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/jimbochobook"
   },
   {
-    "id": "w-0209",
+    "id": "w-0208",
     "slug": "5-crossties-coffee-gransta-tokyo",
     "name": "5 Crossties Coffee Gransta Tokyo",
     "nameJa": "5 クロスティーズコーヒー グランスタ東京",
@@ -5760,7 +5732,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/CROSSTIES_COFFEE_GRANSTA"
   },
   {
-    "id": "w-0210",
+    "id": "w-0209",
     "slug": "bottos-ochanomizu",
     "name": "Bottos Ochanomizu",
     "nameJa": "没頭作業カフェ BOTTOS 御茶ノ水駅前店",
@@ -5788,7 +5760,7 @@
     "sourceUrl": "https://goworkship.com/magazine/ochanomizu-cafe-dengen-wifi/"
   },
   {
-    "id": "w-0211",
+    "id": "w-0210",
     "slug": "awajizaka-coffee-ochanomizu",
     "name": "Awajizaka Coffee Ochanomizu",
     "nameJa": "淡路坂珈琲 お茶の水店",
@@ -5816,7 +5788,7 @@
     "sourceUrl": "https://goworkship.com/magazine/ochanomizu-cafe-dengen-wifi/"
   },
   {
-    "id": "w-0212",
+    "id": "w-0211",
     "slug": "cafe-ohana",
     "name": "Cafe Ohana",
     "nameJa": "カフェ オハナ",
@@ -5844,7 +5816,7 @@
     "sourceUrl": "https://tabelog.com/matome/21109/"
   },
   {
-    "id": "w-0213",
+    "id": "w-0212",
     "slug": "knag",
     "name": "KNAG",
     "nameJa": "KNAG",
@@ -5872,7 +5844,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-nihonbashi-workcafe/"
   },
   {
-    "id": "w-0214",
+    "id": "w-0213",
     "slug": "cafe-and-bar-moutiers",
     "name": "Cafe & Bar Moutiers",
     "nameJa": "カフェ&バー ムーティエ",
@@ -5900,7 +5872,7 @@
     "sourceUrl": "https://tabelog.com/matome/21109/"
   },
   {
-    "id": "w-0215",
+    "id": "w-0214",
     "slug": "share-lounge-roppongi-tsutaya-books",
     "name": "SHARE LOUNGE Roppongi Tsutaya Books",
     "nameJa": "SHARE LOUNGE 六本木 蔦屋書店",
@@ -5928,7 +5900,7 @@
     "sourceUrl": "https://prtimes.jp/main/html/rd/p/000001412.000018760.html"
   },
   {
-    "id": "w-0216",
+    "id": "w-0215",
     "slug": "cafeteria-s-omotesando",
     "name": "Cafeteria S Omotesando",
     "nameJa": "カフェテリア S 表参道",
@@ -5956,7 +5928,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-omotesando-workcafe/"
   },
   {
-    "id": "w-0217",
+    "id": "w-0216",
     "slug": "eric-rose",
     "name": "Eric Rose",
     "nameJa": "エリックローズ",
@@ -5984,7 +5956,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-omotesando-workcafe/"
   },
   {
-    "id": "w-0218",
+    "id": "w-0217",
     "slug": "kohii-chakan-shu-roppongi",
     "name": "Kohii Chakan Shu Roppongi",
     "nameJa": "珈琲茶館 集 六本木店",
@@ -6012,7 +5984,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-roppongi-workcafe/"
   },
   {
-    "id": "w-0219",
+    "id": "w-0218",
     "slug": "share-lounge-shibuya-scramble-square",
     "name": "SHARE LOUNGE Shibuya Scramble Square",
     "nameJa": "SHARE LOUNGE 渋谷スクランブルスクエア",
@@ -6040,7 +6012,7 @@
     "sourceUrl": "https://tripmate.news/posts/shibuya-tsutaya-share-lounge-guide/"
   },
   {
-    "id": "w-0220",
+    "id": "w-0219",
     "slug": "share-lounge-daikanyama-tsutaya-books",
     "name": "SHARE LOUNGE Daikanyama Tsutaya Books",
     "nameJa": "SHARE LOUNGE 代官山 蔦屋書店",
@@ -6068,7 +6040,7 @@
     "sourceUrl": "https://tabelog.com/en/tokyo/A1303/A130303/13268113/"
   },
   {
-    "id": "w-0221",
+    "id": "w-0220",
     "slug": "cha-cafe-do",
     "name": "Cha Cafe Do",
     "nameJa": "茶珈堂",
@@ -6096,7 +6068,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-omotesando-workcafe/"
   },
   {
-    "id": "w-0222",
+    "id": "w-0221",
     "slug": "niko-and-tokyo",
     "name": "niko and ... TOKYO",
     "nameJa": "niko and ... TOKYO",
@@ -6125,7 +6097,7 @@
     "instagram": "https://www.instagram.com/nikoandtokyo/"
   },
   {
-    "id": "w-0223",
+    "id": "w-0222",
     "slug": "cozy-style-coffee",
     "name": "Cozy Style Coffee",
     "nameJa": "コージースタイルコーヒー",
@@ -6153,7 +6125,7 @@
     "sourceUrl": "https://cotoacademy.com/best-study-cafes-shinjuku/"
   },
   {
-    "id": "w-0224",
+    "id": "w-0223",
     "slug": "medicafe-ochanomizu",
     "name": "Medicafe Ochanomizu",
     "nameJa": "メディカフェ",
@@ -6181,7 +6153,7 @@
     "sourceUrl": "https://goworkship.com/magazine/ochanomizu-cafe-dengen-wifi/"
   },
   {
-    "id": "w-0225",
+    "id": "w-0224",
     "slug": "share-lounge-ikebukuro-it-tower-tokyo",
     "name": "SHARE LOUNGE Ikebukuro IT tower TOKYO",
     "nameJa": "SHARE LOUNGE 池袋 IT tower TOKYO",
@@ -6209,7 +6181,7 @@
     "sourceUrl": "https://www.ccc.co.jp/news/press/20260313_008579.html"
   },
   {
-    "id": "w-0226",
+    "id": "w-0225",
     "slug": "a-bridge-sangenjaya",
     "name": "a-bridge Sangenjaya",
     "nameJa": "エーブリッジ 三軒茶屋店",
@@ -6237,7 +6209,7 @@
     "sourceUrl": "https://goworkship.com/magazine/sangenzyaya-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0227",
+    "id": "w-0226",
     "slug": "jam-cafe",
     "name": "jam cafe",
     "nameJa": "ジャムカフェ",
@@ -6265,7 +6237,7 @@
     "sourceUrl": "https://goworkship.com/magazine/sangenzyaya-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0228",
+    "id": "w-0227",
     "slug": "portland-cafe-and-market",
     "name": "PORTLAND CAFE and MARKET",
     "nameJa": "ポートランドカフェアンドマーケット",
@@ -6293,7 +6265,7 @@
     "sourceUrl": "https://goworkship.com/magazine/sangenzyaya-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0229",
+    "id": "w-0228",
     "slug": "ojizo-coffee",
     "name": "OJIZO COFFEE",
     "nameJa": "オジゾコーヒー",
@@ -6321,7 +6293,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-kouenji-workcafe/"
   },
   {
-    "id": "w-0230",
+    "id": "w-0229",
     "slug": "mano-a-mano-coffee",
     "name": "Mano A Mano Coffee",
     "nameJa": "マノアマノコーヒー",
@@ -6349,7 +6321,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-kouenji-workcafe/"
   },
   {
-    "id": "w-0231",
+    "id": "w-0230",
     "slug": "cafe-and-bar-poco",
     "name": "CAFE and BAR poco",
     "nameJa": "カフェアンドバー ポコ",
@@ -6377,7 +6349,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-ogikubo-workcafe/"
   },
   {
-    "id": "w-0232",
+    "id": "w-0231",
     "slug": "cross-point",
     "name": "CROSS POINT",
     "nameJa": "クロスポイント",
@@ -6405,7 +6377,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-ogikubo-workcafe/"
   },
   {
-    "id": "w-0233",
+    "id": "w-0232",
     "slug": "a-license",
     "name": "A License",
     "nameJa": "Aライセンス",
@@ -6433,7 +6405,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-nakano-workcafe/"
   },
   {
-    "id": "w-0234",
+    "id": "w-0233",
     "slug": "cafe-radio-plant",
     "name": "CAFE RADIO PLANT",
     "nameJa": "カフェ レディオプラント",
@@ -6461,7 +6433,7 @@
     "sourceUrl": "https://yutolog.com/radio-plant-cafe"
   },
   {
-    "id": "w-0235",
+    "id": "w-0234",
     "slug": "factory-and-labo-kanno-coffee",
     "name": "Factory & Labo Kanno Coffee",
     "nameJa": "Factory & Labo 神乃珈琲",
@@ -6489,7 +6461,7 @@
     "sourceUrl": "https://number333.org/2018/11/03/kanno-coffee/"
   },
   {
-    "id": "w-0236",
+    "id": "w-0235",
     "slug": "the-workers-coffeebar",
     "name": "The Workers Coffee/Bar",
     "nameJa": "ザ ワーカーズ コーヒー/バー",
@@ -6517,7 +6489,7 @@
     "sourceUrl": "https://goworkship.com/magazine/nakameguro-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0237",
+    "id": "w-0236",
     "slug": "streamer-coffee-company-nakameguro",
     "name": "Streamer Coffee Company Nakameguro",
     "nameJa": "ストリーマーコーヒーカンパニー 中目黒",
@@ -6546,7 +6518,7 @@
     "instagram": "https://www.instagram.com/streamercoffeecompany/"
   },
   {
-    "id": "w-0238",
+    "id": "w-0237",
     "slug": "cafe-and-dining-ichi-no-saka",
     "name": "Cafe & Dining ICHI no SAKA",
     "nameJa": "カフェ&ダイニング イチノサカ",
@@ -6574,7 +6546,7 @@
     "sourceUrl": "https://rtrp.jp/articles/112157/"
   },
   {
-    "id": "w-0239",
+    "id": "w-0238",
     "slug": "cafe-ig",
     "name": "cafe ig",
     "nameJa": "カフェ アイジー",
@@ -6602,7 +6574,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-kamata-workcafe/"
   },
   {
-    "id": "w-0240",
+    "id": "w-0239",
     "slug": "grain-coffee-roaster-kanhachi-kamata",
     "name": "GRAIN COFFEE ROASTER Kanhachi Kamata",
     "nameJa": "グレインコーヒーロースター 環八蒲田店",
@@ -6630,7 +6602,7 @@
     "sourceUrl": "https://goworkship.com/magazine/kamata-cafe-dengen-wifi/"
   },
   {
-    "id": "w-0241",
+    "id": "w-0240",
     "slug": "kamata-cafe",
     "name": "Kamata Cafe",
     "nameJa": "蒲田カフェ",
@@ -6658,7 +6630,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-kamata-workcafe/"
   },
   {
-    "id": "w-0242",
+    "id": "w-0241",
     "slug": "gusto-shibuya-ekimae",
     "name": "Gusto Shibuya Ekimae",
     "nameJa": "ガスト 渋谷駅前店",
@@ -6686,7 +6658,7 @@
     "sourceUrl": "https://chisou-media.jp/posts/9042"
   },
   {
-    "id": "w-0243",
+    "id": "w-0242",
     "slug": "gusto-shibuya-dogenzaka",
     "name": "Gusto Shibuya Dogenzaka",
     "nameJa": "ガスト 渋谷道玄坂店",
@@ -6714,7 +6686,7 @@
     "sourceUrl": "https://chisou-media.jp/posts/9042"
   },
   {
-    "id": "w-0244",
+    "id": "w-0243",
     "slug": "gusto-shibuya-koendori",
     "name": "Gusto Shibuya Koendori",
     "nameJa": "ガスト 渋谷公園通店",
@@ -6742,7 +6714,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/gusto_017889"
   },
   {
-    "id": "w-0245",
+    "id": "w-0244",
     "slug": "gusto-meguro-ekimae-higashiguchi",
     "name": "Gusto Meguro Ekimae Higashiguchi",
     "nameJa": "ガスト 目黒駅東口店",
@@ -6770,7 +6742,7 @@
     "sourceUrl": "https://chisou-media.jp/posts/9042"
   },
   {
-    "id": "w-0246",
+    "id": "w-0245",
     "slug": "gusto-akihabara-ekimae",
     "name": "Gusto Akihabara Ekimae",
     "nameJa": "ガスト 秋葉原駅前店",
@@ -6798,7 +6770,7 @@
     "sourceUrl": "https://chisou-media.jp/posts/9042"
   },
   {
-    "id": "w-0247",
+    "id": "w-0246",
     "slug": "gusto-kayabacho-ekimae",
     "name": "Gusto Kayabacho Ekimae",
     "nameJa": "ガスト 茅場町駅前店",
@@ -6826,7 +6798,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/skylark_017729"
   },
   {
-    "id": "w-0248",
+    "id": "w-0247",
     "slug": "gusto-ogikubo-minamiguchi",
     "name": "Gusto Ogikubo Minamiguchi",
     "nameJa": "ガスト 荻窪南口店",
@@ -6854,7 +6826,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/skylark_017954"
   },
   {
-    "id": "w-0249",
+    "id": "w-0248",
     "slug": "gusto-meguro-fudomae",
     "name": "Gusto Meguro Fudomae",
     "nameJa": "ガスト 目黒不動前店",
@@ -6882,7 +6854,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/jonathan_020261"
   },
   {
-    "id": "w-0250",
+    "id": "w-0249",
     "slug": "gusto-tobu-nerima-ekimae",
     "name": "Gusto Tobu-Nerima Ekimae",
     "nameJa": "ガスト 東武練馬駅前店",
@@ -6910,7 +6882,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/skylark_017881"
   },
   {
-    "id": "w-0251",
+    "id": "w-0250",
     "slug": "gusto-setagaya-daita",
     "name": "Gusto Setagaya-Daita",
     "nameJa": "ガスト 世田谷代田店",
@@ -6938,7 +6910,7 @@
     "sourceUrl": "https://www.mapion.co.jp/phonebook/M16201/13112/0000085513_100oa/"
   },
   {
-    "id": "w-0252",
+    "id": "w-0251",
     "slug": "jonathans-akihabara-ekimae",
     "name": "Jonathan's Akihabara Ekimae",
     "nameJa": "ジョナサン 秋葉原駅前店",
@@ -6966,7 +6938,7 @@
     "sourceUrl": "https://store-info.skylark.co.jp/jonathan/map/020522/"
   },
   {
-    "id": "w-0253",
+    "id": "w-0252",
     "slug": "jonathans-nishi-shinjuku",
     "name": "Jonathan's Nishi-Shinjuku",
     "nameJa": "ジョナサン 西新宿店",
@@ -6994,7 +6966,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/skylark_020280"
   },
   {
-    "id": "w-0254",
+    "id": "w-0253",
     "slug": "jonathans-sangenjaya",
     "name": "Jonathan's Sangenjaya",
     "nameJa": "ジョナサン 三軒茶屋店",
@@ -7022,7 +6994,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/skylark_020502"
   },
   {
-    "id": "w-0255",
+    "id": "w-0254",
     "slug": "dennys-koenji-ekimae",
     "name": "Denny's Koenji Ekimae",
     "nameJa": "デニーズ 高円寺駅前店",
@@ -7050,7 +7022,7 @@
     "sourceUrl": "https://www.dennys.jp/service/charge/"
   },
   {
-    "id": "w-0256",
+    "id": "w-0255",
     "slug": "dennys-sangenjaya",
     "name": "Denny's Sangenjaya",
     "nameJa": "デニーズ 三軒茶屋店",
@@ -7078,7 +7050,7 @@
     "sourceUrl": "https://sanchaba.tokyo/life/wifi-dengen-matome/"
   },
   {
-    "id": "w-0257",
+    "id": "w-0256",
     "slug": "bamiyan-higashi-nakano",
     "name": "Bamiyan Higashi-Nakano",
     "nameJa": "バーミヤン 東中野店",
@@ -7106,7 +7078,7 @@
     "sourceUrl": "https://store-info.skylark.co.jp/bamiyan/map/171604/"
   },
   {
-    "id": "w-0258",
+    "id": "w-0257",
     "slug": "lotteria-ikebukuro-east-exit",
     "name": "Lotteria Ikebukuro East Exit",
     "nameJa": "ロッテリア 池袋東口店",
@@ -7134,7 +7106,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_8450"
   },
   {
-    "id": "w-0259",
+    "id": "w-0258",
     "slug": "freshness-burger-seijo-gakuen-mae",
     "name": "Freshness Burger Seijo Gakuen-mae",
     "nameJa": "フレッシュネスバーガー成城学園前店",
@@ -7162,7 +7134,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/Freshnessburger_196"
   },
   {
-    "id": "w-0260",
+    "id": "w-0259",
     "slug": "freshness-burger-oizumi-gakuen",
     "name": "Freshness Burger Oizumi Gakuen",
     "nameJa": "フレッシュネスバーガー大泉学園店",
@@ -7190,7 +7162,7 @@
     "sourceUrl": "https://oharadesu.com/freshnessburger"
   },
   {
-    "id": "w-0261",
+    "id": "w-0260",
     "slug": "burger-king-asakusabashi-east-exit",
     "name": "Burger King Asakusabashi East Exit",
     "nameJa": "バーガーキング 浅草橋東口駅前店",
@@ -7218,7 +7190,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/BurgerKinginAsakusabasiHigashi"
   },
   {
-    "id": "w-0262",
+    "id": "w-0261",
     "slug": "burger-king-kinshicho-north-exit",
     "name": "Burger King Kinshicho North Exit",
     "nameJa": "バーガーキング 錦糸町北口店",
@@ -7246,7 +7218,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_40790"
   },
   {
-    "id": "w-0265",
+    "id": "w-0264",
     "slug": "mos-burger-iidabashi-east",
     "name": "Mos Burger Iidabashi East",
     "nameJa": "モスバーガー飯田橋東店",
@@ -7274,7 +7246,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_4722"
   },
   {
-    "id": "w-0266",
+    "id": "w-0265",
     "slug": "mos-burger-osaki",
     "name": "Mos Burger Osaki",
     "nameJa": "モスバーガー大崎店",
@@ -7302,7 +7274,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_4410"
   },
   {
-    "id": "w-0267",
+    "id": "w-0266",
     "slug": "mos-burger-yotsuya-4-chome",
     "name": "Mos Burger Yotsuya 4-chome",
     "nameJa": "モスバーガー四谷四丁目店",
@@ -7330,7 +7302,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_4816"
   },
   {
-    "id": "w-0268",
+    "id": "w-0267",
     "slug": "mos-burger-monzen-nakacho",
     "name": "Mos Burger Monzen-Nakacho",
     "nameJa": "モスバーガー門前仲町店",
@@ -7358,7 +7330,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_4597"
   },
   {
-    "id": "w-0269",
+    "id": "w-0268",
     "slug": "mos-burger-shibuya-maruyamacho",
     "name": "Mos Burger Shibuya Maruyamacho",
     "nameJa": "モスバーガー渋谷円山町店",
@@ -7386,7 +7358,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/spot_mos_shibuya_maruyamacho"
   },
   {
-    "id": "w-0270",
+    "id": "w-0269",
     "slug": "mos-burger-nakano-fujimicho",
     "name": "Mos Burger Nakano Fujimicho",
     "nameJa": "モスバーガー中野富士見町店",
@@ -7414,7 +7386,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_3877"
   },
   {
-    "id": "w-0271",
+    "id": "w-0270",
     "slug": "burger-king-ochanomizu-sunclair",
     "name": "Burger King Ochanomizu Sunclair",
     "nameJa": "バーガーキング お茶の水サンクレール店",
@@ -7442,7 +7414,7 @@
     "sourceUrl": "https://search-maps.com/charge_wifi/stores/16eea717c24/"
   },
   {
-    "id": "w-0272",
+    "id": "w-0271",
     "slug": "wendys-first-kitchen-shibuya-miyamasuzaka",
     "name": "Wendy's First Kitchen Shibuya Miyamasuzaka",
     "nameJa": "ファーストキッチン・ウェンディーズ 渋谷宮益坂店",
@@ -7470,7 +7442,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/entry_7998"
   },
   {
-    "id": "w-0273",
+    "id": "w-0272",
     "slug": "tokyo-marriott-hotel-lounge-and-dining-g",
     "name": "Tokyo Marriott Hotel - Lounge & Dining G",
     "nameJa": "東京マリオットホテル ラウンジ&ダイニング G",
@@ -7498,7 +7470,7 @@
     "sourceUrl": "https://www.leon.jp/staytravel/5949"
   },
   {
-    "id": "w-0274",
+    "id": "w-0273",
     "slug": "grand-hyatt-tokyo-french-kitchen",
     "name": "Grand Hyatt Tokyo - French Kitchen",
     "nameJa": "グランド ハイアット 東京 フレンチ キッチン",
@@ -7526,7 +7498,7 @@
     "sourceUrl": "https://www.leon.jp/staytravel/5949"
   },
   {
-    "id": "w-0275",
+    "id": "w-0274",
     "slug": "andaz-tokyo-tavern-lounge-and-bar",
     "name": "Andaz Tokyo - Tavern Lounge & Bar",
     "nameJa": "アンダーズ 東京 ザ タヴァン ラウンジ&バー",
@@ -7554,7 +7526,7 @@
     "sourceUrl": "https://www.leon.jp/staytravel/5949"
   },
   {
-    "id": "w-0276",
+    "id": "w-0275",
     "slug": "yamanoue-hotel-coffee-parlor-hilltop",
     "name": "Yamanoue Hotel - Coffee Parlor Hilltop",
     "nameJa": "山の上ホテル コーヒーパーラー ヒルトップ",
@@ -7582,7 +7554,7 @@
     "sourceUrl": "https://www.leon.jp/staytravel/5949"
   },
   {
-    "id": "w-0277",
+    "id": "w-0276",
     "slug": "onibus-coffee-nakameguro",
     "name": "Onibus Coffee Nakameguro",
     "nameJa": "オニバスコーヒー 中目黒",
@@ -7611,7 +7583,7 @@
     "instagram": "https://www.instagram.com/onibuscoffee/"
   },
   {
-    "id": "w-0278",
+    "id": "w-0277",
     "slug": "good-sound-coffee",
     "name": "Good Sound Coffee",
     "nameJa": "グッドサウンドコーヒー",
@@ -7640,7 +7612,7 @@
     "instagram": "https://www.instagram.com/goodsoundcoffee.official/"
   },
   {
-    "id": "w-0279",
+    "id": "w-0278",
     "slug": "coffee-base-meguro",
     "name": "Coffee Base MEGURO",
     "nameJa": "コーヒーベース目黒",
@@ -7668,7 +7640,7 @@
     "sourceUrl": "https://goworkship.com/magazine/meguro-cafe-dengen-wifi/"
   },
   {
-    "id": "w-0280",
+    "id": "w-0279",
     "slug": "alpha-beta-coffee-club",
     "name": "Alpha Beta Coffee Club",
     "nameJa": "アルファベータコーヒークラブ",
@@ -7697,7 +7669,7 @@
     "instagram": "https://www.instagram.com/abccoffeeclub/"
   },
   {
-    "id": "w-0281",
+    "id": "w-0280",
     "slug": "amber",
     "name": "amber",
     "nameJa": "アンバー",
@@ -7725,7 +7697,7 @@
     "sourceUrl": "https://girleatworld.net/work-friendly-cafes-tokyo/"
   },
   {
-    "id": "w-0282",
+    "id": "w-0281",
     "slug": "brooklyn-roasting-company-shimokitazawa",
     "name": "Brooklyn Roasting Company Shimokitazawa",
     "nameJa": "ブルックリンロースティングカンパニー 下北沢",
@@ -7754,7 +7726,7 @@
     "instagram": "https://www.instagram.com/brooklynroasting_shimokitazawa/"
   },
   {
-    "id": "w-0283",
+    "id": "w-0282",
     "slug": "et-the-cultural-coffeehouse",
     "name": "Et - The Cultural Coffeehouse",
     "nameJa": "エト カルチュラル コーヒーハウス",
@@ -7782,7 +7754,7 @@
     "sourceUrl": "https://girleatworld.net/work-friendly-cafes-tokyo/"
   },
   {
-    "id": "w-0284",
+    "id": "w-0283",
     "slug": "streamer-coffee-company-setagayadaita",
     "name": "Streamer Coffee Company Setagayadaita",
     "nameJa": "ストリーマーコーヒーカンパニー 世田谷代田",
@@ -7811,7 +7783,7 @@
     "instagram": "https://www.instagram.com/streamercoffeecompany/"
   },
   {
-    "id": "w-0285",
+    "id": "w-0284",
     "slug": "cafe-soul-tree",
     "name": "Cafe Soul Tree",
     "nameJa": "カフェ ソウルツリー",
@@ -7839,7 +7811,7 @@
     "sourceUrl": "https://local-media.heteml.net/archives/4124"
   },
   {
-    "id": "w-0286",
+    "id": "w-0285",
     "slug": "cafe-henri-fabre",
     "name": "Cafe Henri Fabre",
     "nameJa": "カフェ アンリ・ファーブル",
@@ -7867,7 +7839,7 @@
     "sourceUrl": "https://enolog.jp/kouenji-nomad-dengen-cafe/"
   },
   {
-    "id": "w-0287",
+    "id": "w-0286",
     "slug": "yonchome-cafe",
     "name": "Yonchome Cafe",
     "nameJa": "四丁目カフェ",
@@ -7895,7 +7867,7 @@
     "sourceUrl": "https://enolog.jp/kouenji-nomad-dengen-cafe/"
   },
   {
-    "id": "w-0288",
+    "id": "w-0287",
     "slug": "muto-coffee-roastery",
     "name": "MUTO coffee roastery",
     "nameJa": "MUTO coffee roastery",
@@ -7923,7 +7895,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-nakano-workcafe/"
   },
   {
-    "id": "w-0289",
+    "id": "w-0288",
     "slug": "blue-cafe-oz",
     "name": "Blue Cafe Oz",
     "nameJa": "青色喫茶 Oz",
@@ -7951,7 +7923,7 @@
     "sourceUrl": "https://goworkship.com/magazine/nakano-cafe-dengen-wifi/"
   },
   {
-    "id": "w-0290",
+    "id": "w-0289",
     "slug": "splendor-coffee",
     "name": "Splendor Coffee",
     "nameJa": "スプレンダーコーヒー",
@@ -7979,7 +7951,7 @@
     "sourceUrl": "https://tagata.me/kuramae-wifi-dengen/"
   },
   {
-    "id": "w-0291",
+    "id": "w-0290",
     "slug": "february-cafe",
     "name": "February Cafe",
     "nameJa": "フェブラリーカフェ",
@@ -8007,7 +7979,7 @@
     "sourceUrl": "https://tagata.me/kuramae-wifi-dengen/"
   },
   {
-    "id": "w-0292",
+    "id": "w-0291",
     "slug": "bliss-coffee",
     "name": "BLISS COFFEE",
     "nameJa": "ブリスコーヒー",
@@ -8035,7 +8007,7 @@
     "sourceUrl": "https://goworkship.com/magazine/nippori-cafe-dengen-wifi/"
   },
   {
-    "id": "w-0293",
+    "id": "w-0292",
     "slug": "yurouyu-nippori",
     "name": "Yurouyu Nippori",
     "nameJa": "友路有 日暮里店",
@@ -8063,7 +8035,7 @@
     "sourceUrl": "https://goworkship.com/magazine/nippori-cafe-dengen-wifi/"
   },
   {
-    "id": "w-0296",
+    "id": "w-0295",
     "slug": "mobacafe",
     "name": "MOBaCAFE",
     "nameJa": "モバカフェ",
@@ -8091,7 +8063,7 @@
     "sourceUrl": "https://www.timesclub.jp/sp/tanomachi_ex/tokyo/gotanda/003.html"
   },
   {
-    "id": "w-0297",
+    "id": "w-0296",
     "slug": "toner",
     "name": "TONER",
     "nameJa": "トナー",
@@ -8119,7 +8091,7 @@
     "sourceUrl": "https://www.timesclub.jp/sp/tanomachi_ex/tokyo/gotanda/003.html"
   },
   {
-    "id": "w-0298",
+    "id": "w-0297",
     "slug": "little-darling-coffee-roasters",
     "name": "Little Darling Coffee Roasters",
     "nameJa": "リトルダーリンコーヒーロースターズ",
@@ -8148,7 +8120,7 @@
     "instagram": "https://www.instagram.com/littledarling_coffeeroasters/"
   },
   {
-    "id": "w-0299",
+    "id": "w-0298",
     "slug": "garden-house-crafts",
     "name": "Garden House Crafts",
     "nameJa": "ガーデンハウスクラフツ",
@@ -8177,7 +8149,7 @@
     "instagram": "https://www.instagram.com/garden_house_crafts/"
   },
   {
-    "id": "w-0300",
+    "id": "w-0299",
     "slug": "cafe-suu",
     "name": "cafe SUU",
     "nameJa": "カフェ スー",
@@ -8205,7 +8177,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/"
   },
   {
-    "id": "w-0301",
+    "id": "w-0300",
     "slug": "lattest-sports",
     "name": "lattest sports",
     "nameJa": "ラテスト スポーツ",
@@ -8233,7 +8205,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/"
   },
   {
-    "id": "w-0302",
+    "id": "w-0301",
     "slug": "safn",
     "name": "Safn",
     "nameJa": "サフン",
@@ -8261,7 +8233,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/"
   },
   {
-    "id": "w-0303",
+    "id": "w-0302",
     "slug": "coffee-valley",
     "name": "COFFEE VALLEY",
     "nameJa": "コーヒーバレー",
@@ -8289,7 +8261,7 @@
     "sourceUrl": "https://rtrp.jp/articles/12554/"
   },
   {
-    "id": "w-0304",
+    "id": "w-0303",
     "slug": "kohikan-shimura-sakaue",
     "name": "Kohikan Shimura-sakaue",
     "nameJa": "珈琲館 志村坂上店",
@@ -8318,7 +8290,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0305",
+    "id": "w-0304",
     "slug": "komeda-coffee-tobu-shimoakatsuka",
     "name": "Komeda Coffee Tobu-Shimoakatsuka",
     "nameJa": "コメダ珈琲店 東武下赤塚駅店",
@@ -8346,7 +8318,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0306",
+    "id": "w-0305",
     "slug": "starbucks-coffee-equia-narimasu",
     "name": "Starbucks Coffee EQUiA Narimasu",
     "nameJa": "スターバックス コーヒー エキア成増店",
@@ -8375,7 +8347,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0307",
+    "id": "w-0306",
     "slug": "cafe-di-espresso-kohikan-narimasu",
     "name": "Cafe di Espresso Kohikan Narimasu",
     "nameJa": "カフェ・ド・エスプレッソ 珈琲館 成増店",
@@ -8403,7 +8375,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0308",
+    "id": "w-0307",
     "slug": "doutor-coffee-shop-narimasu-2-chome",
     "name": "Doutor Coffee Shop Narimasu 2-chome",
     "nameJa": "ドトールコーヒーショップ 成増2丁目店",
@@ -8431,7 +8403,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0309",
+    "id": "w-0308",
     "slug": "doutor-coffee-shop-shimura-sakaue",
     "name": "Doutor Coffee Shop Shimura-sakaue",
     "nameJa": "ドトールコーヒーショップ 志村坂上店",
@@ -8459,7 +8431,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0310",
+    "id": "w-0309",
     "slug": "kohikan-oyama",
     "name": "Kohikan Oyama",
     "nameJa": "珈琲館 大山店",
@@ -8487,7 +8459,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0311",
+    "id": "w-0310",
     "slug": "komeda-coffee-kameari-ekimae",
     "name": "Komeda Coffee Kameari Ekimae",
     "nameJa": "珈琲所コメダ珈琲店 亀有駅前店",
@@ -8515,7 +8487,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0312",
+    "id": "w-0311",
     "slug": "starbucks-ario-kameari",
     "name": "Starbucks Ario Kameari",
     "nameJa": "スターバックスコーヒー アリオ亀有店",
@@ -8544,7 +8516,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0313",
+    "id": "w-0312",
     "slug": "becks-coffee-shop-shin-koiwa-ekimae",
     "name": "Beck's Coffee Shop Shin-Koiwa Ekimae",
     "nameJa": "ベックスコーヒーショップ 新小岩駅前店",
@@ -8573,7 +8545,7 @@
     "instagram": "https://www.instagram.com/becks_coffee_shop/"
   },
   {
-    "id": "w-0314",
+    "id": "w-0313",
     "slug": "renoir-shin-koiwa",
     "name": "Renoir Shin-Koiwa",
     "nameJa": "喫茶室ルノアール 新小岩店",
@@ -8602,7 +8574,7 @@
     "instagram": "https://www.instagram.com/ginza_renoir_official/"
   },
   {
-    "id": "w-0315",
+    "id": "w-0314",
     "slug": "doutor-coffee-shin-koiwa-lumiere",
     "name": "Doutor Coffee Shin-Koiwa Lumiere",
     "nameJa": "ドトールコーヒーショップ 新小岩ルミエール店",
@@ -8631,7 +8603,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0316",
+    "id": "w-0315",
     "slug": "doutor-coffee-aoto-3-chome",
     "name": "Doutor Coffee Aoto 3-chome",
     "nameJa": "ドトールコーヒーショップ 青戸3丁目店",
@@ -8660,7 +8632,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0318",
+    "id": "w-0317",
     "slug": "starbucks-kanamachi-minamiguchi",
     "name": "Starbucks Kanamachi Minamiguchi",
     "nameJa": "スターバックスコーヒー 金町駅南口店",
@@ -8689,7 +8661,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0319",
+    "id": "w-0318",
     "slug": "doutor-coffee-shop-beans-akabane",
     "name": "Doutor Coffee Shop Beans Akabane",
     "nameJa": "ドトールコーヒーショップ ビーンズ赤羽店",
@@ -8717,7 +8689,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0320",
+    "id": "w-0319",
     "slug": "starbucks-coffee-aeon-style-akabane",
     "name": "Starbucks Coffee AEON Style Akabane",
     "nameJa": "スターバックス コーヒー イオンスタイル赤羽店",
@@ -8745,7 +8717,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0321",
+    "id": "w-0320",
     "slug": "starbucks-coffee-oji-ekimae",
     "name": "Starbucks Coffee Oji-ekimae",
     "nameJa": "スターバックス コーヒー 王子駅前店",
@@ -8774,7 +8746,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0322",
+    "id": "w-0321",
     "slug": "starbucks-coffee-atre-vie-tabata",
     "name": "Starbucks Coffee atre vie Tabata",
     "nameJa": "スターバックス コーヒー アトレヴィ田端店",
@@ -8802,7 +8774,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0323",
+    "id": "w-0322",
     "slug": "pronto-higashi-jujo",
     "name": "Pronto Higashi-Jujo",
     "nameJa": "プロント 東十条店",
@@ -8831,7 +8803,7 @@
     "instagram": "https://www.instagram.com/pronto___official/"
   },
   {
-    "id": "w-0324",
+    "id": "w-0323",
     "slug": "doutor-coffee-shop-higashi-jujo",
     "name": "Doutor Coffee Shop Higashi-Jujo",
     "nameJa": "ドトールコーヒーショップ 東十条店",
@@ -8860,7 +8832,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0325",
+    "id": "w-0324",
     "slug": "tomoroyu-akabane",
     "name": "Tomoroyu Akabane",
     "nameJa": "友路有 赤羽本店",
@@ -8888,7 +8860,7 @@
     "sourceUrl": "https://hamoni.jp/area/tokyo/kita/akabane/list/cafe-kissaten"
   },
   {
-    "id": "w-0326",
+    "id": "w-0325",
     "slug": "komedas-coffee-shinjuku-3-chome",
     "name": "Komeda's Coffee Shinjuku 3-chome",
     "nameJa": "コメダ珈琲店 新宿三丁目店",
@@ -8917,7 +8889,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0327",
+    "id": "w-0326",
     "slug": "komedas-coffee-shinjuku-first-west",
     "name": "Komeda's Coffee Shinjuku First West",
     "nameJa": "コメダ珈琲店 新宿ファーストウエスト店",
@@ -8945,7 +8917,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0328",
+    "id": "w-0327",
     "slug": "komedas-coffee-ikebukuro-west-exit",
     "name": "Komeda's Coffee Ikebukuro West Exit",
     "nameJa": "コメダ珈琲店 池袋西口店",
@@ -8973,7 +8945,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0329",
+    "id": "w-0328",
     "slug": "komedas-coffee-sugamo",
     "name": "Komeda's Coffee Sugamo",
     "nameJa": "コメダ珈琲店 巣鴨店",
@@ -9001,7 +8973,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0330",
+    "id": "w-0329",
     "slug": "komedas-coffee-daiwa-roynet-hotel-tokyo-kyobashi",
     "name": "Komeda's Coffee Daiwa Roynet Hotel Tokyo Kyobashi",
     "nameJa": "コメダ珈琲店 ダイワロイネットホテル東京京橋店",
@@ -9030,7 +9002,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0331",
+    "id": "w-0330",
     "slug": "komedas-coffee-ueno-hirokoji",
     "name": "Komeda's Coffee Ueno Hirokoji",
     "nameJa": "コメダ珈琲店 上野広小路店",
@@ -9058,7 +9030,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0332",
+    "id": "w-0331",
     "slug": "ueshima-coffee-kamiyacho-ekimae",
     "name": "Ueshima Coffee Kamiyacho Ekimae",
     "nameJa": "上島珈琲店 神谷町駅前店",
@@ -9087,7 +9059,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0333",
+    "id": "w-0332",
     "slug": "ueshima-coffee-kyobashi-2-chome",
     "name": "Ueshima Coffee Kyobashi 2-chome",
     "nameJa": "上島珈琲店 京橋2丁目店",
@@ -9116,7 +9088,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0334",
+    "id": "w-0333",
     "slug": "ueshima-coffee-nakameguro",
     "name": "Ueshima Coffee Nakameguro",
     "nameJa": "上島珈琲店 中目黒店",
@@ -9145,7 +9117,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0335",
+    "id": "w-0334",
     "slug": "ueshima-coffee-aoyama",
     "name": "Ueshima Coffee Aoyama",
     "nameJa": "上島珈琲店 青山店",
@@ -9174,7 +9146,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0336",
+    "id": "w-0335",
     "slug": "ueshima-coffee-koenji-kita-guchi",
     "name": "Ueshima Coffee Koenji Kita-guchi",
     "nameJa": "上島珈琲店 高円寺北口店",
@@ -9203,7 +9175,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0337",
+    "id": "w-0336",
     "slug": "ueshima-coffee-asagaya",
     "name": "Ueshima Coffee Asagaya",
     "nameJa": "上島珈琲店 阿佐ヶ谷店",
@@ -9232,7 +9204,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0338",
+    "id": "w-0337",
     "slug": "ueshima-coffee-musashi-koyama",
     "name": "Ueshima Coffee Musashi-Koyama",
     "nameJa": "上島珈琲店 武蔵小山店",
@@ -9261,7 +9233,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0339",
+    "id": "w-0338",
     "slug": "ueshima-coffee-gokokuji",
     "name": "Ueshima Coffee Gokokuji",
     "nameJa": "上島珈琲店 護国寺店",
@@ -9290,7 +9262,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0340",
+    "id": "w-0339",
     "slug": "ueshima-coffee-hiroo",
     "name": "Ueshima Coffee Hiroo",
     "nameJa": "上島珈琲店 広尾店",
@@ -9319,7 +9291,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0341",
+    "id": "w-0340",
     "slug": "ueshima-coffee-emio-shakujii-koen",
     "name": "Ueshima Coffee Emio Shakujii-koen",
     "nameJa": "上島珈琲店 エミオ石神井公園店",
@@ -9348,7 +9320,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0342",
+    "id": "w-0341",
     "slug": "ueshima-coffee-omori",
     "name": "Ueshima Coffee Omori",
     "nameJa": "上島珈琲店 大森店",
@@ -9377,7 +9349,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0343",
+    "id": "w-0342",
     "slug": "kohikan-hatanodai",
     "name": "Kohikan Hatanodai",
     "nameJa": "珈琲館 旗の台店",
@@ -9406,7 +9378,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0344",
+    "id": "w-0343",
     "slug": "kohikan-shin-itabashi",
     "name": "Kohikan Shin-Itabashi",
     "nameJa": "珈琲館 新板橋店",
@@ -9435,7 +9407,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0345",
+    "id": "w-0344",
     "slug": "kohikan-kagurazaka",
     "name": "Kohikan Kagurazaka",
     "nameJa": "珈琲館 神楽坂店",
@@ -9464,7 +9436,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0346",
+    "id": "w-0345",
     "slug": "kohikan-hamadayama",
     "name": "Kohikan Hamadayama",
     "nameJa": "珈琲館 浜田山店",
@@ -9493,7 +9465,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0347",
+    "id": "w-0346",
     "slug": "kohikan-yoga-station-building",
     "name": "Kohikan Yoga Station Building",
     "nameJa": "珈琲館 用賀駅ビル店",
@@ -9522,7 +9494,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0348",
+    "id": "w-0347",
     "slug": "kohikan-sendaimae-honten",
     "name": "Kohikan Sendaimae Honten",
     "nameJa": "珈琲館 専大前本店",
@@ -9551,7 +9523,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0349",
+    "id": "w-0348",
     "slug": "kohikan-ojima",
     "name": "Kohikan Ojima",
     "nameJa": "珈琲館 大島店",
@@ -9580,7 +9552,7 @@
     "sourceUrl": "https://search-maps.com/charge_wifi/stores/16eea71c5ee/"
   },
   {
-    "id": "w-0350",
+    "id": "w-0349",
     "slug": "kohikan-atre-takeshiba",
     "name": "Kohikan Atre Takeshiba",
     "nameJa": "珈琲館 アトレ竹芝店",
@@ -9609,7 +9581,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0351",
+    "id": "w-0350",
     "slug": "tullys-coffee-toyosu-front",
     "name": "Tully's Coffee Toyosu Front",
     "nameJa": "タリーズコーヒー 豊洲フロント店",
@@ -9638,7 +9610,7 @@
     "instagram": "https://www.instagram.com/tullyscoffeejapan/"
   },
   {
-    "id": "w-0352",
+    "id": "w-0351",
     "slug": "rostar-toyosu-front",
     "name": "R.O.STAR Toyosu Front",
     "nameJa": "アール・オー・スター 豊洲フロント店",
@@ -9666,7 +9638,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-toyosu-workcafe/"
   },
   {
-    "id": "w-0353",
+    "id": "w-0352",
     "slug": "san-marc-cafe-lalaport-toyosu",
     "name": "San Marc Cafe Lalaport Toyosu",
     "nameJa": "サンマルクカフェ ららぽーと豊洲店",
@@ -9695,7 +9667,7 @@
     "instagram": "https://www.instagram.com/saint_marc_cafe_official/"
   },
   {
-    "id": "w-0354",
+    "id": "w-0353",
     "slug": "pronto-toyosu",
     "name": "Pronto Toyosu",
     "nameJa": "プロント 豊洲店",
@@ -9724,7 +9696,7 @@
     "instagram": "https://www.instagram.com/pronto___official/"
   },
   {
-    "id": "w-0355",
+    "id": "w-0354",
     "slug": "starbucks-toyosu-foresia",
     "name": "Starbucks Toyosu Foresia",
     "nameJa": "スターバックスコーヒー 豊洲フォレシア店",
@@ -9753,7 +9725,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0356",
+    "id": "w-0355",
     "slug": "starbucks-lalaport-toyosu-3",
     "name": "Starbucks Lalaport Toyosu 3",
     "nameJa": "スターバックスコーヒー ららぽーと豊洲3店",
@@ -9782,7 +9754,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0357",
+    "id": "w-0356",
     "slug": "komeda-coffee-lalaport-toyosu",
     "name": "Komeda Coffee Lalaport Toyosu",
     "nameJa": "コメダ珈琲店 ららぽーと豊洲店",
@@ -9811,7 +9783,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0358",
+    "id": "w-0357",
     "slug": "solotime-toyosu",
     "name": "SoloTime Toyosu",
     "nameJa": "ソロタイム 豊洲店",
@@ -9839,7 +9811,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-toyosu-workcafe/"
   },
   {
-    "id": "w-0359",
+    "id": "w-0358",
     "slug": "spbs-toyosu",
     "name": "SPBS Toyosu",
     "nameJa": "SPBS TOYOSU",
@@ -9867,7 +9839,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-toyosu-workcafe/"
   },
   {
-    "id": "w-0360",
+    "id": "w-0359",
     "slug": "story-table-lalaport-toyosu",
     "name": "Story Table Lalaport Toyosu",
     "nameJa": "ストーリーテーブル 有隣堂ららぽーと豊洲店",
@@ -9895,7 +9867,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-toyosu-workcafe/"
   },
   {
-    "id": "w-0361",
+    "id": "w-0360",
     "slug": "starbucks-atre-kameido",
     "name": "Starbucks Atre Kameido",
     "nameJa": "スターバックスコーヒー アトレ亀戸店",
@@ -9923,7 +9895,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0362",
+    "id": "w-0361",
     "slug": "komeda-coffee-atre-kameido",
     "name": "Komeda Coffee Atre Kameido",
     "nameJa": "コメダ珈琲店 アトレ亀戸店",
@@ -9951,7 +9923,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0363",
+    "id": "w-0362",
     "slug": "mcdonalds-kameido",
     "name": "McDonald's Kameido",
     "nameJa": "マクドナルド 亀戸店",
@@ -9978,7 +9950,7 @@
     "sourceUrl": "https://kameido.pro/summary/ekichika-cafe/"
   },
   {
-    "id": "w-0364",
+    "id": "w-0363",
     "slug": "starbucks-kiba-ito-yokado",
     "name": "Starbucks Kiba Ito-Yokado",
     "nameJa": "スターバックスコーヒー 木場イトーヨーカドー店",
@@ -10006,7 +9978,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0365",
+    "id": "w-0364",
     "slug": "books-and-cafe-dreadnought",
     "name": "Books & Cafe Dreadnought",
     "nameJa": "ブックス&カフェ ドレッドノート",
@@ -10033,7 +10005,7 @@
     "sourceUrl": "https://www.start-line.co.jp/magazine/23ku-info/7001/"
   },
   {
-    "id": "w-0366",
+    "id": "w-0365",
     "slug": "kohikan-monzen-nakacho",
     "name": "Kohikan Monzen-nakacho",
     "nameJa": "珈琲館 門前仲町店",
@@ -10061,7 +10033,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0367",
+    "id": "w-0366",
     "slug": "tullys-coffee-ariake-garden",
     "name": "Tully's Coffee Ariake Garden",
     "nameJa": "タリーズコーヒー 有明ガーデン店",
@@ -10090,7 +10062,7 @@
     "instagram": "https://www.instagram.com/tullyscoffeejapan/"
   },
   {
-    "id": "w-0368",
+    "id": "w-0367",
     "slug": "mcdonalds-ochanomizu-sola-city",
     "name": "McDonald's Ochanomizu Sola City",
     "nameJa": "マクドナルド御茶ノ水ソラシティ店",
@@ -10118,7 +10090,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0369",
+    "id": "w-0368",
     "slug": "mcdonalds-kanda-ogawamachi",
     "name": "McDonald's Kanda Ogawamachi",
     "nameJa": "マクドナルド神田小川町店",
@@ -10146,7 +10118,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0370",
+    "id": "w-0369",
     "slug": "mcdonalds-bic-camera-akiba",
     "name": "McDonald's Bic Camera AKIBA",
     "nameJa": "マクドナルド ビックカメラAKIBA店",
@@ -10174,7 +10146,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0371",
+    "id": "w-0370",
     "slug": "mcdonalds-akasaka-mitsuke",
     "name": "McDonald's Akasaka-mitsuke",
     "nameJa": "マクドナルド赤坂見附店",
@@ -10202,7 +10174,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0372",
+    "id": "w-0371",
     "slug": "mcdonalds-roppongi-station",
     "name": "McDonald's Roppongi Station",
     "nameJa": "マクドナルド六本木駅店",
@@ -10230,7 +10202,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0373",
+    "id": "w-0372",
     "slug": "mcdonalds-odaiba-decks",
     "name": "McDonald's Odaiba Decks",
     "nameJa": "マクドナルドお台場デックス店",
@@ -10258,7 +10230,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0374",
+    "id": "w-0373",
     "slug": "mcdonalds-hiroo",
     "name": "McDonald's Hiroo",
     "nameJa": "マクドナルド広尾店",
@@ -10286,7 +10258,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0375",
+    "id": "w-0374",
     "slug": "mcdonalds-shibuya-miyashita-park",
     "name": "McDonald's Shibuya MIYASHITA PARK",
     "nameJa": "マクドナルド渋谷MIYASHITAPARK店",
@@ -10314,7 +10286,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0376",
+    "id": "w-0375",
     "slug": "mcdonalds-seibu-shinjuku-ekimae",
     "name": "McDonald's Seibu-Shinjuku Ekimae",
     "nameJa": "マクドナルド西武新宿駅前店",
@@ -10342,7 +10314,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0377",
+    "id": "w-0376",
     "slug": "mcdonalds-higashi-shinjuku-ekimae",
     "name": "McDonald's Higashi-Shinjuku Ekimae",
     "nameJa": "マクドナルド東新宿駅前店",
@@ -10370,7 +10342,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0378",
+    "id": "w-0377",
     "slug": "mcdonalds-jr-shinjuku-south-exit",
     "name": "McDonald's JR Shinjuku South Exit",
     "nameJa": "マクドナルドJR新宿南口店",
@@ -10398,7 +10370,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0379",
+    "id": "w-0378",
     "slug": "mcdonalds-shin-okubo",
     "name": "McDonald's Shin-Okubo",
     "nameJa": "マクドナルド新大久保店",
@@ -10426,7 +10398,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0380",
+    "id": "w-0379",
     "slug": "mcdonalds-hatanodai",
     "name": "McDonald's Hatanodai",
     "nameJa": "マクドナルド旗の台店",
@@ -10454,7 +10426,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0381",
+    "id": "w-0380",
     "slug": "mcdonalds-daiichi-keihin-samezu",
     "name": "McDonald's Daiichi-Keihin Samezu",
     "nameJa": "マクドナルド第一京浜鮫洲店",
@@ -10482,7 +10454,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0382",
+    "id": "w-0381",
     "slug": "mcdonalds-kamata-east-exit",
     "name": "McDonald's Kamata East Exit",
     "nameJa": "マクドナルド蒲田東口店",
@@ -10510,7 +10482,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0383",
+    "id": "w-0382",
     "slug": "mcdonalds-kojiya-ekimae",
     "name": "McDonald's Kojiya Ekimae",
     "nameJa": "マクドナルド糀谷駅前店",
@@ -10538,7 +10510,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0384",
+    "id": "w-0383",
     "slug": "mcdonalds-shimokitazawa",
     "name": "McDonald's Shimokitazawa",
     "nameJa": "マクドナルド下北沢店",
@@ -10566,7 +10538,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0385",
+    "id": "w-0384",
     "slug": "mcdonalds-kyodo-ekimae",
     "name": "McDonald's Kyodo Ekimae",
     "nameJa": "マクドナルド経堂駅前店",
@@ -10594,7 +10566,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0386",
+    "id": "w-0385",
     "slug": "mcdonalds-asagaya",
     "name": "McDonald's Asagaya",
     "nameJa": "マクドナルド阿佐ヶ谷店",
@@ -10622,7 +10594,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0387",
+    "id": "w-0386",
     "slug": "mcdonalds-ogikubo-west-exit",
     "name": "McDonald's Ogikubo West Exit",
     "nameJa": "マクドナルド荻窪西口店",
@@ -10650,7 +10622,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0388",
+    "id": "w-0387",
     "slug": "mcdonalds-nogata",
     "name": "McDonald's Nogata",
     "nameJa": "マクドナルド野方店",
@@ -10678,7 +10650,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0389",
+    "id": "w-0388",
     "slug": "mcdonalds-ekoda-ekimae",
     "name": "McDonald's Ekoda Ekimae",
     "nameJa": "マクドナルド江古田駅前店",
@@ -10706,7 +10678,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0390",
+    "id": "w-0389",
     "slug": "mcdonalds-oizumi-gakuen",
     "name": "McDonald's Oizumi-Gakuen",
     "nameJa": "マクドナルド大泉学園店",
@@ -10734,7 +10706,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0392",
+    "id": "w-0391",
     "slug": "mcdonalds-sunshine-city-alta",
     "name": "McDonald's Sunshine City ALTA",
     "nameJa": "マクドナルドサンシャインシティALTA店",
@@ -10762,7 +10734,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0393",
+    "id": "w-0392",
     "slug": "mcdonalds-uguisudani-north-exit",
     "name": "McDonald's Uguisudani North Exit",
     "nameJa": "マクドナルド鶯谷北口店",
@@ -10790,7 +10762,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0394",
+    "id": "w-0393",
     "slug": "mcdonalds-inaricho-ekimae",
     "name": "McDonald's Inaricho Ekimae",
     "nameJa": "マクドナルド稲荷町駅前店",
@@ -10818,7 +10790,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0395",
+    "id": "w-0394",
     "slug": "mcdonalds-minamisunamachi",
     "name": "McDonald's Minamisunamachi",
     "nameJa": "マクドナルド南砂町店",
@@ -10846,7 +10818,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0396",
+    "id": "w-0395",
     "slug": "mcdonalds-toyosu-ekimae",
     "name": "McDonald's Toyosu Ekimae",
     "nameJa": "マクドナルド豊洲駅前店",
@@ -10874,7 +10846,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0397",
+    "id": "w-0396",
     "slug": "mcdonalds-takashimadaira-ekimae",
     "name": "McDonald's Takashimadaira Ekimae",
     "nameJa": "マクドナルド高島平駅前店",
@@ -10902,7 +10874,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0398",
+    "id": "w-0397",
     "slug": "mcdonalds-shin-koiwa-south-exit",
     "name": "McDonald's Shin-Koiwa South Exit",
     "nameJa": "マクドナルド新小岩南口店",
@@ -10930,7 +10902,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0399",
+    "id": "w-0398",
     "slug": "mcdonalds-komagome-south-exit",
     "name": "McDonald's Komagome South Exit",
     "nameJa": "マクドナルド駒込駅南口店",
@@ -10958,7 +10930,7 @@
     "sourceUrl": "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/"
   },
   {
-    "id": "w-0401",
+    "id": "w-0400",
     "slug": "frames-nakameguro",
     "name": "FRAMES Nakameguro",
     "nameJa": "FRAMES 中目黒店",
@@ -10986,7 +10958,7 @@
     "sourceUrl": "https://goworkship.com/magazine/nakameguro-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0402",
+    "id": "w-0401",
     "slug": "open-nakameguro",
     "name": "Open Nakameguro",
     "nameJa": "OPEN NAKAMEGURO",
@@ -11014,7 +10986,7 @@
     "sourceUrl": "https://goworkship.com/magazine/nakameguro-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0403",
+    "id": "w-0402",
     "slug": "podium-cafe",
     "name": "Podium Cafe",
     "nameJa": "ポディウムカフェ",
@@ -11042,7 +11014,7 @@
     "sourceUrl": "https://goworkship.com/magazine/nakameguro-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0404",
+    "id": "w-0403",
     "slug": "starbucks-coffee-nakameguro-gt-tower",
     "name": "Starbucks Coffee Nakameguro GT Tower",
     "nameJa": "スターバックスコーヒー 中目黒GTタワー店",
@@ -11071,7 +11043,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0405",
+    "id": "w-0404",
     "slug": "starbucks-coffee-nakameguro-tsutaya-bookstore",
     "name": "Starbucks Coffee Nakameguro Tsutaya Bookstore",
     "nameJa": "スターバックスコーヒー 中目黒蔦屋書店",
@@ -11100,7 +11072,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0406",
+    "id": "w-0405",
     "slug": "freshness-burger-nakameguro-ekimae",
     "name": "Freshness Burger Nakameguro Ekimae",
     "nameJa": "フレッシュネスバーガー 中目黒駅前店",
@@ -11128,7 +11100,7 @@
     "sourceUrl": "https://goworkship.com/magazine/nakameguro-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0407",
+    "id": "w-0406",
     "slug": "roju-cafe",
     "name": "Roju Cafe",
     "nameJa": "ROJU CAFE",
@@ -11156,7 +11128,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-nakameguro-workcafe/"
   },
   {
-    "id": "w-0408",
+    "id": "w-0407",
     "slug": "good-sound-coffee-nakameguro",
     "name": "Good Sound Coffee Nakameguro",
     "nameJa": "GOOD SOUND COFFEE 中目黒店",
@@ -11185,7 +11157,7 @@
     "instagram": "https://www.instagram.com/goodsoundcoffee_nakameguro/"
   },
   {
-    "id": "w-0409",
+    "id": "w-0408",
     "slug": "alpha-beta-coffee-club-jiyugaoka",
     "name": "Alpha Beta Coffee Club Jiyugaoka",
     "nameJa": "ALPHA BETA COFFEE CLUB 自由が丘駅前店",
@@ -11214,7 +11186,7 @@
     "instagram": "https://www.instagram.com/abccoffeeclubjiyugaoka/"
   },
   {
-    "id": "w-0410",
+    "id": "w-0409",
     "slug": "onibus-coffee-jiyugaoka",
     "name": "Onibus Coffee Jiyugaoka",
     "nameJa": "ONIBUS COFFEE 自由が丘店",
@@ -11243,7 +11215,7 @@
     "instagram": "https://www.instagram.com/onibuscoffee_jiyugaoka/"
   },
   {
-    "id": "w-0411",
+    "id": "w-0410",
     "slug": "latte-graphic-jiyugaoka",
     "name": "Latte Graphic Jiyugaoka",
     "nameJa": "LATTE GRAPHIC 自由が丘店",
@@ -11271,7 +11243,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-jiyuugaoka-workcafe/"
   },
   {
-    "id": "w-0412",
+    "id": "w-0411",
     "slug": "doutor-coffee-jiyugaoka-marie-claire-street",
     "name": "Doutor Coffee Jiyugaoka Marie-Claire Street",
     "nameJa": "ドトールコーヒーショップ 自由が丘マリクレール通り店",
@@ -11300,7 +11272,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0415",
+    "id": "w-0414",
     "slug": "bunkitsu-roppongi",
     "name": "Bunkitsu Roppongi",
     "nameJa": "文喫 六本木",
@@ -11329,7 +11301,7 @@
     "instagram": "https://www.instagram.com/bunkitsu_roppongi/"
   },
   {
-    "id": "w-0416",
+    "id": "w-0415",
     "slug": "verve-coffee-roasters-roppongi",
     "name": "Verve Coffee Roasters Roppongi",
     "nameJa": "ヴァーヴ コーヒー ロースターズ 六本木",
@@ -11358,7 +11330,7 @@
     "instagram": "https://www.instagram.com/vervecoffeeroastersjapan/"
   },
   {
-    "id": "w-0417",
+    "id": "w-0416",
     "slug": "common-roppongi",
     "name": "Common Roppongi",
     "nameJa": "コモン 六本木",
@@ -11386,7 +11358,7 @@
     "sourceUrl": "https://gonetravellingproductions.com/2024/08/23/work-friendly-cafes-in-minato-city/"
   },
   {
-    "id": "w-0418",
+    "id": "w-0417",
     "slug": "renoir-roppongi-lapiros",
     "name": "Renoir Roppongi Lapiros",
     "nameJa": "喫茶室ルノアール 六本木ラピロス店",
@@ -11415,7 +11387,7 @@
     "instagram": "https://www.instagram.com/ginza_renoir_official/"
   },
   {
-    "id": "w-0419",
+    "id": "w-0418",
     "slug": "park6",
     "name": "PARK6",
     "nameJa": "PARK6 powered by bondolfi boncaffe",
@@ -11443,7 +11415,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-roppongi-workcafe/"
   },
   {
-    "id": "w-0420",
+    "id": "w-0419",
     "slug": "starbucks-roppongi-hills-west-walk",
     "name": "Starbucks Roppongi Hills West Walk",
     "nameJa": "スターバックスコーヒー 六本木ヒルズ ウエストウォーク店",
@@ -11472,7 +11444,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0421",
+    "id": "w-0420",
     "slug": "streamer-coffee-company-azabu-juban",
     "name": "Streamer Coffee Company Azabu-Juban",
     "nameJa": "STREAMER COFFEE COMPANY 麻布十番",
@@ -11501,7 +11473,7 @@
     "instagram": "https://www.instagram.com/streamercoffeecompany/"
   },
   {
-    "id": "w-0422",
+    "id": "w-0421",
     "slug": "starbucks-azabu-juban",
     "name": "Starbucks Azabu-Juban",
     "nameJa": "スターバックスコーヒー 麻布十番店",
@@ -11530,7 +11502,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0423",
+    "id": "w-0422",
     "slug": "ueshima-coffee-ten-azabu-juban",
     "name": "Ueshima Coffee Ten Azabu-Juban",
     "nameJa": "上島珈琲店 麻布十番店",
@@ -11559,7 +11531,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0424",
+    "id": "w-0423",
     "slug": "the-core-kitchenspace",
     "name": "The Core Kitchen/Space",
     "nameJa": "THE CORE KITCHEN/SPACE",
@@ -11587,7 +11559,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-shinbashi-workcafe/"
   },
   {
-    "id": "w-0425",
+    "id": "w-0424",
     "slug": "logi-cafe",
     "name": "Logi Cafe",
     "nameJa": "ロジカフェ",
@@ -11615,7 +11587,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-shinbashi-workcafe/"
   },
   {
-    "id": "w-0426",
+    "id": "w-0425",
     "slug": "excelsior-caffe-shimbashi-2-chome",
     "name": "Excelsior Caffe Shimbashi 2-chome",
     "nameJa": "エクセルシオールカフェ 新橋2丁目店",
@@ -11644,7 +11616,7 @@
     "instagram": "https://www.instagram.com/excelsiorcaffe_official/"
   },
   {
-    "id": "w-0427",
+    "id": "w-0426",
     "slug": "renoir-shimbashi-shiodome-guchi-ekimae",
     "name": "Renoir Shimbashi Shiodome-guchi Ekimae",
     "nameJa": "喫茶室ルノアール 新橋汐留口駅前店",
@@ -11673,7 +11645,7 @@
     "instagram": "https://www.instagram.com/ginza_renoir_official/"
   },
   {
-    "id": "w-0428",
+    "id": "w-0427",
     "slug": "accea-cafe-tamachi",
     "name": "Accea Cafe Tamachi",
     "nameJa": "アクセアカフェ 田町店",
@@ -11701,7 +11673,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-tamachi-workcafe/"
   },
   {
-    "id": "w-0429",
+    "id": "w-0428",
     "slug": "starbucks-tamachi-tower",
     "name": "Starbucks Tamachi Tower",
     "nameJa": "スターバックスコーヒー 田町タワー店",
@@ -11730,7 +11702,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0430",
+    "id": "w-0429",
     "slug": "cafe-notanova-nakano",
     "name": "Cafe notanova Nakano",
     "nameJa": "カフェ ノタノヴァ 中野店",
@@ -11758,7 +11730,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-nakano-workcafe/"
   },
   {
-    "id": "w-0431",
+    "id": "w-0430",
     "slug": "excelsior-caffe-nakano-sunmall",
     "name": "Excelsior Caffe Nakano Sunmall",
     "nameJa": "エクセルシオールカフェ 中野サンモール店",
@@ -11787,7 +11759,7 @@
     "instagram": "https://www.instagram.com/excelsiorcaffe_official/"
   },
   {
-    "id": "w-0432",
+    "id": "w-0431",
     "slug": "cafe-veloce-nakano-south-exit",
     "name": "Cafe Veloce Nakano South Exit",
     "nameJa": "カフェ・ベローチェ 中野駅南口店",
@@ -11816,7 +11788,7 @@
     "instagram": "https://www.instagram.com/cafe.veloce/"
   },
   {
-    "id": "w-0433",
+    "id": "w-0432",
     "slug": "starbucks-nakano-dori",
     "name": "Starbucks Nakano-dori",
     "nameJa": "スターバックス 中野通り店",
@@ -11845,7 +11817,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0434",
+    "id": "w-0433",
     "slug": "starbucks-nakano-central-park",
     "name": "Starbucks Nakano Central Park",
     "nameJa": "スターバックス 中野セントラルパーク店",
@@ -11874,7 +11846,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0435",
+    "id": "w-0434",
     "slug": "kissashitsu-renoir-nakano-north-exit",
     "name": "Kissashitsu Renoir Nakano North Exit",
     "nameJa": "喫茶室ルノアール 中野北口店",
@@ -11903,7 +11875,7 @@
     "instagram": "https://www.instagram.com/ginza_renoir_official/"
   },
   {
-    "id": "w-0436",
+    "id": "w-0435",
     "slug": "kissashitsu-renoir-nakano-south-exit-ekimae",
     "name": "Kissashitsu Renoir Nakano South Exit Ekimae",
     "nameJa": "喫茶室ルノアール 中野南口駅前店",
@@ -11932,7 +11904,7 @@
     "instagram": "https://www.instagram.com/ginza_renoir_official/"
   },
   {
-    "id": "w-0437",
+    "id": "w-0436",
     "slug": "komedas-coffee-marui-nakano",
     "name": "Komeda's Coffee Marui Nakano",
     "nameJa": "コメダ珈琲店 丸井中野店",
@@ -11961,7 +11933,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0438",
+    "id": "w-0437",
     "slug": "tops-keys-cafe-nakano",
     "name": "Top's Key's Cafe Nakano",
     "nameJa": "トップスキーズカフェ 中野店",
@@ -11989,7 +11961,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-nakano-workcafe/"
   },
   {
-    "id": "w-0439",
+    "id": "w-0438",
     "slug": "clochette-cafe",
     "name": "Clochette Cafe",
     "nameJa": "クロシェット カフェ",
@@ -12017,7 +11989,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-nakano-workcafe/"
   },
   {
-    "id": "w-0440",
+    "id": "w-0439",
     "slug": "cafe-dan-nakano-broadway",
     "name": "Cafe Dan Nakano Broadway",
     "nameJa": "珈琲館 談 中野ブロードウェイ店",
@@ -12045,7 +12017,7 @@
     "sourceUrl": "https://tabi-zemi.com/tokyo_cafe/"
   },
   {
-    "id": "w-0443",
+    "id": "w-0442",
     "slug": "becks-coffee-shop-higashi-nakano",
     "name": "Beck's Coffee Shop Higashi-Nakano",
     "nameJa": "ベックスコーヒーショップ 東中野店",
@@ -12073,7 +12045,7 @@
     "instagram": "https://www.instagram.com/becks_coffee_shop/"
   },
   {
-    "id": "w-0444",
+    "id": "w-0443",
     "slug": "doutor-coffee-oizumi-gakuen-north-exit",
     "name": "Doutor Coffee Oizumi-gakuen North Exit",
     "nameJa": "ドトールコーヒーショップ 大泉学園北口店",
@@ -12101,7 +12073,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0445",
+    "id": "w-0444",
     "slug": "doutor-coffee-seibu-oizumi-gakuen",
     "name": "Doutor Coffee Seibu Oizumi-gakuen",
     "nameJa": "ドトールコーヒーショップ 西武大泉学園駅店",
@@ -12129,7 +12101,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0446",
+    "id": "w-0445",
     "slug": "komedas-coffee-oizumi-gakuen",
     "name": "Komeda's Coffee Oizumi-gakuen",
     "nameJa": "コメダ珈琲店 大泉学園店",
@@ -12157,7 +12129,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0448",
+    "id": "w-0447",
     "slug": "tullys-coffee-shakujii-koen",
     "name": "Tully's Coffee Shakujii-koen",
     "nameJa": "タリーズコーヒー 石神井公園店",
@@ -12185,7 +12157,7 @@
     "instagram": "https://www.instagram.com/tullyscoffeejapan/"
   },
   {
-    "id": "w-0449",
+    "id": "w-0448",
     "slug": "doutor-coffee-hikarigaoka",
     "name": "Doutor Coffee Hikarigaoka",
     "nameJa": "ドトールコーヒーショップ 光が丘店",
@@ -12213,7 +12185,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0450",
+    "id": "w-0449",
     "slug": "starbucks-coffee-hikarigaoka-ima",
     "name": "Starbucks Coffee Hikarigaoka IMA",
     "nameJa": "スターバックスコーヒー 光が丘IMA店",
@@ -12241,7 +12213,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0452",
+    "id": "w-0451",
     "slug": "caffe-ciao-presso-abeno-harukas",
     "name": "Caffe Ciao Presso Abeno Harukas",
     "nameJa": "カフェ チャオプレッソ あべのハルカス店",
@@ -12269,7 +12241,7 @@
     "sourceUrl": "https://ciaopresso.com/shop/"
   },
   {
-    "id": "w-0453",
+    "id": "w-0452",
     "slug": "ciao-presso-and-cookhouse-abenobashi-east-exit",
     "name": "Ciao Presso & Cookhouse Abenobashi East Exit",
     "nameJa": "チャオプレッソ＆クックハウス あべの橋駅東口店",
@@ -12297,7 +12269,7 @@
     "sourceUrl": "https://ciaopresso.com/shop/"
   },
   {
-    "id": "w-0454",
+    "id": "w-0453",
     "slug": "ciao-presso-and-cookhouse-abenobashi-west-exit",
     "name": "Ciao Presso & Cookhouse Abenobashi West Exit",
     "nameJa": "チャオプレッソ＆クックハウス あべの橋駅西口店",
@@ -12325,7 +12297,7 @@
     "sourceUrl": "https://ciaopresso.com/shop/"
   },
   {
-    "id": "w-0455",
+    "id": "w-0454",
     "slug": "mcdonalds-abeno-hoop",
     "name": "McDonald's Abeno Hoop",
     "nameJa": "マクドナルド あべのHoop店",
@@ -12354,7 +12326,7 @@
     "sourceUrl": "https://map.mcdonalds.co.jp/map/27758"
   },
   {
-    "id": "w-0456",
+    "id": "w-0455",
     "slug": "kohikan-tennoji",
     "name": "Kohikan Tennoji",
     "nameJa": "珈琲館 天王寺店",
@@ -12382,7 +12354,7 @@
     "sourceUrl": "https://c-united.co.jp/store/detail/086009/"
   },
   {
-    "id": "w-0457",
+    "id": "w-0456",
     "slug": "komedas-coffee-abeno",
     "name": "Komeda's Coffee Abeno",
     "nameJa": "コメダ珈琲店 あべの店",
@@ -12411,7 +12383,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/tennoji/"
   },
   {
-    "id": "w-0458",
+    "id": "w-0457",
     "slug": "hollys-cafe-abeno-hoop",
     "name": "Holly's Cafe Abeno Hoop",
     "nameJa": "ホリーズカフェ あべのHoop店",
@@ -12440,7 +12412,7 @@
     "sourceUrl": "https://hollys-corp.jp/shop/o_hoop/"
   },
   {
-    "id": "w-0459",
+    "id": "w-0458",
     "slug": "ucc-cafe-plaza-kintetsu-abeno-harukas",
     "name": "UCC Cafe Plaza Kintetsu Abeno Harukas",
     "nameJa": "UCCカフェプラザ 近鉄あべのハルカス店",
@@ -12468,7 +12440,7 @@
     "sourceUrl": "https://vokka.jp/19896"
   },
   {
-    "id": "w-0460",
+    "id": "w-0459",
     "slug": "shimatoneriko-rojiura-coffee-roaster",
     "name": "Shimatoneriko Rojiura Coffee Roaster",
     "nameJa": "SHIMATONERIKO 路地裏 COFFEE ROASTER",
@@ -12497,7 +12469,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/tennoji/"
   },
   {
-    "id": "w-0461",
+    "id": "w-0460",
     "slug": "grant-kopi",
     "name": "Grant Kopi",
     "nameJa": "Grant Kopi",
@@ -12525,7 +12497,7 @@
     "sourceUrl": "https://www.nap-camp.com/mag/50818"
   },
   {
-    "id": "w-0462",
+    "id": "w-0461",
     "slug": "kaikatsu-club-abeno-tennoji-ekimae",
     "name": "Kaikatsu Club Abeno Tennoji Ekimae",
     "nameJa": "快活CLUB あべの天王寺駅前店",
@@ -12554,7 +12526,7 @@
     "sourceUrl": "https://www.kaikatsu.jp/shop/detail/20720.html"
   },
   {
-    "id": "w-0463",
+    "id": "w-0462",
     "slug": "kaikatsu-club-abeno-tennoji-ekimae-no-2",
     "name": "Kaikatsu Club Abeno Tennoji Ekimae No. 2",
     "nameJa": "快活CLUB あべの天王寺駅前2号店",
@@ -12582,7 +12554,7 @@
     "sourceUrl": "https://www.kaikatsu.jp/shop/detail/20946.html"
   },
   {
-    "id": "w-0464",
+    "id": "w-0463",
     "slug": "starbucks-coffee-abeno-hoop",
     "name": "Starbucks Coffee Abeno Hoop",
     "nameJa": "スターバックス コーヒー あべのHoop店",
@@ -12611,7 +12583,7 @@
     "sourceUrl": "https://www.h9v.net/%E3%81%82%E3%81%B9%E3%81%AEhoop%E5%BA%97/"
   },
   {
-    "id": "w-0465",
+    "id": "w-0464",
     "slug": "starbucks-coffee-kintetsu-abeno-harukas",
     "name": "Starbucks Coffee Kintetsu Abeno Harukas",
     "nameJa": "スターバックス コーヒー 近鉄あべのハルカス店",
@@ -12640,7 +12612,7 @@
     "sourceUrl": "https://www.h9v.net/%E8%BF%91%E9%89%84%E3%81%82%E3%81%B9%E3%81%AE%E3%83%8F%E3%83%AB%E3%82%AB%E3%82%B9%E5%BA%97/"
   },
   {
-    "id": "w-0466",
+    "id": "w-0465",
     "slug": "saint-marc-cafe-and-cha-abeno-qs-mall",
     "name": "Saint Marc Cafe & Cha Abeno Q's Mall",
     "nameJa": "サンマルクカフェ＆茶 あべのキューズモール",
@@ -12669,7 +12641,7 @@
     "sourceUrl": "https://www.saint-marc-hd.com/saintmarccafe/shop/987/"
   },
   {
-    "id": "w-0467",
+    "id": "w-0466",
     "slug": "doutor-coffee-shop-honmachi",
     "name": "Doutor Coffee Shop Honmachi",
     "nameJa": "ドトールコーヒーショップ 本町店",
@@ -12697,7 +12669,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=2010452"
   },
   {
-    "id": "w-0468",
+    "id": "w-0467",
     "slug": "excelsior-caffe-sakaisuji-honmachi",
     "name": "Excelsior Caffe Sakaisuji-Honmachi",
     "nameJa": "エクセルシオール カフェ 堺筋本町店",
@@ -12725,7 +12697,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=5000170"
   },
   {
-    "id": "w-0469",
+    "id": "w-0468",
     "slug": "keys-cafe-osaka-honmachi",
     "name": "KEY'S CAFE Osaka Honmachi",
     "nameJa": "キーズカフェ（KEY'S CAFE）大阪本町店",
@@ -12752,7 +12724,7 @@
     "sourceUrl": "https://onthe.osaka/column/6622"
   },
   {
-    "id": "w-0470",
+    "id": "w-0469",
     "slug": "komedas-coffee-osaka-honmachi",
     "name": "Komeda's Coffee Osaka Honmachi",
     "nameJa": "コメダ珈琲店 大阪本町店",
@@ -12780,7 +12752,7 @@
     "sourceUrl": "https://onthe.osaka/column/6622"
   },
   {
-    "id": "w-0471",
+    "id": "w-0470",
     "slug": "fff-coffee",
     "name": "FFF Coffee",
     "nameJa": "FFF Coffee",
@@ -12807,7 +12779,7 @@
     "sourceUrl": "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
   },
   {
-    "id": "w-0472",
+    "id": "w-0471",
     "slug": "accea-cafe-honmachi",
     "name": "Accea Cafe Honmachi",
     "nameJa": "アクセアカフェ 本町店",
@@ -12834,7 +12806,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-honamachi-workcafe/"
   },
   {
-    "id": "w-0473",
+    "id": "w-0472",
     "slug": "excelsior-caffe-shinsaibashi",
     "name": "Excelsior Caffe Shinsaibashi",
     "nameJa": "エクセルシオール カフェ 心斎橋店",
@@ -12862,7 +12834,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=5000097"
   },
   {
-    "id": "w-0474",
+    "id": "w-0473",
     "slug": "doutor-coffee-shop-kita-shinsaibashi",
     "name": "Doutor Coffee Shop Kita-Shinsaibashi",
     "nameJa": "ドトールコーヒーショップ 北心斎橋店",
@@ -12890,7 +12862,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=2010124"
   },
   {
-    "id": "w-0475",
+    "id": "w-0474",
     "slug": "doutor-coffee-shop-shinsaibashi-1-chome",
     "name": "Doutor Coffee Shop Shinsaibashi 1-chome",
     "nameJa": "ドトールコーヒーショップ 心斎橋１丁目店",
@@ -12918,7 +12890,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=2010410"
   },
   {
-    "id": "w-0476",
+    "id": "w-0475",
     "slug": "doutor-coffee-shop-subway-shinsaibashi-station",
     "name": "Doutor Coffee Shop Subway Shinsaibashi Station",
     "nameJa": "ドトールコーヒーショップ 地下鉄心斎橋駅店",
@@ -12946,7 +12918,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=2012424"
   },
   {
-    "id": "w-0477",
+    "id": "w-0476",
     "slug": "ueshima-coffee-ten-shinsaibashi",
     "name": "Ueshima Coffee Ten Shinsaibashi",
     "nameJa": "上島珈琲店 心斎橋店",
@@ -12974,7 +12946,7 @@
     "sourceUrl": "https://shop.ufs.co.jp/ufs/spot/detail?code=3621"
   },
   {
-    "id": "w-0478",
+    "id": "w-0477",
     "slug": "self-cafe-shinsaibashi-tokyu-building",
     "name": "Self Cafe Shinsaibashi Tokyu Building",
     "nameJa": "セルフカフェ心斎橋東急ビル店",
@@ -13002,7 +12974,7 @@
     "sourceUrl": "https://selfcafe.jp/shinsaibashitokyuubiru/"
   },
   {
-    "id": "w-0479",
+    "id": "w-0478",
     "slug": "oshigoto-cafe-shinsaibashi",
     "name": "Oshigoto Cafe Shinsaibashi",
     "nameJa": "おしごとカフェ心斎橋",
@@ -13030,7 +13002,7 @@
     "sourceUrl": "https://www.tasru-media.com/cafe_space/3812/"
   },
   {
-    "id": "w-0480",
+    "id": "w-0479",
     "slug": "saturdays-nyc-osaka",
     "name": "Saturdays NYC Osaka",
     "nameJa": "SATURDAYS NYC OSAKA",
@@ -13058,7 +13030,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-shinsaibashi-workcafe/"
   },
   {
-    "id": "w-0481",
+    "id": "w-0480",
     "slug": "planet3rd-shinsaibashi",
     "name": "Planet3rd Shinsaibashi",
     "nameJa": "Planet3rd 心斎橋店",
@@ -13086,7 +13058,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-shinsaibashi-workcafe/"
   },
   {
-    "id": "w-0482",
+    "id": "w-0481",
     "slug": "brooklyn-parlor-osaka",
     "name": "Brooklyn Parlor Osaka",
     "nameJa": "BROOKLYN PARLOR OSAKA",
@@ -13114,7 +13086,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-shinsaibashi-workcafe/"
   },
   {
-    "id": "w-0483",
+    "id": "w-0482",
     "slug": "doutor-coffee-shop-namba",
     "name": "Doutor Coffee Shop Namba",
     "nameJa": "ドトールコーヒーショップ 難波店",
@@ -13142,7 +13114,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=2011955"
   },
   {
-    "id": "w-0484",
+    "id": "w-0483",
     "slug": "doutor-coffee-shop-subway-yodoyabashi-station",
     "name": "Doutor Coffee Shop Subway Yodoyabashi Station",
     "nameJa": "ドトールコーヒーショップ 地下鉄淀屋橋駅店",
@@ -13170,7 +13142,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=2012002"
   },
   {
-    "id": "w-0485",
+    "id": "w-0484",
     "slug": "cafe-lexel-midosuji-yodoyabashi",
     "name": "Cafe Lexel Midosuji Yodoyabashi",
     "nameJa": "カフェ レクセル 御堂筋淀屋橋店",
@@ -13198,7 +13170,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=5000263"
   },
   {
-    "id": "w-0486",
+    "id": "w-0485",
     "slug": "ueshima-coffee-ten-osaka-stock-exchange",
     "name": "Ueshima Coffee Ten Osaka Stock Exchange",
     "nameJa": "上島珈琲店 大阪証券取引所店",
@@ -13226,7 +13198,7 @@
     "sourceUrl": "https://shop.ufs.co.jp/ufs/spot/detail?code=3615"
   },
   {
-    "id": "w-0487",
+    "id": "w-0486",
     "slug": "cafe-veloce-yodoyabashi",
     "name": "Cafe Veloce Yodoyabashi",
     "nameJa": "カフェ・ベローチェ 淀屋橋店",
@@ -13254,7 +13226,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/yodoyabashi/"
   },
   {
-    "id": "w-0488",
+    "id": "w-0487",
     "slug": "tullys-coffee-yodoyabashi",
     "name": "Tully's Coffee Yodoyabashi",
     "nameJa": "タリーズコーヒー 淀屋橋店",
@@ -13282,7 +13254,7 @@
     "sourceUrl": "https://shop.tullys.co.jp/detail/1000065"
   },
   {
-    "id": "w-0489",
+    "id": "w-0488",
     "slug": "sarutahiko-coffee-yodoyabashi-station",
     "name": "Sarutahiko Coffee Yodoyabashi Station",
     "nameJa": "猿田彦珈琲 淀屋橋駅店",
@@ -13310,7 +13282,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/yodoyabashi/"
   },
   {
-    "id": "w-0490",
+    "id": "w-0489",
     "slug": "brooklyn-roasting-company-kitahama",
     "name": "Brooklyn Roasting Company Kitahama",
     "nameJa": "BROOKLYN ROASTING COMPANY Kitahama",
@@ -13338,7 +13310,7 @@
     "sourceUrl": "https://delicious-experience.info/yodoyabashi-powercafe/"
   },
   {
-    "id": "w-0491",
+    "id": "w-0490",
     "slug": "sot-coffee-roaster-osaka-tenmabashi",
     "name": "SOT COFFEE ROASTER Osaka Tenmabashi",
     "nameJa": "SOT COFFEE ROASTER 大阪天満橋",
@@ -13366,7 +13338,7 @@
     "sourceUrl": "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
   },
   {
-    "id": "w-0492",
+    "id": "w-0491",
     "slug": "shrock-coffee",
     "name": "sh:rock coffee",
     "nameJa": "sh:rock coffee",
@@ -13394,7 +13366,7 @@
     "sourceUrl": "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
   },
   {
-    "id": "w-0493",
+    "id": "w-0492",
     "slug": "doutor-coffee-shop-tenmabashi-omm-building",
     "name": "Doutor Coffee Shop Tenmabashi OMM Building",
     "nameJa": "ドトールコーヒーショップ 天満橋ＯＭＭビル店",
@@ -13422,7 +13394,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=2010929"
   },
   {
-    "id": "w-0494",
+    "id": "w-0493",
     "slug": "self-cafe-tanimachi-9-chome",
     "name": "Self Cafe Tanimachi 9-chome",
     "nameJa": "セルフカフェ 谷町九丁目店",
@@ -13450,7 +13422,7 @@
     "sourceUrl": "https://selfcafe.jp/tanimachi9choume/"
   },
   {
-    "id": "w-0495",
+    "id": "w-0494",
     "slug": "kohikan-tamatsukuri",
     "name": "Kohikan Tamatsukuri",
     "nameJa": "珈琲館 玉造店",
@@ -13477,7 +13449,7 @@
     "sourceUrl": "https://c-united.co.jp/store/detail/085009/"
   },
   {
-    "id": "w-0496",
+    "id": "w-0495",
     "slug": "cafe-veloce-osaka-business-park-ekimae",
     "name": "Cafe Veloce Osaka Business Park Ekimae",
     "nameJa": "カフェ・ベローチェ 大阪ビジネスパーク駅前店",
@@ -13506,7 +13478,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/kyobashi/"
   },
   {
-    "id": "w-0497",
+    "id": "w-0496",
     "slug": "komedas-coffee-obp-twin-21",
     "name": "Komeda's Coffee OBP Twin 21",
     "nameJa": "コメダ珈琲店 OBPツイン21店",
@@ -13535,7 +13507,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/kyobashi/"
   },
   {
-    "id": "w-0498",
+    "id": "w-0497",
     "slug": "starbucks-coffee-obp-matsushita-imp-building",
     "name": "Starbucks Coffee OBP Matsushita IMP Building",
     "nameJa": "スターバックス コーヒー OBP松下IMPビル店",
@@ -13564,7 +13536,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/kyobashi/"
   },
   {
-    "id": "w-0499",
+    "id": "w-0498",
     "slug": "hollys-cafe-namba-1-chome",
     "name": "Hollys Cafe Namba 1-chome",
     "nameJa": "ホリーズカフェ なんば1丁目店",
@@ -13592,7 +13564,7 @@
     "sourceUrl": "https://hollys-corp.jp/shop/namba_ichichome/"
   },
   {
-    "id": "w-0500",
+    "id": "w-0499",
     "slug": "hollys-cafe-namba-nan-nan",
     "name": "Hollys Cafe NAMBA Nan-nan",
     "nameJa": "ホリーズカフェ NAMBAなんなん店",
@@ -13620,7 +13592,7 @@
     "sourceUrl": "https://hollys-corp.jp/shop/"
   },
   {
-    "id": "w-0501",
+    "id": "w-0500",
     "slug": "mondial-kaffee-328-gold-rush",
     "name": "Mondial Kaffee 328 Gold Rush",
     "nameJa": "MONDIAL KAFFEE 328 GOLD RUSH",
@@ -13649,7 +13621,7 @@
     "sourceUrl": "https://tabelog.com/osaka/A2701/A270108/27088252/dtlrvwlst/B497796424/"
   },
   {
-    "id": "w-0502",
+    "id": "w-0501",
     "slug": "bar-moxy-osaka-shin-umeda",
     "name": "Bar Moxy Osaka Shin Umeda",
     "nameJa": "バー モクシー（モクシー大阪新梅田）",
@@ -13678,7 +13650,7 @@
     "sourceUrl": "https://umedafukushimanews.com/post-210505-moxy/"
   },
   {
-    "id": "w-0503",
+    "id": "w-0502",
     "slug": "tullys-coffee-hotel-hanshin-osaka",
     "name": "Tully's Coffee Hotel Hanshin Osaka",
     "nameJa": "タリーズコーヒー ホテル阪神大阪店",
@@ -13707,7 +13679,7 @@
     "sourceUrl": "https://shop.tullys.co.jp/detail/1000838"
   },
   {
-    "id": "w-0504",
+    "id": "w-0503",
     "slug": "akutagawa-coffee",
     "name": "Akutagawa Coffee",
     "nameJa": "芥川珈琲",
@@ -13736,7 +13708,7 @@
     "sourceUrl": "https://tabelog.com/en/osaka/A2701/A270108/27091476/"
   },
   {
-    "id": "w-0505",
+    "id": "w-0504",
     "slug": "imas-cafe",
     "name": "Imas Cafe",
     "nameJa": "イマスカフェ",
@@ -13766,7 +13738,7 @@
     "sourceUrl": "https://tabelog.com/osaka/A2701/A270108/27103333/dtlrvwlst/B417250502/"
   },
   {
-    "id": "w-0506",
+    "id": "w-0505",
     "slug": "starbucks-coffee-soyora-ebie",
     "name": "Starbucks Coffee Soyora Ebie",
     "nameJa": "スターバックス コーヒー そよら海老江店",
@@ -13794,7 +13766,7 @@
     "sourceUrl": "https://www.h9v.net/%E3%81%9D%E3%82%88%E3%82%89%E6%B5%B7%E8%80%81%E6%B1%9F%E5%BA%97/"
   },
   {
-    "id": "w-0507",
+    "id": "w-0506",
     "slug": "tullys-coffee-noda-hanshin-wiste",
     "name": "Tully's Coffee Noda Hanshin WISTE",
     "nameJa": "タリーズコーヒー 野田阪神ウイステ店",
@@ -13822,7 +13794,7 @@
     "sourceUrl": "https://oasis.mogya.com/spot/tullys_1055"
   },
   {
-    "id": "w-0508",
+    "id": "w-0507",
     "slug": "jako",
     "name": "Jako",
     "nameJa": "ジャコー",
@@ -13850,7 +13822,7 @@
     "sourceUrl": "https://tabelog.com/osaka/A2701/A270108/27041166/dtlrvwlst/?type=0"
   },
   {
-    "id": "w-0509",
+    "id": "w-0508",
     "slug": "yam",
     "name": "yam;",
     "nameJa": "yam;（ヤム）",
@@ -13878,7 +13850,7 @@
     "sourceUrl": "https://tabelog.com/osaka/A2701/A270108/27149510/dtlrvwlst/?type=0"
   },
   {
-    "id": "w-0510",
+    "id": "w-0509",
     "slug": "lohe-coffee-and-coffee-cocktail-osaka-umeda",
     "name": "LOHE COFFEE & COFFEE COCKTAIL Osaka Umeda",
     "nameJa": "LOHE COFFEE & COFFEE COCKTAIL 大阪梅田店",
@@ -13906,7 +13878,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0511",
+    "id": "w-0510",
     "slug": "nable-cafe-osaka",
     "name": "Nable Cafe Osaka",
     "nameJa": "Nable Cafe Osaka",
@@ -13934,7 +13906,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0512",
+    "id": "w-0511",
     "slug": "bechamel-cafe-whity-umeda",
     "name": "Bechamel Cafe Whity Umeda",
     "nameJa": "ベシャメルカフェ ホワイティ梅田店",
@@ -13962,7 +13934,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0513",
+    "id": "w-0512",
     "slug": "komedas-coffee-umeda-hep-dori",
     "name": "Komeda's Coffee Umeda HEP Dori",
     "nameJa": "コメダ珈琲店 梅田HEP通店",
@@ -13990,7 +13962,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0514",
+    "id": "w-0513",
     "slug": "self-cafe-tenma",
     "name": "Self-Cafe Tenma",
     "nameJa": "セルフカフェ 天満店",
@@ -14018,7 +13990,7 @@
     "sourceUrl": "https://selfcafe.jp/shop/osaka/tenma/"
   },
   {
-    "id": "w-0515",
+    "id": "w-0514",
     "slug": "self-cafe-minami-morimachi",
     "name": "Self-Cafe Minami-morimachi",
     "nameJa": "セルフカフェ 南森町店",
@@ -14046,7 +14018,7 @@
     "sourceUrl": "https://selfcafe.jp/shop/osaka/minamimorimati/"
   },
   {
-    "id": "w-0516",
+    "id": "w-0515",
     "slug": "self-cafe-umeda-center-building",
     "name": "Self-Cafe Umeda Center Building",
     "nameJa": "セルフカフェ 梅田センタービル店",
@@ -14074,7 +14046,7 @@
     "sourceUrl": "https://selfcafe.jp/shop/osaka/umedacenterbldg/"
   },
   {
-    "id": "w-0517",
+    "id": "w-0516",
     "slug": "self-cafe-osaka-ekimae-dai-4-building",
     "name": "Self-Cafe Osaka Ekimae Dai-4 Building",
     "nameJa": "セルフカフェ 大阪駅前第4ビル店",
@@ -14102,7 +14074,7 @@
     "sourceUrl": "https://selfcafe.jp/shop/osaka/osaka-ekimae4-building/"
   },
   {
-    "id": "w-0518",
+    "id": "w-0517",
     "slug": "wired-cafe-lucua-osaka",
     "name": "WIRED CAFE LUCUA Osaka",
     "nameJa": "WIRED CAFE ルクア大阪店",
@@ -14130,7 +14102,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0519",
+    "id": "w-0518",
     "slug": "doutor-coffee-shop-osaka-ekimae-dai-1-building",
     "name": "Doutor Coffee Shop Osaka Ekimae Dai-1 Building",
     "nameJa": "ドトールコーヒーショップ 大阪駅前第一ビル店",
@@ -14158,7 +14130,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0520",
+    "id": "w-0519",
     "slug": "saint-marc-cafe-hankyu-kappa-yokocho",
     "name": "Saint Marc Cafe Hankyu Kappa Yokocho",
     "nameJa": "サンマルクカフェ 阪急かっぱ横丁店",
@@ -14186,7 +14158,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0521",
+    "id": "w-0520",
     "slug": "tullys-coffee-umeda-hankyu-building",
     "name": "Tully's Coffee Umeda Hankyu Building",
     "nameJa": "タリーズコーヒー 梅田阪急ビル店",
@@ -14214,7 +14186,7 @@
     "sourceUrl": "https://macaro-ni.jp/15505"
   },
   {
-    "id": "w-0522",
+    "id": "w-0521",
     "slug": "the-lab-cafe-lab-grand-front-osaka",
     "name": "The Lab. Cafe Lab Grand Front Osaka",
     "nameJa": "ザ・ラボ カフェラボ グランフロント大阪店",
@@ -14242,7 +14214,7 @@
     "sourceUrl": "https://macaro-ni.jp/15505"
   },
   {
-    "id": "w-0523",
+    "id": "w-0522",
     "slug": "komin-cafe",
     "name": "Komin Cafe",
     "nameJa": "コミンカフェ",
@@ -14268,7 +14240,7 @@
     "sourceUrl": "https://aumo.jp/articles/21021"
   },
   {
-    "id": "w-0524",
+    "id": "w-0523",
     "slug": "cafe-osaka-sakai",
     "name": "CAFE Osaka Sakai",
     "nameJa": "CAFE 大阪茶会",
@@ -14295,7 +14267,7 @@
     "sourceUrl": "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
   },
   {
-    "id": "w-0525",
+    "id": "w-0524",
     "slug": "starbucks-coffee-tsutaya-umeda-merise",
     "name": "Starbucks Coffee TSUTAYA Umeda MeRISE",
     "nameJa": "スターバックス コーヒー TSUTAYA 梅田 MeRISE店",
@@ -14323,7 +14295,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/osaka-starbucks/"
   },
   {
-    "id": "w-0526",
+    "id": "w-0525",
     "slug": "starbucks-coffee-ekimarche-osaka",
     "name": "Starbucks Coffee Ekimarche Osaka",
     "nameJa": "スターバックス コーヒー エキマルシェ大阪店",
@@ -14351,7 +14323,7 @@
     "sourceUrl": "https://ichioshi.allabout.co.jp/articles/common/501971"
   },
   {
-    "id": "w-0527",
+    "id": "w-0526",
     "slug": "starbucks-coffee-osaka-garden-city",
     "name": "Starbucks Coffee Osaka Garden City",
     "nameJa": "スターバックス コーヒー 大阪ガーデンシティ店",
@@ -14379,7 +14351,7 @@
     "sourceUrl": "https://ichioshi.allabout.co.jp/articles/common/501971"
   },
   {
-    "id": "w-0528",
+    "id": "w-0527",
     "slug": "ueshima-coffee-ten-hankyu-sanbangai",
     "name": "Ueshima Coffee Ten Hankyu Sanbangai",
     "nameJa": "上島珈琲店 阪急三番街店",
@@ -14407,7 +14379,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0529",
+    "id": "w-0528",
     "slug": "hoshino-coffee-hankyu-sanbangai",
     "name": "Hoshino Coffee Hankyu Sanbangai",
     "nameJa": "星乃珈琲店 阪急三番街店",
@@ -14435,7 +14407,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0530",
+    "id": "w-0529",
     "slug": "hoshino-coffee-yodobashi-umeda",
     "name": "Hoshino Coffee Yodobashi Umeda",
     "nameJa": "星乃珈琲店 ヨドバシ梅田店",
@@ -14463,7 +14435,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0531",
+    "id": "w-0530",
     "slug": "cafe-and-books-bibliotheque-osaka-umeda",
     "name": "cafe & books bibliotheque Osaka Umeda",
     "nameJa": "café & books bibliothèque 大阪梅田",
@@ -14491,7 +14463,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0532",
+    "id": "w-0531",
     "slug": "blue-bottle-coffee-umeda-chayamachi-cafe",
     "name": "Blue Bottle Coffee Umeda Chayamachi Cafe",
     "nameJa": "ブルーボトルコーヒー 梅田茶屋町カフェ",
@@ -14519,7 +14491,7 @@
     "sourceUrl": "https://coffee-labo.co.jp/umeda-long-stay-cafe/"
   },
   {
-    "id": "w-0533",
+    "id": "w-0532",
     "slug": "doutor-coffee-shop-kyobashi-station-north-exit",
     "name": "Doutor Coffee Shop Kyobashi Station North Exit",
     "nameJa": "ドトールコーヒーショップ 京橋駅北口店",
@@ -14547,7 +14519,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/kyobashi/"
   },
   {
-    "id": "w-0534",
+    "id": "w-0533",
     "slug": "starbucks-coffee-kyobashi-keihan-mall",
     "name": "Starbucks Coffee Kyobashi Keihan Mall",
     "nameJa": "スターバックス コーヒー 京橋 京阪モール店",
@@ -14575,7 +14547,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/kyobashi/"
   },
   {
-    "id": "w-0535",
+    "id": "w-0534",
     "slug": "starbucks-coffee-kyobashi-coms-garden",
     "name": "Starbucks Coffee Kyobashi Coms Garden",
     "nameJa": "スターバックス コーヒー コムズガーデン店",
@@ -14603,7 +14575,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/kyobashi/"
   },
   {
-    "id": "w-0536",
+    "id": "w-0535",
     "slug": "komedas-coffee-kyobashi-coms-garden",
     "name": "Komeda's Coffee Kyobashi Coms Garden",
     "nameJa": "コメダ珈琲店 京橋コムズガーデン店",
@@ -14631,7 +14603,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/kyobashi/"
   },
   {
-    "id": "w-0537",
+    "id": "w-0536",
     "slug": "mcdonalds-kyobashi",
     "name": "McDonald's Kyobashi",
     "nameJa": "マクドナルド 京橋店",
@@ -14660,7 +14632,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/kyobashi/"
   },
   {
-    "id": "w-0538",
+    "id": "w-0537",
     "slug": "work-and-cafe-shugo",
     "name": "Work & Cafe Shugo",
     "nameJa": "ワーク アンド カフェ SHUGO ヴィアインプライム大阪京橋店",
@@ -14688,7 +14660,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/kyobashi/"
   },
   {
-    "id": "w-0539",
+    "id": "w-0538",
     "slug": "self-cafe-kyobashi-kita",
     "name": "Self-Cafe Kyobashi Kita",
     "nameJa": "セルフカフェ 京橋北店",
@@ -14716,7 +14688,7 @@
     "sourceUrl": "https://selfcafe.jp/"
   },
   {
-    "id": "w-0540",
+    "id": "w-0539",
     "slug": "benkyo-cafe-osaka-kyobashi",
     "name": "Benkyo Cafe Osaka Kyobashi",
     "nameJa": "勉強カフェ 大阪京橋コムズガーデン前",
@@ -14744,7 +14716,7 @@
     "sourceUrl": "https://www.instabase.jp/space/8811690326"
   },
   {
-    "id": "w-0541",
+    "id": "w-0540",
     "slug": "garb-dressing",
     "name": "GARB DRESSING",
     "nameJa": "GARB DRESSING",
@@ -14770,7 +14742,7 @@
     "sourceUrl": "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
   },
   {
-    "id": "w-0542",
+    "id": "w-0541",
     "slug": "starbucks-coffee-keihan-kyobashi-station-katamachi-exit",
     "name": "Starbucks Coffee Keihan Kyobashi Station Katamachi Exit",
     "nameJa": "スターバックス コーヒー 京阪京橋駅片町口店",
@@ -14799,7 +14771,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/kyobashi/"
   },
   {
-    "id": "w-0543",
+    "id": "w-0542",
     "slug": "tullys-coffee-pause-namba-parks",
     "name": "Tully's Coffee PAUSE Namba Parks",
     "nameJa": "タリーズコーヒー なんばパークス店（PAUSE）",
@@ -14827,7 +14799,7 @@
     "sourceUrl": "https://shop.tullys.co.jp/detail/1000897"
   },
   {
-    "id": "w-0544",
+    "id": "w-0543",
     "slug": "tullys-coffee-namba-ekikan",
     "name": "Tully's Coffee Namba EKIKAN",
     "nameJa": "タリーズコーヒー なんばEKIKAN店",
@@ -14855,7 +14827,7 @@
     "sourceUrl": "https://shop.tullys.co.jp/detail/1680827"
   },
   {
-    "id": "w-0545",
+    "id": "w-0544",
     "slug": "cafe-veloce-namba-nishiguchi",
     "name": "Cafe Veloce Namba Nishiguchi",
     "nameJa": "カフェ・ベローチェ 難波西口店",
@@ -14883,7 +14855,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-namba-workcafe/"
   },
   {
-    "id": "w-0546",
+    "id": "w-0545",
     "slug": "benkyo-cafe-osaka-namba",
     "name": "Benkyo Cafe Osaka Namba",
     "nameJa": "勉強カフェ大阪難波",
@@ -14911,7 +14883,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-namba-workcafe/"
   },
   {
-    "id": "w-0547",
+    "id": "w-0546",
     "slug": "brooklyn-roasting-company-namba",
     "name": "Brooklyn Roasting Company Namba",
     "nameJa": "ブルックリンロースティングカンパニー なんばEKIKAN店",
@@ -14939,7 +14911,7 @@
     "sourceUrl": "https://www.americanexpress.com/ja-jp/benefits/good-news/work/osaka-study-cafe/"
   },
   {
-    "id": "w-0548",
+    "id": "w-0547",
     "slug": "starbucks-tea-and-cafe-namba-parks-2f",
     "name": "Starbucks Tea & Cafe Namba Parks 2F",
     "nameJa": "スターバックス ティー＆カフェ なんばパークス2階店",
@@ -14967,7 +14939,7 @@
     "sourceUrl": "https://store.starbucks.co.jp/detail-4539/"
   },
   {
-    "id": "w-0549",
+    "id": "w-0548",
     "slug": "yamada-denki-namba-cafe-rest",
     "name": "Yamada Denki Namba Cafe Rest",
     "nameJa": "ヤマダ電機なんば店 カフェレスト",
@@ -14995,7 +14967,7 @@
     "sourceUrl": "https://delicious-experience.info/nanba-powercafe/"
   },
   {
-    "id": "w-0550",
+    "id": "w-0549",
     "slug": "cafe-and-bar-upgreen",
     "name": "Cafe & Bar UPGREEN",
     "nameJa": "Cafe&Bar UPGREEN",
@@ -15023,7 +14995,7 @@
     "sourceUrl": "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
   },
   {
-    "id": "w-0551",
+    "id": "w-0550",
     "slug": "comic-buster-nipponbashi",
     "name": "Comic Buster Nipponbashi",
     "nameJa": "コミック・バスター日本橋店",
@@ -15050,7 +15022,7 @@
     "sourceUrl": "https://www.xn--pckhtyr3f0e1k.jp/kameiten/27_cb_nihonbashi/"
   },
   {
-    "id": "w-0552",
+    "id": "w-0551",
     "slug": "kleinpalast",
     "name": "KleinPalast",
     "nameJa": "童話コンセプトカフェ＆バー KleinPalast",
@@ -15077,7 +15049,7 @@
     "sourceUrl": "https://delicious-experience.info/nanba-powercafe/"
   },
   {
-    "id": "w-0553",
+    "id": "w-0552",
     "slug": "bar-hells",
     "name": "Bar Hells",
     "nameJa": "BAR HELLS（ヘルズ）",
@@ -15104,7 +15076,7 @@
     "sourceUrl": "https://delicious-experience.info/nanba-powercafe/"
   },
   {
-    "id": "w-0554",
+    "id": "w-0553",
     "slug": "mcdonalds-namba-parks-mae",
     "name": "McDonald's Namba Parks-mae",
     "nameJa": "マクドナルド なんばパークス前店",
@@ -15132,7 +15104,7 @@
     "sourceUrl": "https://map.mcdonalds.co.jp/map/27040"
   },
   {
-    "id": "w-0555",
+    "id": "w-0554",
     "slug": "mcdonalds-jr-namba-station-mae-ocat",
     "name": "McDonald's JR Namba Station-mae (OCAT)",
     "nameJa": "マクドナルド JR難波駅前店",
@@ -15160,7 +15132,7 @@
     "sourceUrl": "https://map.mcdonalds.co.jp/map/27146"
   },
   {
-    "id": "w-0556",
+    "id": "w-0555",
     "slug": "tullys-coffee-yamada-denki-namba",
     "name": "Tully's Coffee Yamada Denki Namba",
     "nameJa": "タリーズコーヒー ヤマダ電機なんば店",
@@ -15188,7 +15160,7 @@
     "sourceUrl": "https://shop.tullys.co.jp/detail/1680338"
   },
   {
-    "id": "w-0557",
+    "id": "w-0556",
     "slug": "starbucks-coffee-namba-parks-6f",
     "name": "Starbucks Coffee Namba Parks 6F",
     "nameJa": "スターバックス コーヒー なんばパークス6階店",
@@ -15216,7 +15188,7 @@
     "sourceUrl": "https://store.starbucks.co.jp/detail-4570/"
   },
   {
-    "id": "w-0558",
+    "id": "w-0557",
     "slug": "saint-marc-cafe-osaka-nipponbashi-4-chome",
     "name": "Saint Marc Cafe Osaka Nipponbashi 4-chome",
     "nameJa": "サンマルクカフェ 大阪日本橋四丁目店",
@@ -15244,7 +15216,7 @@
     "sourceUrl": "https://www.saint-marc-hd.com/saintmarccafe/shop/503/"
   },
   {
-    "id": "w-0559",
+    "id": "w-0558",
     "slug": "hollys-cafe-namba",
     "name": "Hollys Cafe Namba",
     "nameJa": "ホリーズカフェ なんば店",
@@ -15272,7 +15244,7 @@
     "sourceUrl": "https://hollys-corp.jp/shop/"
   },
   {
-    "id": "w-0560",
+    "id": "w-0559",
     "slug": "cafe-de-crie-honmachi-shinanobashi",
     "name": "Cafe de Crie Honmachi Shinanobashi",
     "nameJa": "カフェ・ド・クリエ 本町信濃橋店",
@@ -15300,7 +15272,7 @@
     "sourceUrl": "https://c-united.co.jp/store/detail/001560/"
   },
   {
-    "id": "w-0561",
+    "id": "w-0560",
     "slug": "cafe-de-crie-nishi-honmachi",
     "name": "Cafe de Crie Nishi-Honmachi",
     "nameJa": "カフェ・ド・クリエ 西本町店",
@@ -15328,7 +15300,7 @@
     "sourceUrl": "https://c-united.co.jp/store/detail/101140/"
   },
   {
-    "id": "w-0562",
+    "id": "w-0561",
     "slug": "starbucks-coffee-yotsubashi",
     "name": "Starbucks Coffee Yotsubashi",
     "nameJa": "スターバックス コーヒー 四ツ橋店",
@@ -15356,7 +15328,7 @@
     "sourceUrl": "https://store.starbucks.co.jp/detail-248/"
   },
   {
-    "id": "w-0563",
+    "id": "w-0562",
     "slug": "starbucks-coffee-nishi-honmachi",
     "name": "Starbucks Coffee Nishi-Honmachi",
     "nameJa": "スターバックス コーヒー 西本町店",
@@ -15384,7 +15356,7 @@
     "sourceUrl": "https://www.h9v.net/%E8%A5%BF%E6%9C%AC%E7%94%BA%E5%BA%97/"
   },
   {
-    "id": "w-0564",
+    "id": "w-0563",
     "slug": "ueshima-coffee-ten-yotsubashi",
     "name": "Ueshima Coffee Ten Yotsubashi",
     "nameJa": "上島珈琲店 四ツ橋店",
@@ -15412,7 +15384,7 @@
     "sourceUrl": "https://shop.ufs.co.jp/ufs/spot/detail?code=3616"
   },
   {
-    "id": "w-0565",
+    "id": "w-0564",
     "slug": "woot",
     "name": "WOOT",
     "nameJa": "WOOT",
@@ -15440,7 +15412,7 @@
     "sourceUrl": "https://rurubu.jp/andmore/article/24043"
   },
   {
-    "id": "w-0566",
+    "id": "w-0565",
     "slug": "chashitsu-japanese-tea-and-coffee",
     "name": "CHASHITSU Japanese Tea & Coffee",
     "nameJa": "CHASHITSU Japanese Tea & Coffee",
@@ -15468,7 +15440,7 @@
     "sourceUrl": "https://www.americanexpress.com/ja-jp/benefits/good-news/work/osaka-study-cafe/"
   },
   {
-    "id": "w-0567",
+    "id": "w-0566",
     "slug": "heys-horie",
     "name": "heys horie",
     "nameJa": "heys 堀江",
@@ -15496,7 +15468,7 @@
     "sourceUrl": "https://www.tasru-media.com/cafe_space/16830/"
   },
   {
-    "id": "w-0568",
+    "id": "w-0567",
     "slug": "stone-cafe",
     "name": "STONE Cafe",
     "nameJa": "STONE Cafe",
@@ -15524,7 +15496,7 @@
     "sourceUrl": "https://www.tasru-media.com/cafe_space/16657/"
   },
   {
-    "id": "w-0569",
+    "id": "w-0568",
     "slug": "rocks-cafe",
     "name": "ROCKS Cafe",
     "nameJa": "ROCKS Cafe",
@@ -15551,7 +15523,7 @@
     "sourceUrl": "https://www.tasru-media.com/cafe_space/16654/"
   },
   {
-    "id": "w-0570",
+    "id": "w-0569",
     "slug": "cafe-noho",
     "name": "Cafe NoHo",
     "nameJa": "Cafe NoHo",
@@ -15579,7 +15551,7 @@
     "sourceUrl": "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
   },
   {
-    "id": "w-0571",
+    "id": "w-0570",
     "slug": "tullys-coffee-tennoji-park",
     "name": "Tully's Coffee Tennoji Park",
     "nameJa": "タリーズコーヒー 天王寺公園店",
@@ -15606,7 +15578,7 @@
     "sourceUrl": "https://shop.tullys.co.jp/detail/1000867"
   },
   {
-    "id": "w-0572",
+    "id": "w-0571",
     "slug": "caffe-ciao-presso-uehommachi-station",
     "name": "Caffe Ciao Presso Uehommachi Station",
     "nameJa": "カフェ チャオプレッソ 上本町駅店",
@@ -15633,7 +15605,7 @@
     "sourceUrl": "https://ciaopresso.com/shop/"
   },
   {
-    "id": "w-0573",
+    "id": "w-0572",
     "slug": "ciao-presso-and-cookhouse-uehommachi-station",
     "name": "Ciao Presso & Cookhouse Uehommachi Station",
     "nameJa": "チャオプレッソ＆クックハウス 上本町駅店",
@@ -15660,7 +15632,7 @@
     "sourceUrl": "https://ciaopresso.com/shop/"
   },
   {
-    "id": "w-0574",
+    "id": "w-0573",
     "slug": "starbucks-tennoji-mio-plaza-kan",
     "name": "Starbucks Tennoji Mio Plaza-kan",
     "nameJa": "スターバックス コーヒー 天王寺ミオ プラザ館店",
@@ -15688,7 +15660,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/tennoji/"
   },
   {
-    "id": "w-0575",
+    "id": "w-0574",
     "slug": "starbucks-tennoji-mio-honkan-8f",
     "name": "Starbucks Tennoji Mio Honkan 8F",
     "nameJa": "スターバックス コーヒー 天王寺ミオ 本館8階店",
@@ -15715,7 +15687,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/tennoji/"
   },
   {
-    "id": "w-0576",
+    "id": "w-0575",
     "slug": "mcdonalds-tennoji-kitaguchi",
     "name": "McDonald's Tennoji Kitaguchi",
     "nameJa": "マクドナルド 天王寺北口店",
@@ -15743,7 +15715,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/tennoji/"
   },
   {
-    "id": "w-0577",
+    "id": "w-0576",
     "slug": "promenade-cafe-abechika",
     "name": "Promenade Cafe Abechika",
     "nameJa": "プロムナードカフェ あべちか店",
@@ -15771,7 +15743,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-tennoji-workcafe/"
   },
   {
-    "id": "w-0578",
+    "id": "w-0577",
     "slug": "doutor-coffee-shop-tennoji-kitaguchi",
     "name": "Doutor Coffee Shop Tennoji Kitaguchi",
     "nameJa": "ドトールコーヒーショップ 天王寺北口店",
@@ -15799,7 +15771,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/tennoji/"
   },
   {
-    "id": "w-0579",
+    "id": "w-0578",
     "slug": "kawara-cafe-and-dining-tennoji-mio",
     "name": "kawara CAFE & DINING Tennoji Mio",
     "nameJa": "kawara CAFE&DINING 天王寺ミオ店",
@@ -15825,7 +15797,7 @@
     "sourceUrl": "https://tabiiro.jp/gourmet/article/oosaka-wifi-juden-cafe/"
   },
   {
-    "id": "w-0580",
+    "id": "w-0579",
     "slug": "st-marc-cafe-nankai-tennoji",
     "name": "St. Marc Cafe Nankai Tennoji",
     "nameJa": "サンマルクカフェ 南海天王寺店",
@@ -15853,7 +15825,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/tennoji/"
   },
   {
-    "id": "w-0581",
+    "id": "w-0580",
     "slug": "starbucks-tea-and-cafe-tennoji-mio-honkan-3f",
     "name": "Starbucks Tea & Cafe Tennoji Mio Honkan 3F",
     "nameJa": "スターバックス コーヒー 天王寺ミオ 本館3階店",
@@ -15881,7 +15853,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/tennoji/"
   },
   {
-    "id": "w-0582",
+    "id": "w-0581",
     "slug": "starbucks-coffee-shin-osaka-nissei-building",
     "name": "Starbucks Coffee Shin-Osaka Nissei Building",
     "nameJa": "スターバックス コーヒー 新大阪ニッセイビル店",
@@ -15909,7 +15881,7 @@
     "sourceUrl": "https://store.starbucks.co.jp/detail-297/"
   },
   {
-    "id": "w-0583",
+    "id": "w-0582",
     "slug": "starbucks-coffee-jr-shin-osaka-alde",
     "name": "Starbucks Coffee JR Shin-Osaka Alde",
     "nameJa": "スターバックス コーヒー JR新大阪アルデ店",
@@ -15937,7 +15909,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/shin_osaka/"
   },
   {
-    "id": "w-0584",
+    "id": "w-0583",
     "slug": "tullys-coffee-shin-osaka-hankyu-building",
     "name": "Tully's Coffee Shin-Osaka Hankyu Building",
     "nameJa": "タリーズコーヒー 新大阪阪急ビル店",
@@ -15965,7 +15937,7 @@
     "sourceUrl": "https://shop.tullys.co.jp/detail/1000685"
   },
   {
-    "id": "w-0585",
+    "id": "w-0584",
     "slug": "pronto-alde-shin-osaka",
     "name": "PRONTO Alde Shin-Osaka",
     "nameJa": "プロント アルデ新大阪店",
@@ -15993,7 +15965,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/shin_osaka/"
   },
   {
-    "id": "w-0586",
+    "id": "w-0585",
     "slug": "komeda-coffee-shin-osaka",
     "name": "Komeda Coffee Shin-Osaka",
     "nameJa": "コメダ珈琲店 新大阪店",
@@ -16021,7 +15993,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/shin_osaka/"
   },
   {
-    "id": "w-0587",
+    "id": "w-0586",
     "slug": "ueshima-coffee-ten-shin-osaka",
     "name": "Ueshima Coffee Ten Shin-Osaka",
     "nameJa": "上島珈琲店 新大阪店",
@@ -16049,7 +16021,7 @@
     "sourceUrl": "https://asakatsu-shiyo.com/shin_osaka/"
   },
   {
-    "id": "w-0588",
+    "id": "w-0587",
     "slug": "doutor-coffee-shop-nissei-shin-osaka-building",
     "name": "Doutor Coffee Shop Nissei Shin-Osaka Building",
     "nameJa": "ドトールコーヒーショップ ニッセイ新大阪ビル店",
@@ -16077,7 +16049,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=2011022"
   },
   {
-    "id": "w-0589",
+    "id": "w-0588",
     "slug": "doutor-coffee-shop-shinkansen-shin-osaka-station",
     "name": "Doutor Coffee Shop Shinkansen Shin-Osaka Station",
     "nameJa": "ドトールコーヒーショップ 新幹線新大阪駅店",
@@ -16105,7 +16077,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=2011799"
   },
   {
-    "id": "w-0590",
+    "id": "w-0589",
     "slug": "drip-x-cafe-jr-shin-osaka-station",
     "name": "Drip-X-Cafe JR Shin-Osaka Station",
     "nameJa": "Drip-X-Cafe JR新大阪駅店",
@@ -16133,7 +16105,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-shinosaka-workcafe/"
   },
   {
-    "id": "w-0591",
+    "id": "w-0590",
     "slug": "cafe-and-bar-deur",
     "name": "Cafe & Bar DEUR",
     "nameJa": "Cafe＆Bar DEUR",
@@ -16161,7 +16133,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-shinosaka-workcafe/"
   },
   {
-    "id": "w-0592",
+    "id": "w-0591",
     "slug": "keller-keller-cave",
     "name": "Keller Keller Cave",
     "nameJa": "ケラケラ ケイヴ",
@@ -16188,7 +16160,7 @@
     "sourceUrl": "https://www.bthacks.com/10867/"
   },
   {
-    "id": "w-0593",
+    "id": "w-0592",
     "slug": "accea-cafe-shin-osaka-ekimae",
     "name": "ACCEA CAFE Shin-Osaka Ekimae",
     "nameJa": "アクセアカフェ 新大阪駅前店",
@@ -16216,7 +16188,7 @@
     "sourceUrl": "https://cafe.accea.co.jp/map/shinosaka.php"
   },
   {
-    "id": "w-0594",
+    "id": "w-0593",
     "slug": "cafe-veloce-nishinakajima-minamigata",
     "name": "Cafe Veloce Nishinakajima-Minamigata",
     "nameJa": "カフェ・ベローチェ 西中島南方店",
@@ -16244,7 +16216,7 @@
     "sourceUrl": "https://c-united.co.jp/store/detail/000430/"
   },
   {
-    "id": "w-0595",
+    "id": "w-0594",
     "slug": "doutor-coffee-shop-nishinakajima-minamigata-ekimae",
     "name": "Doutor Coffee Shop Nishinakajima-Minamigata Ekimae",
     "nameJa": "ドトールコーヒーショップ 西中島南方駅前店",
@@ -16272,7 +16244,7 @@
     "sourceUrl": "https://shop.doutor.co.jp/doutor/spot/detail?code=2012030"
   },
   {
-    "id": "w-0596",
+    "id": "w-0595",
     "slug": "the-otherside-coffee",
     "name": "The Otherside Coffee",
     "nameJa": "ジ・アザーサイド・コーヒー",
@@ -16299,7 +16271,7 @@
     "sourceUrl": "https://www.bthacks.com/10867/"
   },
   {
-    "id": "w-0597",
+    "id": "w-0596",
     "slug": "hollys-cafe-juso",
     "name": "Hollys Cafe Juso",
     "nameJa": "ホリーズカフェ 十三店",
@@ -16327,7 +16299,7 @@
     "sourceUrl": "https://hollys-corp.jp/shop/o_zyuusou/"
   },
   {
-    "id": "w-0598",
+    "id": "w-0597",
     "slug": "hollys-cafe-juso-higashiguchi",
     "name": "Hollys Cafe Juso Higashiguchi",
     "nameJa": "ホリーズカフェ 十三東口店",
@@ -16355,7 +16327,7 @@
     "sourceUrl": "https://hollys-corp.jp/shop/h_jusou_higashi/"
   },
   {
-    "id": "w-0601",
+    "id": "w-0600",
     "slug": "komedas-coffee-omori-ito-yokado",
     "name": "Komeda's Coffee Omori Ito-Yokado",
     "nameJa": "コメダ珈琲店 大森イトーヨーカドー店",
@@ -16384,7 +16356,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0602",
+    "id": "w-0601",
     "slug": "starbucks-atre-omori",
     "name": "Starbucks Atre Omori",
     "nameJa": "スターバックスコーヒー アトレ大森店",
@@ -16413,7 +16385,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0604",
+    "id": "w-0603",
     "slug": "starbucks-den-en-chofu-tokyu-square",
     "name": "Starbucks Den-en-chofu Tokyu Square",
     "nameJa": "スターバックスコーヒー 田園調布 東急スクエア店",
@@ -16441,7 +16413,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0605",
+    "id": "w-0604",
     "slug": "tullys-coffee-haneda-airport-terminal-3",
     "name": "Tully's Coffee Haneda Airport Terminal 3",
     "nameJa": "タリーズコーヒー 羽田空港第3ターミナル店",
@@ -16470,7 +16442,7 @@
     "instagram": "https://www.instagram.com/tullyscoffeejapan/"
   },
   {
-    "id": "w-0606",
+    "id": "w-0605",
     "slug": "komedas-coffee-sangenjaya",
     "name": "Komeda's Coffee Sangenjaya",
     "nameJa": "コメダ珈琲店 三軒茶屋店",
@@ -16499,7 +16471,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0607",
+    "id": "w-0606",
     "slug": "ueshima-coffee-sangenjaya",
     "name": "Ueshima Coffee Sangenjaya",
     "nameJa": "上島珈琲店 三軒茶屋店",
@@ -16528,7 +16500,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0608",
+    "id": "w-0607",
     "slug": "kurami-self-roast-cafe",
     "name": "Kurami Self-Roast Cafe",
     "nameJa": "自家焙煎カフェ 蔵味",
@@ -16556,7 +16528,7 @@
     "sourceUrl": "https://goworkship.com/magazine/sangenzyaya-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0609",
+    "id": "w-0608",
     "slug": "starbucks-sangenjaya",
     "name": "Starbucks Sangenjaya",
     "nameJa": "スターバックスコーヒー 三軒茶屋店",
@@ -16585,7 +16557,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0610",
+    "id": "w-0609",
     "slug": "cafe-mamehico-sangenjaya",
     "name": "Cafe Mamehico Sangenjaya",
     "nameJa": "カフェ マメヒコ 三軒茶屋本店",
@@ -16614,7 +16586,7 @@
     "instagram": "https://www.instagram.com/cafe_mamehico/"
   },
   {
-    "id": "w-0611",
+    "id": "w-0610",
     "slug": "komedas-coffee-shimokitazawa",
     "name": "Komeda's Coffee Shimokitazawa",
     "nameJa": "コメダ珈琲店 下北沢店",
@@ -16643,7 +16615,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0612",
+    "id": "w-0611",
     "slug": "kohikan-shimokitazawa",
     "name": "Kohikan Shimokitazawa",
     "nameJa": "珈琲館 下北沢店",
@@ -16672,7 +16644,7 @@
     "instagram": "https://www.instagram.com/coffeekan_official/"
   },
   {
-    "id": "w-0613",
+    "id": "w-0612",
     "slug": "starbucks-shimokita-ekiue",
     "name": "Starbucks Shimokita Ekiue",
     "nameJa": "スターバックスコーヒー 下北沢駅上店",
@@ -16701,7 +16673,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0614",
+    "id": "w-0613",
     "slug": "flux-cafe-shimokitazawa",
     "name": "FLUX CAFE Shimokitazawa",
     "nameJa": "FLUX CAFE 下北沢",
@@ -16729,7 +16701,7 @@
     "sourceUrl": "https://laptopfriendlycafe.com/cafes/tokyo/flux-cafe-shimokitazawa"
   },
   {
-    "id": "w-0615",
+    "id": "w-0614",
     "slug": "starbucks-futako-tamagawa-tsutaya-electrics",
     "name": "Starbucks Futako-Tamagawa Tsutaya Electrics",
     "nameJa": "スターバックスコーヒー 二子玉川 蔦屋家電",
@@ -16758,7 +16730,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0616",
+    "id": "w-0615",
     "slug": "nicotama-days-cafe",
     "name": "Nicotama Days Cafe",
     "nameJa": "NICOTAMA DAYS CAFE",
@@ -16786,7 +16758,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-futakotamagawa-workcafe/"
   },
   {
-    "id": "w-0617",
+    "id": "w-0616",
     "slug": "starbucks-kyodo-station-front",
     "name": "Starbucks Kyodo Station Front",
     "nameJa": "スターバックスコーヒー 経堂駅前店",
@@ -16815,7 +16787,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0618",
+    "id": "w-0617",
     "slug": "engrave-coffee-roasters",
     "name": "Engrave Coffee Roasters",
     "nameJa": "エングレーブコーヒーロースターズ",
@@ -16843,7 +16815,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-kyodo-workcafe/"
   },
   {
-    "id": "w-0619",
+    "id": "w-0618",
     "slug": "freeman-cafe",
     "name": "Freeman Cafe",
     "nameJa": "フリーマンカフェ",
@@ -16871,7 +16843,7 @@
     "sourceUrl": "https://goworkship.com/magazine/shibuya-nomado/"
   },
   {
-    "id": "w-0620",
+    "id": "w-0619",
     "slug": "fabcafe-tokyo",
     "name": "FabCafe Tokyo",
     "nameJa": "ファブカフェ トーキョー",
@@ -16900,7 +16872,7 @@
     "instagram": "https://www.instagram.com/fabcafe_tokyo/"
   },
   {
-    "id": "w-0621",
+    "id": "w-0620",
     "slug": "forest-library",
     "name": "Forest Library",
     "nameJa": "森の図書室",
@@ -16928,7 +16900,7 @@
     "sourceUrl": "https://goworkship.com/magazine/shibuya-nomado/"
   },
   {
-    "id": "w-0622",
+    "id": "w-0621",
     "slug": "komeda-coffee-shibuya-miyamasuzaka",
     "name": "Komeda Coffee Shibuya Miyamasuzaka",
     "nameJa": "コメダ珈琲店 渋谷宮益坂店",
@@ -16957,7 +16929,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0623",
+    "id": "w-0622",
     "slug": "streamer-coffee-company-shibuya",
     "name": "Streamer Coffee Company Shibuya",
     "nameJa": "ストリーマーコーヒーカンパニー 渋谷店",
@@ -16986,7 +16958,7 @@
     "instagram": "https://www.instagram.com/streamer_shibuya/"
   },
   {
-    "id": "w-0624",
+    "id": "w-0623",
     "slug": "udagawa-cafe",
     "name": "Udagawa Cafe",
     "nameJa": "宇田川カフェ",
@@ -17014,7 +16986,7 @@
     "sourceUrl": "https://goworkship.com/magazine/shibuya-nomado/"
   },
   {
-    "id": "w-0625",
+    "id": "w-0624",
     "slug": "moja-in-the-house",
     "name": "MOJA in the House",
     "nameJa": "モジャ イン ザ ハウス",
@@ -17042,7 +17014,7 @@
     "sourceUrl": "https://goworkship.com/magazine/shibuya-nomado/"
   },
   {
-    "id": "w-0626",
+    "id": "w-0625",
     "slug": "the-theatre-table",
     "name": "The Theatre Table",
     "nameJa": "ザ・シアターテーブル",
@@ -17070,7 +17042,7 @@
     "sourceUrl": "https://goworkship.com/magazine/shibuya-nomado/"
   },
   {
-    "id": "w-0627",
+    "id": "w-0626",
     "slug": "valley-park-stand",
     "name": "Valley Park Stand",
     "nameJa": "バレーパークスタンド",
@@ -17098,7 +17070,7 @@
     "sourceUrl": "https://cotoacademy.com/best-cafes-in-shibuya-for-studying-and-remote-work-with-wifi-power-sockets/"
   },
   {
-    "id": "w-0628",
+    "id": "w-0627",
     "slug": "white-glass-coffee",
     "name": "White Glass Coffee",
     "nameJa": "ホワイトグラスコーヒー",
@@ -17126,7 +17098,7 @@
     "sourceUrl": "https://cotoacademy.com/best-cafes-in-shibuya-for-studying-and-remote-work-with-wifi-power-sockets/"
   },
   {
-    "id": "w-0629",
+    "id": "w-0628",
     "slug": "kohi-chakan-premium-grand-shibuya",
     "name": "Kohi Chakan Premium Grand Shibuya",
     "nameJa": "珈琲茶館プレミアム グランド渋谷店",
@@ -17154,7 +17126,7 @@
     "sourceUrl": "https://cotoacademy.com/best-cafes-in-shibuya-for-studying-and-remote-work-with-wifi-power-sockets/"
   },
   {
-    "id": "w-0630",
+    "id": "w-0629",
     "slug": "trunk-lounge",
     "name": "Trunk Lounge",
     "nameJa": "トランク ラウンジ",
@@ -17182,7 +17154,7 @@
     "sourceUrl": "https://girleatworld.net/work-friendly-cafes-tokyo/"
   },
   {
-    "id": "w-0631",
+    "id": "w-0630",
     "slug": "marked-cafe-shibuya-cast",
     "name": "Marked Cafe Shibuya Cast",
     "nameJa": "マークトカフェ",
@@ -17210,7 +17182,7 @@
     "sourceUrl": "https://girleatworld.net/work-friendly-cafes-tokyo/"
   },
   {
-    "id": "w-0633",
+    "id": "w-0632",
     "slug": "tokyo-kenkyo",
     "name": "Tokyo Kenkyo",
     "address": "7-9 Nanpeidaicho, Shibuya-ku, Tokyo",
@@ -17237,7 +17209,7 @@
     "sourceUrl": "https://cotoacademy.com/best-cafes-in-shibuya-for-studying-and-remote-work-with-wifi-power-sockets/"
   },
   {
-    "id": "w-0634",
+    "id": "w-0633",
     "slug": "excelsior-cafe-osaki-new-city",
     "name": "Excelsior Cafe Osaki New City",
     "nameJa": "エクセルシオールカフェ 大崎ニューシティ店",
@@ -17266,7 +17238,7 @@
     "instagram": "https://www.instagram.com/excelsiorcaffe_official/"
   },
   {
-    "id": "w-0635",
+    "id": "w-0634",
     "slug": "osaki-book-cafe",
     "name": "Osaki Book Cafe",
     "nameJa": "大崎ブックカフェ",
@@ -17294,7 +17266,7 @@
     "sourceUrl": "https://goworkship.com/magazine/osaki-cafe-dengen-wifi/"
   },
   {
-    "id": "w-0636",
+    "id": "w-0635",
     "slug": "times-cafe-gotanda",
     "name": "Times Cafe Gotanda",
     "nameJa": "タイムズカフェ",
@@ -17322,7 +17294,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-gotanda-workcafe/"
   },
   {
-    "id": "w-0638",
+    "id": "w-0637",
     "slug": "starbucks-coffee-nishi-gotanda",
     "name": "Starbucks Coffee Nishi-Gotanda",
     "nameJa": "スターバックスコーヒー 西五反田店",
@@ -17351,7 +17323,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0639",
+    "id": "w-0638",
     "slug": "excelsior-cafe-gotanda-east-exit",
     "name": "Excelsior Cafe Gotanda East Exit",
     "nameJa": "エクセルシオールカフェ 五反田東口店",
@@ -17380,7 +17352,7 @@
     "instagram": "https://www.instagram.com/excelsiorcaffe_official/"
   },
   {
-    "id": "w-0640",
+    "id": "w-0639",
     "slug": "takakurachi-coffee-oimachi",
     "name": "Takakurachi Coffee Oimachi",
     "nameJa": "高倉町珈琲 大井町店",
@@ -17408,7 +17380,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-oimachi-workcafe/"
   },
   {
-    "id": "w-0641",
+    "id": "w-0640",
     "slug": "starbucks-coffee-hankyu-oimachi-garden",
     "name": "Starbucks Coffee Hankyu Oimachi Garden",
     "nameJa": "スターバックスコーヒー 阪急大井町ガーデン店",
@@ -17437,7 +17409,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0642",
+    "id": "w-0641",
     "slug": "san-marc-cafe-hankyu-oimachi-garden",
     "name": "San Marc Cafe Hankyu Oimachi Garden",
     "nameJa": "サンマルクカフェ 阪急大井町ガーデン店",
@@ -17466,7 +17438,7 @@
     "instagram": "https://www.instagram.com/saint_marc_cafe_official/"
   },
   {
-    "id": "w-0643",
+    "id": "w-0642",
     "slug": "park-coffee-oimachi",
     "name": "Park Coffee Oimachi",
     "nameJa": "パークコーヒー",
@@ -17494,7 +17466,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-oimachi-workcafe/"
   },
   {
-    "id": "w-0644",
+    "id": "w-0643",
     "slug": "komeda-coffee-musashi-koyama",
     "name": "Komeda Coffee Musashi-Koyama",
     "nameJa": "コメダ珈琲店 武蔵小山店",
@@ -17523,7 +17495,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0646",
+    "id": "w-0645",
     "slug": "breadworks-tennoz",
     "name": "breadworks Tennoz",
     "nameJa": "breadworks 天王洲",
@@ -17553,7 +17525,7 @@
     "instagram": "https://www.instagram.com/breadworks_lilycakes/"
   },
   {
-    "id": "w-0650",
+    "id": "w-0649",
     "slug": "brooklyn-parlor-shinjuku",
     "name": "Brooklyn Parlor Shinjuku",
     "nameJa": "ブルックリンパーラー 新宿",
@@ -17581,7 +17553,7 @@
     "sourceUrl": "https://autoro.io/mag/shinjyukuwifidengemcafe/"
   },
   {
-    "id": "w-0651",
+    "id": "w-0650",
     "slug": "the-smokist-coffee-shinjuku-gyoenmae",
     "name": "The Smokist Coffee Shinjuku-gyoenmae",
     "nameJa": "THE SMOKIST COFFEE 新宿御苑前店",
@@ -17609,7 +17581,7 @@
     "sourceUrl": "https://autoro.io/mag/shinjyukuwifidengemcafe/"
   },
   {
-    "id": "w-0652",
+    "id": "w-0651",
     "slug": "coffee-seibu",
     "name": "Coffee Seibu",
     "nameJa": "珈琲西武",
@@ -17637,7 +17609,7 @@
     "sourceUrl": "https://goworkship.com/magazine/shinjuku-nomado/"
   },
   {
-    "id": "w-0653",
+    "id": "w-0652",
     "slug": "tullys-coffee-nishi-shinjuku-ekimae",
     "name": "Tully's Coffee Nishi-Shinjuku Ekimae",
     "nameJa": "タリーズコーヒー 西新宿駅前店",
@@ -17666,7 +17638,7 @@
     "instagram": "https://www.instagram.com/tullyscoffeejapan/"
   },
   {
-    "id": "w-0654",
+    "id": "w-0653",
     "slug": "starbucks-shinjuku-nishiguchi",
     "name": "Starbucks Shinjuku Nishiguchi",
     "nameJa": "スターバックス 新宿西口店",
@@ -17695,7 +17667,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0655",
+    "id": "w-0654",
     "slug": "starbucks-shinjuku-nomura-building",
     "name": "Starbucks Shinjuku Nomura Building",
     "nameJa": "スターバックス 新宿野村ビル店",
@@ -17724,7 +17696,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0656",
+    "id": "w-0655",
     "slug": "cafe-hudson-shinjuku-mylord",
     "name": "Cafe Hudson Shinjuku Mylord",
     "nameJa": "CAFE HUDSON 新宿ミロード店",
@@ -17752,7 +17724,7 @@
     "sourceUrl": "https://autoro.io/mag/shinjyukuwifidengemcafe/"
   },
   {
-    "id": "w-0657",
+    "id": "w-0656",
     "slug": "the-3rd-burger-shinjuku-ohgado",
     "name": "The 3rd Burger Shinjuku Ohgado",
     "nameJa": "the 3rd Burger 新宿大ガード店",
@@ -17780,7 +17752,7 @@
     "sourceUrl": "https://autoro.io/mag/shinjyukuwifidengemcafe/"
   },
   {
-    "id": "w-0658",
+    "id": "w-0657",
     "slug": "kissaten-renoir-shinjuku-west-exit",
     "name": "Kissaten Renoir Shinjuku West Exit",
     "nameJa": "喫茶室ルノアール 新宿西口店",
@@ -17809,7 +17781,7 @@
     "instagram": "https://www.instagram.com/ginza_renoir_official/"
   },
   {
-    "id": "w-0659",
+    "id": "w-0658",
     "slug": "paul-bassett-shinjuku",
     "name": "Paul Bassett Shinjuku",
     "nameJa": "ポール・バセット 新宿店",
@@ -17838,7 +17810,7 @@
     "instagram": "https://www.instagram.com/paulbassett_jp/"
   },
   {
-    "id": "w-0660",
+    "id": "w-0659",
     "slug": "cotocafe",
     "name": "Cotocafe",
     "nameJa": "コトカフェ",
@@ -17866,7 +17838,7 @@
     "sourceUrl": "https://autoro.io/mag/shinjyukuwifidengemcafe/"
   },
   {
-    "id": "w-0661",
+    "id": "w-0660",
     "slug": "toki-cafe-kagurazaka",
     "name": "Toki Cafe Kagurazaka",
     "nameJa": "トキカフェ 神楽坂",
@@ -17894,7 +17866,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-kagurazaka-workcafe/"
   },
   {
-    "id": "w-0662",
+    "id": "w-0661",
     "slug": "starbucks-kagurazaka-shita",
     "name": "Starbucks Kagurazaka-shita",
     "nameJa": "スターバックス 神楽坂下店",
@@ -17923,7 +17895,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0663",
+    "id": "w-0662",
     "slug": "ueshima-coffee-ten-kagurazaka",
     "name": "Ueshima Coffee Ten Kagurazaka",
     "nameJa": "上島珈琲店 神楽坂店",
@@ -17952,7 +17924,7 @@
     "instagram": "https://www.instagram.com/uccueshimacoffee/"
   },
   {
-    "id": "w-0664",
+    "id": "w-0663",
     "slug": "starbucks-shibuya-modi",
     "name": "Starbucks Shibuya MODI",
     "nameJa": "スターバックス コーヒー 渋谷モディ店",
@@ -17981,7 +17953,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0665",
+    "id": "w-0664",
     "slug": "starbucks-shinjuku-mitsui-building",
     "name": "Starbucks Shinjuku Mitsui Building",
     "nameJa": "スターバックス コーヒー 新宿三井ビル店",
@@ -18010,7 +17982,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0666",
+    "id": "w-0665",
     "slug": "starbucks-takanawa-gateway-station",
     "name": "Starbucks Takanawa Gateway Station",
     "nameJa": "スターバックス コーヒー 高輪ゲートウェイ駅店",
@@ -18039,7 +18011,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0667",
+    "id": "w-0666",
     "slug": "starbucks-jr-tokyo-station-nihombashi-guchi",
     "name": "Starbucks JR Tokyo Station Nihombashi-guchi",
     "nameJa": "スターバックス コーヒー JR東京駅日本橋口店",
@@ -18068,7 +18040,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0668",
+    "id": "w-0667",
     "slug": "starbucks-ginza-exitmelsa",
     "name": "Starbucks Ginza EXITMELSA",
     "nameJa": "スターバックス コーヒー 銀座EXITMELSA店",
@@ -18097,7 +18069,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0669",
+    "id": "w-0668",
     "slug": "starbucks-atre-ueno",
     "name": "Starbucks Atre Ueno",
     "nameJa": "スターバックス コーヒー アトレ上野店",
@@ -18126,7 +18098,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0670",
+    "id": "w-0669",
     "slug": "starbucks-ikebukuro-sunshine-dori",
     "name": "Starbucks Ikebukuro Sunshine-dori",
     "nameJa": "スターバックス コーヒー 池袋サンシャイン通り店",
@@ -18155,7 +18127,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0671",
+    "id": "w-0670",
     "slug": "starbucks-sanno-park-tower",
     "name": "Starbucks Sanno Park Tower",
     "nameJa": "スターバックス コーヒー 山王パークタワー店",
@@ -18184,7 +18156,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0672",
+    "id": "w-0671",
     "slug": "starbucks-gate-city-osaki",
     "name": "Starbucks Gate City Osaki",
     "nameJa": "スターバックス コーヒー ゲートシティ大崎店",
@@ -18213,7 +18185,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0673",
+    "id": "w-0672",
     "slug": "starbucks-gransta-tokyo-b1",
     "name": "Starbucks Gransta Tokyo B1",
     "nameJa": "スターバックス コーヒー グランスタ東京B1店",
@@ -18242,7 +18214,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0674",
+    "id": "w-0673",
     "slug": "starbucks-circles-ginza",
     "name": "Starbucks CIRCLES Ginza",
     "nameJa": "スターバックス コーヒー CIRCLES 銀座店",
@@ -18271,7 +18243,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0675",
+    "id": "w-0674",
     "slug": "starbucks-toyosu-center-building",
     "name": "Starbucks Toyosu Center Building",
     "nameJa": "スターバックス コーヒー 豊洲センタービル店",
@@ -18300,7 +18272,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0676",
+    "id": "w-0675",
     "slug": "starbucks-tokyo-skytree-town-solamachi-east-6f",
     "name": "Starbucks Tokyo Skytree Town Solamachi East 6F",
     "nameJa": "スターバックス コーヒー 東京スカイツリータウン・ソラマチ東6階店",
@@ -18329,7 +18301,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0678",
+    "id": "w-0677",
     "slug": "starbucks-tokyo-dome-city-laqua",
     "name": "Starbucks Tokyo Dome City LaQua",
     "nameJa": "スターバックス コーヒー 東京ドームシティ ラクーア店",
@@ -18358,7 +18330,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0679",
+    "id": "w-0678",
     "slug": "starbucks-ekia-kitasenju",
     "name": "Starbucks Ekia Kitasenju",
     "nameJa": "スターバックス コーヒー エキア北千住店",
@@ -18387,7 +18359,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0680",
+    "id": "w-0679",
     "slug": "starbucks-granduo-kamata",
     "name": "Starbucks Granduo Kamata",
     "nameJa": "スターバックス コーヒー グランデュオ蒲田店",
@@ -18416,7 +18388,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0681",
+    "id": "w-0680",
     "slug": "starbucks-shimokitazawa",
     "name": "Starbucks Shimokitazawa",
     "nameJa": "スターバックス コーヒー 下北沢店",
@@ -18445,7 +18417,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0682",
+    "id": "w-0681",
     "slug": "starbucks-ogikubo-town-seven",
     "name": "Starbucks Ogikubo Town Seven",
     "nameJa": "スターバックス コーヒー 荻窪タウンセブン店",
@@ -18474,7 +18446,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0683",
+    "id": "w-0682",
     "slug": "starbucks-beans-akabane",
     "name": "Starbucks Beans Akabane",
     "nameJa": "スターバックス コーヒー ビーンズ赤羽店",
@@ -18503,7 +18475,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0684",
+    "id": "w-0683",
     "slug": "starbucks-jiyugaoka-ekimae",
     "name": "Starbucks Jiyugaoka Ekimae",
     "nameJa": "スターバックス コーヒー 自由が丘駅前店",
@@ -18532,7 +18504,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0686",
+    "id": "w-0685",
     "slug": "starbucks-lala-terrace-minami-senju",
     "name": "Starbucks LaLa Terrace Minami-Senju",
     "nameJa": "スターバックス コーヒー LaLaテラス南千住店",
@@ -18561,7 +18533,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0687",
+    "id": "w-0686",
     "slug": "starbucks-kasai-rinkai-koen-station",
     "name": "Starbucks Kasai-Rinkai-Koen Station",
     "nameJa": "スターバックス コーヒー 葛西臨海公園駅店",
@@ -18590,7 +18562,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0688",
+    "id": "w-0687",
     "slug": "starbucks-emio-nerima",
     "name": "Starbucks Emio Nerima",
     "nameJa": "スターバックス コーヒー エミオ練馬店",
@@ -18619,10 +18591,10 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0689",
-    "slug": "reboot-cafe-ogikubo-2",
+    "id": "w-0688",
+    "slug": "reboot-cafe-ogikubo",
     "name": "Reboot Cafe Ogikubo",
-    "nameJa": "Reboot Cafe 荻窪",
+    "nameJa": "REBOOT CAFE 荻窪",
     "address": "B1F Gloria Bldg, 5-30-12 Ogikubo, Suginami-ku, Tokyo",
     "areaSlug": "suginami",
     "stationSlugs": [
@@ -18632,7 +18604,7 @@
     "lng": 139.620109,
     "nearestStation": "Ogikubo Station",
     "walkMinutes": 1,
-    "businessHours": "Mon-Fri 13:00-24:00; Sat/Sun/Hol 10:00-24:00",
+    "businessHours": "Mon-Fri 13:00-24:00, Sat/Sun/holidays 10:00-24:00 (hours vary by source)",
     "priceBand": "¥¥",
     "hasWifi": true,
     "wifiType": "free",
@@ -18641,13 +18613,13 @@
     "laptopFriendly": true,
     "open24h": false,
     "openLate": true,
-    "description": "A purpose-built focus-work cafe near Ogikubo's south exit where every one of its roughly 21 spacious desk seats has its own power outlet and free Wi-Fi.",
+    "description": "A cafe made for focused work, one minute from Ogikubo Station's south exit. Each of its roughly 21 roomy desk seats has its own power outlet, and Wi-Fi is free.",
     "lastChecked": "2026-08-01",
-    "confidence": "high",
+    "confidence": "medium",
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-ogikubo-workcafe/"
   },
   {
-    "id": "w-0691",
+    "id": "w-0690",
     "slug": "komeda-coffee-ogikubo-south-exit",
     "name": "Komeda Coffee Ogikubo South Exit",
     "nameJa": "コメダ珈琲店 荻窪南口店",
@@ -18676,7 +18648,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0692",
+    "id": "w-0691",
     "slug": "becks-coffee-shop-ogikubo",
     "name": "Beck's Coffee Shop Ogikubo",
     "nameJa": "ベックスコーヒーショップ 荻窪店",
@@ -18705,7 +18677,7 @@
     "instagram": "https://www.instagram.com/becks_coffee_shop/"
   },
   {
-    "id": "w-0693",
+    "id": "w-0692",
     "slug": "starbucks-coffee-lumine-ogikubo",
     "name": "Starbucks Coffee Lumine Ogikubo",
     "nameJa": "スターバックス コーヒー ルミネ荻窪店",
@@ -18734,7 +18706,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0694",
+    "id": "w-0693",
     "slug": "tullys-coffee-seibu-shinkin-ogikubo",
     "name": "Tully's Coffee Seibu Shinkin Ogikubo",
     "nameJa": "タリーズコーヒー 西武しんきん荻窪店",
@@ -18763,7 +18735,7 @@
     "instagram": "https://www.instagram.com/tullyscoffeejapan/"
   },
   {
-    "id": "w-0695",
+    "id": "w-0694",
     "slug": "doutor-coffee-koenji-south-exit",
     "name": "Doutor Coffee Koenji South Exit",
     "nameJa": "ドトールコーヒーショップ 高円寺南口店",
@@ -18792,7 +18764,7 @@
     "instagram": "https://www.instagram.com/doutor_coffee_official/"
   },
   {
-    "id": "w-0696",
+    "id": "w-0695",
     "slug": "kissashitsu-renoir-koenji-north-exit",
     "name": "Kissashitsu Renoir Koenji North Exit",
     "nameJa": "喫茶室ルノアール 高円寺北口駅前店",
@@ -18821,7 +18793,7 @@
     "instagram": "https://www.instagram.com/ginza_renoir_official/"
   },
   {
-    "id": "w-0697",
+    "id": "w-0696",
     "slug": "pronto-koenji-south-exit",
     "name": "Pronto Koenji South Exit",
     "nameJa": "プロント 高円寺南口店",
@@ -18850,7 +18822,7 @@
     "instagram": "https://www.instagram.com/pronto___official/"
   },
   {
-    "id": "w-0698",
+    "id": "w-0697",
     "slug": "coworking-cafe-bar-mui",
     "name": "Coworking Cafe-Bar mui",
     "nameJa": "コワーキングカフェ・バー mui",
@@ -18878,7 +18850,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-kouenji-workcafe/"
   },
   {
-    "id": "w-0700",
+    "id": "w-0699",
     "slug": "starbucks-coffee-asagaya-ekimae",
     "name": "Starbucks Coffee Asagaya Ekimae",
     "nameJa": "スターバックス コーヒー 阿佐ヶ谷駅前店",
@@ -18907,7 +18879,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0701",
+    "id": "w-0700",
     "slug": "cafe-and-bar-pronto-beans-asagaya",
     "name": "Cafe & Bar Pronto Beans Asagaya",
     "nameJa": "カフェ&バー プロント Beans阿佐ヶ谷店",
@@ -18936,7 +18908,7 @@
     "instagram": "https://www.instagram.com/pronto___official/"
   },
   {
-    "id": "w-0702",
+    "id": "w-0701",
     "slug": "coffee-and-bake-achoo",
     "name": "Coffee & Bake Achoo!",
     "nameJa": "Coffee & Bake Achoo!",
@@ -18964,7 +18936,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-asagaya-workcafe/"
   },
   {
-    "id": "w-0703",
+    "id": "w-0702",
     "slug": "penguin-cafe-asagaya",
     "name": "Penguin Cafe Asagaya",
     "nameJa": "ペンギンカフェ",
@@ -18992,7 +18964,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-asagaya-workcafe/"
   },
   {
-    "id": "w-0704",
+    "id": "w-0703",
     "slug": "lifework-cafe-nishi-ogikubo",
     "name": "LifeWork Cafe Nishi-Ogikubo",
     "nameJa": "ライフワーク（LifeWork Cafe）",
@@ -19020,7 +18992,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-nishiogikubo-coworking/"
   },
   {
-    "id": "w-0705",
+    "id": "w-0704",
     "slug": "starbucks-coffee-kinshicho-termina-2",
     "name": "Starbucks Coffee Kinshicho Termina 2",
     "nameJa": "スターバックスコーヒー 錦糸町テルミナ2店",
@@ -19049,7 +19021,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0706",
+    "id": "w-0705",
     "slug": "komedas-coffee-marui-kinshicho",
     "name": "Komeda's Coffee Marui Kinshicho",
     "nameJa": "コメダ珈琲店 錦糸町マルイ店",
@@ -19078,7 +19050,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0707",
+    "id": "w-0706",
     "slug": "tullys-coffee-kinshicho-termina",
     "name": "Tully's Coffee Kinshicho Termina",
     "nameJa": "タリーズコーヒー 錦糸町テルミナ店",
@@ -19107,7 +19079,7 @@
     "instagram": "https://www.instagram.com/tullyscoffeejapan/"
   },
   {
-    "id": "w-0708",
+    "id": "w-0707",
     "slug": "join-cafe",
     "name": "JOIN Cafe",
     "nameJa": "ジョインカフェ",
@@ -19135,7 +19107,7 @@
     "sourceUrl": "https://goworkship.com/magazine/kinshicho-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0709",
+    "id": "w-0708",
     "slug": "moxy-bar-and-lounge-kinshicho",
     "name": "Moxy Bar & Lounge Kinshicho",
     "nameJa": "モクシー東京錦糸町 バー&ラウンジ",
@@ -19163,7 +19135,7 @@
     "sourceUrl": "https://goworkship.com/magazine/kinshicho-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0711",
+    "id": "w-0710",
     "slug": "cafe-le-monde-kinshicho",
     "name": "Cafe Le Monde Kinshicho",
     "nameJa": "カフェ ル・モンド",
@@ -19191,7 +19163,7 @@
     "sourceUrl": "https://goworkship.com/magazine/kinshicho-cafe-wifi-dengen/"
   },
   {
-    "id": "w-0712",
+    "id": "w-0711",
     "slug": "excelsior-cafe-tokyo-skytree-east-tower",
     "name": "Excelsior Cafe Tokyo Skytree East Tower",
     "nameJa": "エクセルシオールカフェ 東京スカイツリーイーストタワー店",
@@ -19220,7 +19192,7 @@
     "instagram": "https://www.instagram.com/excelsiorcaffe_official/"
   },
   {
-    "id": "w-0713",
+    "id": "w-0712",
     "slug": "genba-kissaten",
     "name": "Genba Kissaten",
     "nameJa": "現場喫茶",
@@ -19248,7 +19220,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/"
   },
   {
-    "id": "w-0714",
+    "id": "w-0713",
     "slug": "benkyo-cafe-ryogoku-studio",
     "name": "Benkyo Cafe Ryogoku Studio",
     "nameJa": "勉強カフェ 両国スタジオ",
@@ -19276,7 +19248,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-ryogoku-workcafe/"
   },
   {
-    "id": "w-0715",
+    "id": "w-0714",
     "slug": "saint-marc-cafe-ryogoku-west-exit",
     "name": "Saint Marc Cafe Ryogoku West Exit",
     "nameJa": "サンマルクカフェ 両国西口店",
@@ -19305,7 +19277,7 @@
     "instagram": "https://www.instagram.com/saint_marc_cafe_official/"
   },
   {
-    "id": "w-0716",
+    "id": "w-0715",
     "slug": "cafe-veloce-ryogoku",
     "name": "Cafe Veloce Ryogoku",
     "nameJa": "カフェ・ベローチェ 両国店",
@@ -19334,7 +19306,7 @@
     "instagram": "https://www.instagram.com/cafe.veloce/"
   },
   {
-    "id": "w-0717",
+    "id": "w-0716",
     "slug": "rcafe192",
     "name": "Rcafe192",
     "nameJa": "Rcafe192",
@@ -19362,7 +19334,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-ryogoku-workcafe/"
   },
   {
-    "id": "w-0719",
+    "id": "w-0718",
     "slug": "tullys-coffee-ueno-mori-sakura-terrace",
     "name": "Tully's Coffee Ueno Mori Sakura Terrace",
     "nameJa": "タリーズコーヒー 上野の森さくらテラス店",
@@ -19391,7 +19363,7 @@
     "instagram": "https://www.instagram.com/tullyscoffeejapan/"
   },
   {
-    "id": "w-0720",
+    "id": "w-0719",
     "slug": "wired-cafe-atre-ueno",
     "name": "WIRED CAFE Atre Ueno",
     "nameJa": "ワイアードカフェ アトレ上野店",
@@ -19420,7 +19392,7 @@
     "instagram": "https://www.instagram.com/wiredcafe__ueno/"
   },
   {
-    "id": "w-0721",
+    "id": "w-0720",
     "slug": "chano-ma-ueno",
     "name": "chano-ma Ueno",
     "nameJa": "チャノマ 上野マルイ店",
@@ -19448,7 +19420,7 @@
     "sourceUrl": "https://office.yield-marketing.co.jp/coworking/recommended-ueno-workcafe/"
   },
   {
-    "id": "w-0722",
+    "id": "w-0721",
     "slug": "nanas-green-tea-ueno-marui",
     "name": "nana's green tea Ueno Marui",
     "nameJa": "nana's green tea 上野マルイ店",
@@ -19477,7 +19449,7 @@
     "instagram": "https://www.instagram.com/nanasgreentea_official/"
   },
   {
-    "id": "w-0723",
+    "id": "w-0722",
     "slug": "cafe-veloce-ueno-3-chome",
     "name": "Cafe Veloce Ueno 3-chome",
     "nameJa": "カフェ・ベローチェ 上野三丁目店",
@@ -19506,7 +19478,7 @@
     "instagram": "https://www.instagram.com/cafe.veloce/"
   },
   {
-    "id": "w-0724",
+    "id": "w-0723",
     "slug": "cafe-de-crie-jr-okachimachi",
     "name": "Cafe de Crie JR Okachimachi",
     "nameJa": "カフェ・ド・クリエ JR御徒町駅前店",
@@ -19535,7 +19507,7 @@
     "instagram": "https://www.instagram.com/cafedecrie/"
   },
   {
-    "id": "w-0725",
+    "id": "w-0724",
     "slug": "sekai-cafe-asakusa",
     "name": "SEKAI CAFE Asakusa",
     "nameJa": "浅草 SEKAIカフェ",
@@ -19564,7 +19536,7 @@
     "instagram": "https://www.instagram.com/sekai_cafe/"
   },
   {
-    "id": "w-0726",
+    "id": "w-0725",
     "slug": "starbucks-asakusa-ekimae",
     "name": "Starbucks Asakusa Ekimae",
     "nameJa": "スターバックス 浅草駅前店",
@@ -19593,7 +19565,7 @@
     "instagram": "https://www.instagram.com/starbucks_j/"
   },
   {
-    "id": "w-0727",
+    "id": "w-0726",
     "slug": "asakusa-cafe-dining-well",
     "name": "Asakusa Cafe Dining well",
     "nameJa": "浅草カフェダイニング well",
@@ -19621,7 +19593,7 @@
     "sourceUrl": "https://growing.jp/?p=893"
   },
   {
-    "id": "w-0728",
+    "id": "w-0727",
     "slug": "en-kuramae",
     "name": "en Kuramae",
     "nameJa": "鷰 en",
@@ -19649,7 +19621,7 @@
     "sourceUrl": "https://www.kamometomachi.com/en-cafe"
   },
   {
-    "id": "w-0729",
+    "id": "w-0728",
     "slug": "dandelion-chocolate-factory-and-cafe-kuramae",
     "name": "Dandelion Chocolate Factory & Cafe Kuramae",
     "nameJa": "ダンデライオン・チョコレート ファクトリー&カフェ蔵前",
@@ -19677,7 +19649,7 @@
     "instagram": "https://www.instagram.com/dandelion_chocolate_japan/"
   },
   {
-    "id": "w-0731",
+    "id": "w-0730",
     "slug": "cafe-veloce-asakusabashi",
     "name": "Cafe Veloce Asakusabashi",
     "nameJa": "カフェ・ベローチェ 浅草橋店",
@@ -19705,7 +19677,7 @@
     "instagram": "https://www.instagram.com/cafe.veloce/"
   },
   {
-    "id": "w-0732",
+    "id": "w-0731",
     "slug": "komeda-coffee-asakusabashi",
     "name": "Komeda Coffee Asakusabashi",
     "nameJa": "コメダ珈琲店 浅草橋店",
@@ -19733,7 +19705,7 @@
     "instagram": "https://www.instagram.com/komeda_coffee_official/"
   },
   {
-    "id": "w-0733",
+    "id": "w-0732",
     "slug": "mermaid-coffee-roasters-ikebukuro",
     "name": "Mermaid Coffee Roasters Ikebukuro",
     "nameJa": "マーメイドコーヒーロースターズ 池袋",
@@ -19761,7 +19733,7 @@
     "sourceUrl": "https://rtrp.jp/articles/12554/"
   },
   {
-    "id": "w-0735",
+    "id": "w-0734",
     "slug": "cafe-insquare-ikebukuro",
     "name": "Cafe Insquare Ikebukuro",
     "nameJa": "カフェ インスクエア 池袋",
@@ -19789,7 +19761,7 @@
     "sourceUrl": "https://goworkship.com/magazine/ikebukuro-nomado/"
   },
   {
-    "id": "w-0736",
+    "id": "w-0735",
     "slug": "seattles-best-coffee-ikebukuro-sunshine-60",
     "name": "Seattle's Best Coffee Ikebukuro Sunshine 60",
     "nameJa": "シアトルズベストコーヒー 池袋サンシャイン60店",
@@ -19818,7 +19790,7 @@
     "instagram": "https://www.instagram.com/seattlesbest_japan/"
   },
   {
-    "id": "w-0737",
+    "id": "w-0736",
     "slug": "sakura-cafe-ikebukuro",
     "name": "Sakura Cafe Ikebukuro",
     "nameJa": "サクラカフェ 池袋",
@@ -19846,7 +19818,7 @@
     "sourceUrl": "https://goworkship.com/magazine/ikebukuro-nomado/"
   },
   {
-    "id": "w-0738",
+    "id": "w-0737",
     "slug": "fukuro-book-and-coffee",
     "name": "Fukuro Book & Coffee",
     "nameJa": "本と珈琲 梟書茶房",
@@ -19873,7 +19845,7 @@
     "sourceUrl": "https://rtrp.jp/articles/12554/"
   },
   {
-    "id": "w-0740",
+    "id": "w-0739",
     "slug": "cafe-renoir-sugamo-ekimae",
     "name": "Cafe Renoir Sugamo Ekimae",
     "nameJa": "喫茶室ルノアール 巣鴨駅前店",
@@ -19902,7 +19874,7 @@
     "instagram": "https://www.instagram.com/ginza_renoir_official/"
   },
   {
-    "id": "w-0741",
+    "id": "w-0740",
     "slug": "becks-coffee-shop-sugamo",
     "name": "Beck's Coffee Shop Sugamo",
     "nameJa": "ベックスコーヒーショップ 巣鴨店",
@@ -19931,7 +19903,7 @@
     "instagram": "https://www.instagram.com/becks_coffee_shop/"
   },
   {
-    "id": "w-0742",
+    "id": "w-0741",
     "slug": "hakushaku-coffee-sugamo",
     "name": "Hakushaku Coffee Sugamo",
     "nameJa": "珈琲専門館 伯爵 巣鴨店",
@@ -19959,7 +19931,7 @@
     "sourceUrl": "https://blog.linkedge.jp/cafe-sugamo/"
   },
   {
-    "id": "w-0743",
+    "id": "w-0742",
     "slug": "tullys-coffee-otsuka",
     "name": "Tully's Coffee Otsuka",
     "nameJa": "タリーズコーヒー 大塚店",
@@ -19988,7 +19960,7 @@
     "instagram": "https://www.instagram.com/tullyscoffeejapan/"
   },
   {
-    "id": "w-0744",
+    "id": "w-0743",
     "slug": "doutor-coffee-mejiro-ekimae",
     "name": "Doutor Coffee Mejiro Ekimae",
     "nameJa": "ドトールコーヒーショップ 目白駅前店",
