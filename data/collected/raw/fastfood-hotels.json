@@ -47,25 +47,27 @@
   },
   {
     "name": "Freshness Burger Oizumi Gakuen",
-    "nameJa": "フレッシュネスバーガー大泉学園店",
+    "nameJa": "フレッシュネスバーガー グランエミオ大泉学園店",
     "areaSlug": "nerima",
     "ward": "Nerima",
     "nearestStation": "Oizumi-gakuen Station",
-    "walkMinutes": null,
-    "address": "Oizumi-gakuen, Nerima-ku, Tokyo",
+    "walkMinutes": 2,
+    "address": "1-28-1 Higashi-Oizumi, Grand Emio Oizumi-gakuen 1F, Nerima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
-    "powerDensity": "many",
+    "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "Hours vary; see official store page",
+    "businessHours": "Daily 9:00-23:00",
     "priceBand": "¥",
-    "description": "A comfortable burger shop by Oizumi-gakuen with free Wi-Fi and power outlets at nearly every seat, making it easy to work for a long time.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "description": "A Freshness Burger in the Grand Emio building by the north exit of Oizumi-gakuen Station, with free Wi-Fi and outlets at the wall-side sofa seats.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://search.freshnessburger.co.jp/detail/3031440/",
       "https://oharadesu.com/freshnessburger",
-      "https://search.freshnessburger.co.jp/fb/spot/list?c_d12=1"
+      "https://search.freshnessburger.co.jp/fb/spot/list?c_d12=1",
+      "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132103/kwdLst/"
     ]
   },
   {
@@ -97,7 +99,7 @@
     "areaSlug": "sumida",
     "ward": "Sumida",
     "nearestStation": "Kinshicho Station",
-    "walkMinutes": null,
+    "walkMinutes": 3,
     "address": "Shinoda Bldg, 1-4-8 Kinshi, Sumida-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
@@ -111,7 +113,9 @@
     "lastChecked": "2026-08-01",
     "sources": [
       "https://oasis.mogya.com/spot/entry_40790",
-      "https://jouer-style.jp/post-12625/"
+      "https://jouer-style.jp/post-12625/",
+      "https://r.gnavi.co.jp/7aunt2tk0000/",
+      "https://demae-can.com/shopDetail/3034447"
     ]
   },
   {

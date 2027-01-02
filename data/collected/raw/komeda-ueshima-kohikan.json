@@ -300,7 +300,7 @@
     "areaSlug": "bunkyo",
     "ward": "Bunkyo",
     "nearestStation": "Gokokuji",
-    "walkMinutes": null,
+    "walkMinutes": 2,
     "address": "1-17-11 Otowa, Hanawa Building 1F, Bunkyo-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
@@ -311,9 +311,10 @@
     "priceBand": "¥¥",
     "description": "An Ueshima cafe near Gokokuji Station with free Wi-Fi and outlet seats.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://shop.ufs.co.jp/ufs/spot/detail?code=4043"
+      "https://shop.ufs.co.jp/ufs/spot/detail?code=4043",
+      "https://shop.ufs.co.jp/ufs/station/spot/list?node=00002314&radius=5"
     ]
   },
   {
@@ -344,7 +345,7 @@
     "areaSlug": "nerima",
     "ward": "Nerima",
     "nearestStation": "Shakujii-koen",
-    "walkMinutes": null,
+    "walkMinutes": 1,
     "address": "4-1-17 Shakujii-machi, Emio Shakujii-koen 1F, Nerima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
@@ -355,9 +356,11 @@
     "priceBand": "¥¥",
     "description": "An Ueshima cafe in the station building at Shakujii-koen with free Wi-Fi and outlet seats.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://shop.ufs.co.jp/ufs/spot/detail?code=3702"
+      "https://shop.ufs.co.jp/ufs/spot/detail?code=3702",
+      "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132103/kwdLst/",
+      "https://r.gnavi.co.jp/ekx5z3mf0000/"
     ]
   },
   {
@@ -410,7 +413,7 @@
     "areaSlug": "itabashi",
     "ward": "Itabashi",
     "nearestStation": "Shin-Itabashi",
-    "walkMinutes": null,
+    "walkMinutes": 1,
     "address": "1-48-17 Itabashi, Dai-2 Kyoritsu Corporation Building 1F, Itabashi-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
@@ -420,9 +423,10 @@
     "businessHours": "7:00-21:30",
     "priceBand": "¥¥",
     "description": "A Kohikan coffee house near Shin-Itabashi Station with free Wi-Fi and power outlets, open early.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://c-united.co.jp/store/detail/065026/",
       "https://search-maps.com/charge_wifi/stores/16eea71c47b/"
     ]
   },

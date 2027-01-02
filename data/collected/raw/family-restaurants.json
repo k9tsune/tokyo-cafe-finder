@@ -198,14 +198,17 @@
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "Hours vary; see official store page",
+    "businessHours": "Daily 7:00-23:30",
     "priceBand": "¥",
     "description": "A budget family restaurant by Tobu-Nerima Station with free Wi-Fi, power outlets for customers at some seats, and a drink bar for cheap all-day work.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://store-info.skylark.co.jp/gusto/map/017881/",
       "https://oasis.mogya.com/spot/skylark_017881",
-      "https://www.watch.impress.co.jp/docs/news/1387993.html"
+      "https://www.watch.impress.co.jp/docs/news/1387993.html",
+      "https://tabelog.com/tokyo/A1322/A132203/13110819/dtlmap/",
+      "https://tabelog.com/tokyo/A1322/A132203/13110819/dtlrvwlst/"
     ]
   },
   {

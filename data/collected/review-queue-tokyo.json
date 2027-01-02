@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Nezu Cafe",
+    "nameJa": "ネズカフェ（根津珈琲店）",
+    "areaSlug": "bunkyo",
+    "ward": "Bunkyo",
+    "nearestStation": "Nezu",
+    "nearbyStations": [
+      "Todai-mae"
+    ],
+    "walkMinutes": 5,
+    "address": "1-27-6 Nezu, NIC Urban Heim Nezu Koen 102, Bunkyo-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Mon-Sat 9:00-21:00, Sun/Hol 9:00-18:00",
+    "priceBand": "¥¥",
+    "description": "A quiet coffee shop about five minutes from Nezu Station with Wi-Fi and free power outlets; it has a separate smoking area.",
+    "confidence": "low",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://retty.me/restaurant/100000010590/",
+      "https://tabelog.com/en/tokyo/A1311/A131106/13125052/",
+      "https://tabelog.com/tokyo/A1311/A131106/13125052/dtlrvwlst/B485262708/"
+    ],
+    "holdReason": "Wi-Fi and outlets come from one user-edited listing (Retty, updated 2026-09). It does not say the Wi-Fi is free, and Tabelog does not mention Wi-Fi or outlets. There is a separate smoking area. Needs a second source."
+  },
+  {
+    "name": "Brownies Cafe",
+    "nameJa": "ブラウニーズカフェ",
+    "areaSlug": "nerima",
+    "ward": "Nerima",
+    "nearestStation": "Ekoda",
+    "walkMinutes": null,
+    "address": "1-9-10 Toyotama-kami, Villa Ekoda 1F, Nerima-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": false,
+    "businessHours": "Mon, Wed-Sun 10:00-18:00 (last order 17:30); closed Tue",
+    "priceBand": "¥¥",
+    "description": "A small, quiet cafe about 170 m from Ekoda Station with free Wi-Fi; one review says it has power outlets.",
+    "confidence": "low",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://tabelog.com/en/tokyo/A1321/A132101/13279488/",
+      "https://tabelog.com/tokyo/A1321/A132101/13279488/dtlrvwlst/B462834462/?type=0",
+      "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132101/kwdLst/cafe/"
+    ],
+    "holdReason": "Free Wi-Fi is in the Tabelog store table, but outlets come from one short review line only. It has 13 seats, and no source says laptops are welcome. Needs a second outlet source before it goes on the site."
+  },
+  {
+    "name": "Starbucks Coffee EQUiA Narimasu",
+    "nameJa": "スターバックス コーヒー エキア成増店",
+    "areaSlug": "itabashi",
+    "ward": "Itabashi",
+    "nearestStation": "Narimasu",
+    "walkMinutes": 2,
+    "address": "2-13-1 Narimasu, EQUiA Narimasu 2F, Itabashi-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "laptopFriendly": true,
+    "businessHours": "7:00-22:30",
+    "priceBand": "¥¥",
+    "description": "A station-building Starbucks two minutes from Narimasu Station, with free Wi-Fi and power outlets at the counter seats.",
+    "confidence": "medium",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://store.starbucks.co.jp/detail-1361/",
+      "https://r.gnavi.co.jp/cxz2xaza0000/",
+      "https://www.ekiten.jp/shop_95199137/review/"
+    ],
+    "holdReason": "PROPOSED CHANGE to the live listing (outlets: not confirmed -> yes, at the counter). The only outlet source is one Ekiten review dated 2026-02-23 ('カウンター席にはコンセントもあり'). The gate sends a Starbucks outlet change to a human. The live record keeps outlets as 'not confirmed' until a second source agrees."
+  }
+]

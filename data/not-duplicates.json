@@ -15,6 +15,11 @@
       "a": "starbucks-jr-tokyo-station-nihombashi-guchi",
       "b": "starbucks-gransta-tokyo-b1",
       "why": "Two Starbucks at Tokyo Station that share a postal address: the Nihombashi exit shop and the Gransta B1 shop inside the ticket gates, with separate official store pages."
+    },
+    {
+      "a": "excelsior-caffe-tokyo-solamachi",
+      "b": "excelsior-cafe-tokyo-skytree-east-tower",
+      "why": "Two Excelsior Caffe shops at 1-1-2 Oshiage (Tokyo Skytree Town): Solamachi 1F and the East Tower office building 12F, with separate official store pages."
     }
   ],
   "stationPairs": [

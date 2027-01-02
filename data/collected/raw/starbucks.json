@@ -306,16 +306,17 @@
     "hasPower": true,
     "powerDensity": "counter",
     "laptopFriendly": true,
-    "businessHours": "10:00-23:00 (LO 22:30)",
+    "businessHours": "10:00-22:30",
     "priceBand": "¥¥",
     "description": "A Solamachi-mall Starbucks with free Wi-Fi and outlets confined mainly to the counter seats, some facing the Skytree, so grab a powered spot early on busy days.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://store.starbucks.co.jp/detail-1038/",
       "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/",
       "https://dwifi.mapion.co.jp/b/d_wifi/info/BA832391",
       "https://r.gnavi.co.jp/m97mbcgz0000/",
-      "https://store.starbucks.co.jp/detail-1038/"
+      "https://www.skytree-navi.com/solamachi-dengen-cafe/"
     ]
   },
   {
@@ -347,22 +348,26 @@
     "areaSlug": "bunkyo",
     "ward": "Bunkyo",
     "nearestStation": "Korakuen Station",
-    "walkMinutes": 2,
+    "walkMinutes": 3,
     "address": "1-1-1 Kasuga, LaQua, Bunkyo-ku, Tokyo 112-0003",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": null,
+    "hasPower": false,
     "powerDensity": "none",
     "laptopFriendly": true,
     "businessHours": "8:00-22:00 daily",
     "priceBand": "¥¥",
-    "description": "A Starbucks in the Tokyo Dome City LaQua mall with free Wi-Fi; power outlets are not confirmed here, so bring a charged laptop.",
+    "description": "A Starbucks in the Tokyo Dome City LaQua mall with free Wi-Fi but no outlet seats, so bring a charged laptop.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://r.gnavi.co.jp/dxunwas30000/",
       "https://store.starbucks.co.jp/detail-474/",
-      "https://search-maps.com/charge_wifi/wifi_near_station/%E5%BE%8C%E6%A5%BD%E5%9C%92/"
+      "https://r.gnavi.co.jp/dxunwas30000/",
+      "https://search-maps.com/charge_wifi/wifi_near_station/%E5%BE%8C%E6%A5%BD%E5%9C%92/",
+      "https://everyday-starbucks.com/2022/07/14/tokyo-dome-city-laqua/"
+    ],
+    "nearbyStations": [
+      "Kasuga"
     ]
   },
   {
@@ -590,10 +595,37 @@
     "priceBand": "¥¥",
     "description": "A Starbucks in the Emio Nerima station building with free Wi-Fi; power outlets are not confirmed here, so bring a charged laptop.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://store.starbucks.co.jp/detail-1688/",
       "https://r.gnavi.co.jp/fx5khg140000/",
-      "https://store.starbucks.co.jp/detail-1688/"
+      "https://search-maps.com/charge_wifi/stores/17d43213f37/",
+      "https://tabelog.com/en/tokyo/A1321/A132102/13232153/dtlrvwlst/"
+    ]
+  },
+  {
+    "name": "Starbucks Institute of Science Tokyo",
+    "nameJa": "スターバックス コーヒー 東京科学大学店",
+    "areaSlug": "bunkyo",
+    "ward": "Bunkyo",
+    "nearestStation": "Ochanomizu",
+    "walkMinutes": 2,
+    "address": "1-5-45 Yushima, Institute of Science Tokyo Building C 1F, Bunkyo-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "laptopFriendly": true,
+    "businessHours": "Mon-Fri 7:00-21:00, Sat/Sun/Hol 8:00-20:00",
+    "priceBand": "¥¥",
+    "description": "A Starbucks on the 1st floor of a university building two minutes from Ochanomizu Station, open to the public, with free Wi-Fi and about eight outlet seats at the window counter.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://store.starbucks.co.jp/detail-1819/",
+      "https://everyday-starbucks.com/2023/06/25/tmd/",
+      "https://goworkship.com/magazine/ochanomizu-cafe-dengen-wifi/",
+      "https://search-maps.com/charge_wifi/near_station/%E6%9C%AC%E9%83%B7%E4%B8%89%E4%B8%81%E7%9B%AE/"
     ]
   }
 ]

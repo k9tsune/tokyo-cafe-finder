@@ -394,14 +394,15 @@
     "hasPower": true,
     "powerDensity": "counter",
     "laptopFriendly": true,
-    "businessHours": "Mon-Sat 10:00-18:00 (closed Sun/holidays)",
+    "businessHours": "Mon-Fri 9:30-18:00 (some sources say from 9:00); closed Sat, Sun and holidays",
     "priceBand": "¥¥",
-    "description": "A bright, health-focused cafe near Ochanomizu with free Wi-Fi and power at the counter and some tables, good for daytime laptop work.",
+    "description": "A bright, health-focused cafe near Ochanomizu with free Wi-Fi and power at the counter and some tables, good for laptop work on weekdays (it is closed at weekends).",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
       "https://goworkship.com/magazine/ochanomizu-cafe-dengen-wifi/",
-      "https://office.yield-marketing.co.jp/coworking/recommended-ocyanomizu-workcafe/"
+      "https://office.yield-marketing.co.jp/coworking/recommended-ocyanomizu-workcafe/",
+      "https://tabelog.com/en/tokyo/A1310/A131002/13194145/"
     ]
   },
   {

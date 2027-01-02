@@ -6,18 +6,19 @@
     "ward": "Sumida",
     "nearestStation": "Kinshicho",
     "walkMinutes": 1,
-    "address": "1-2 Kinshi, Termina 2, Sumida-ku, Tokyo",
+    "address": "1-2-47 Kinshi, Termina 2, Sumida-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "Weekdays 6:30-23:00, Weekends 7:00-23:00",
+    "businessHours": "Daily 7:00-22:30",
     "priceBand": "¥¥",
-    "description": "A busy station-adjacent Starbucks that opens early and offers free Wi-Fi plus outlets at a portion of its seats, a reliable pre-work stop by the north exit.",
+    "description": "A busy Starbucks by the north exit of Kinshicho Station with free Wi-Fi and outlets at some seats, open from 7:00 every day.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://store.starbucks.co.jp/detail-987/",
       "https://goworkship.com/magazine/kinshicho-cafe-wifi-dengen/",
       "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/"
     ]
@@ -28,7 +29,7 @@
     "areaSlug": "sumida",
     "ward": "Sumida",
     "nearestStation": "Kinshicho",
-    "walkMinutes": 4,
+    "walkMinutes": 1,
     "address": "3-9-10 Kotobashi, Kinshicho Marui 2F, Sumida-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
@@ -39,8 +40,9 @@
     "priceBand": "¥¥",
     "description": "A roomy Komeda branch inside Marui with soft booth seating, free Wi-Fi and outlets, good for longer sit-down work sessions over a coffee and meal.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://www.komeda.co.jp/search/shopdetail.php?id=537",
       "https://goworkship.com/magazine/kinshicho-cafe-wifi-dengen/",
       "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/"
     ]
@@ -62,8 +64,9 @@
     "priceBand": "¥¥",
     "description": "Directly connected to the station, this Tully's has free Wi-Fi and a limited set of powered counter seats (about six), so it works best outside peak hours.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://shop.tullys.co.jp/detail/1830869",
       "https://goworkship.com/magazine/kinshicho-cafe-wifi-dengen/",
       "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/"
     ]
@@ -74,21 +77,25 @@
     "areaSlug": "sumida",
     "ward": "Sumida",
     "nearestStation": "Kinshicho",
-    "walkMinutes": 12,
+    "walkMinutes": 10,
     "address": "5-12-14 Kotobashi, Sumida-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "10:00-20:00 (closed Thu)",
+    "businessHours": "10:00-20:00 (closed Thursdays and the 2nd and 4th Wednesday)",
     "priceBand": "¥¥",
     "description": "A work-oriented cafe with large desks, free Wi-Fi, outlets and even a coworking-style pass, catering explicitly to people who want to stay a while and get things done.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://joincafe.jp/about/index.html",
       "https://goworkship.com/magazine/kinshicho-cafe-wifi-dengen/",
-      "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/"
+      "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/",
+      "https://joincafe.jp/access/index.html",
+      "https://joincafe.jp/cafework/index.html",
+      "https://joincafe.jp/menu/index.html"
     ]
   },
   {
@@ -108,10 +115,12 @@
     "priceBand": "¥¥",
     "description": "The open hotel lobby lounge welcomes non-guests around the clock with free Wi-Fi and outlets, a rare option for late-night or overnight laptop work near the station.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://www.marriott.com/ja/hotels/tyoox-moxy-tokyo-kinshicho/dining/",
       "https://goworkship.com/magazine/kinshicho-cafe-wifi-dengen/",
-      "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/"
+      "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/",
+      "https://r.gnavi.co.jp/rcc5gk200000/"
     ]
   },
   {
@@ -120,19 +129,20 @@
     "areaSlug": "sumida",
     "ward": "Sumida",
     "nearestStation": "Kinshicho",
-    "walkMinutes": 1,
+    "walkMinutes": 3,
     "address": "3-9-10 Kotobashi, Kinshicho Marui 3F, Sumida-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "9:00-21:00",
+    "businessHours": "9:00-20:00",
     "priceBand": "¥",
     "description": "An affordable Cafe de Crie branch in Marui described as having free Wi-Fi and around ten outlets, a better-than-average power supply for a budget chain.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://c-united.co.jp/store/detail/071314/",
       "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/"
     ]
   },
@@ -143,20 +153,22 @@
     "ward": "Sumida",
     "nearestStation": "Kinshicho",
     "walkMinutes": 1,
-    "address": "3-14-10 Kotobashi B1F, Sumida-ku, Tokyo",
+    "address": "3-14-10 Kotobashi, Yamamoto Bldg B1F, Sumida-ku, Tokyo",
     "hasWifi": null,
     "wifiType": "none",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "9:00-20:30 (closed Mon)",
+    "businessHours": "Tue-Fri 9:00-20:30, Sat/Sun 9:00-20:00 (closed Mon)",
     "priceBand": "¥¥",
     "description": "A retro basement coffee house seconds from the south exit that offers outlets at seats, though sources disagree on whether Wi-Fi is available so plan to tether if needed.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
       "https://goworkship.com/magazine/kinshicho-cafe-wifi-dengen/",
-      "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/"
+      "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/",
+      "https://tabelog.com/en/tokyo/A1312/A131201/13088920/",
+      "https://retty.me/area/PRE13/ARE17/SUB1701/100000070611/reports/"
     ]
   },
   {
@@ -176,10 +188,12 @@
     "priceBand": "¥",
     "description": "A quiet, high-ceilinged 12th-floor branch that lists free Wi-Fi and outlets and is widely recommended as a Skytree-area nomad-work spot with skyline views.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=5000274",
       "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/",
-      "https://shop.doutor.co.jp/doutor/spot/detail?code=5000274"
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00000813&radius=5",
+      "https://www.skytree-navi.com/solamachi-dengen-cafe/"
     ]
   },
   {
@@ -195,13 +209,16 @@
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "Wed-Fri 11:00-19:00, Sat/Sun/Hol 11:00-18:00 (closed Mon-Tue)",
+    "businessHours": "Mon, Wed-Fri 11:00-17:00; Sat/Sun/Hol 10:00-17:00 (last order 16:30); closed Tue",
     "priceBand": "¥¥",
-    "description": "A small construction-site-themed kissaten (a traditional Japanese coffee house) offering free high-speed Wi-Fi and about five seats fitted with outlets and USB, plus cheap drink refills for lingering workers.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "description": "A small construction-site-themed kissaten (a traditional Japanese coffee house) with free high-speed Wi-Fi, power outlets with USB, and 110-yen drink refills for people who stay to work.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/"
+      "https://genbacafe.tokyo/",
+      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/",
+      "https://genbacafe.tokyo/access/",
+      "https://r.gnavi.co.jp/je1uhm4v0000/"
     ]
   },
   {
@@ -217,12 +234,13 @@
     "hasPower": true,
     "powerDensity": "many",
     "laptopFriendly": true,
-    "businessHours": "Weekdays 6:00-23:00, Sat 6:00-21:00, Sun/Hol 6:00-20:00",
+    "businessHours": "Daily 6:00-23:00 (staffed reception: weekdays 10:00-21:00, Sat/Sun/Hol 10:00-19:00)",
     "priceBand": "¥¥",
-    "description": "A paid-membership study lounge steps from the east exit where every seat has an outlet, Wi-Fi is free to members, and meeting rooms and free drinks support all-day work.",
+    "description": "A paid study lounge steps from the east exit of Ryogoku Station, where every seat has an outlet and Wi-Fi and drinks are included; visitors can buy a 1-hour or 1-day ticket.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://www.benkyo-cafe.net/studio/ryogoku/",
       "https://office.yield-marketing.co.jp/coworking/recommended-ryogoku-workcafe/"
     ]
   },
@@ -243,8 +261,9 @@
     "priceBand": "¥",
     "description": "A large 115-seat budget chain cafe near the west exit with free Wi-Fi and outlets at window counters and big tables, giving it decent capacity for casual laptop work.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://www.saint-marc-hd.com/saintmarccafe/shop/680/",
       "https://office.yield-marketing.co.jp/coworking/recommended-ryogoku-workcafe/"
     ]
   },
@@ -265,8 +284,9 @@
     "priceBand": "¥",
     "description": "A cheap, spacious Veloce a minute from the east exit that provides free Wi-Fi and outlets primarily at counter seats, handy for a quick low-cost work stop.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://c-united.co.jp/store/detail/000404/",
       "https://office.yield-marketing.co.jp/coworking/recommended-ryogoku-workcafe/"
     ]
   },
@@ -277,7 +297,7 @@
     "ward": "Sumida",
     "nearestStation": "Ryogoku",
     "walkMinutes": 6,
-    "address": "1-9-2 Yokoami, AHBASE, Sumida-ku, Tokyo",
+    "address": "1-9-2 Yokoami, NTT Docomo Sumida Bldg (low-rise wing), AHBASE, Sumida-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
@@ -286,10 +306,11 @@
     "businessHours": "Weekdays 11:00-18:00 (break 14:00-15:00), Weekends 10:00-18:00",
     "priceBand": "¥¥",
     "description": "A relaxed pet-friendly cafe with vegan and gluten-free options offering free Wi-Fi and outlets at counter seating, a calmer alternative a few minutes from the west exit.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-ryogoku-workcafe/"
+      "https://office.yield-marketing.co.jp/coworking/recommended-ryogoku-workcafe/",
+      "https://ssl.tabelog.com/en/tokyo/A1312/A131201/13226276/dtlratings"
     ]
   },
   {
@@ -299,19 +320,265 @@
     "ward": "Sumida",
     "nearestStation": "Honjo-Azumabashi",
     "walkMinutes": 9,
-    "address": "2-16-5 Honjo, KAIKA Tokyo 1F, Sumida-ku, Tokyo",
+    "address": "2-16-5 Honjo, KAIKA Tokyo by THE SHARE HOTELS 1F, Sumida-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": false,
+    "hasPower": null,
     "powerDensity": "none",
     "laptopFriendly": false,
-    "businessHours": "Weekdays 7:00-19:00, Weekends 10:00-19:00 (LO 18:30)",
+    "businessHours": "Weekdays 7:00-19:00, Sat/Sun/Hol 10:00-19:00 (cafe menu from 11:00, last order 18:30)",
     "priceBand": "¥¥",
-    "description": "An art-warehouse specialty coffee cafe with free Wi-Fi and a design-led interior, though no outlets are noted, so it suits short sessions on a charged laptop.",
+    "description": "A specialty coffee and vegan cafe in a gallery-like space with free Wi-Fi; sources disagree on outlets, so come with a charged laptop.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/"
+      "https://safn.jp/",
+      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/",
+      "https://tabelog.com/tokyo/A1312/A131203/13272227/dtlrvwlst/B504281199/?type=0"
+    ]
+  },
+  {
+    "name": "Excelsior Caffe Tokyo Solamachi",
+    "nameJa": "エクセルシオール カフェ 東京ソラマチ店",
+    "areaSlug": "sumida",
+    "ward": "Sumida",
+    "nearestStation": "Oshiage",
+    "walkMinutes": 5,
+    "address": "1-1-2 Oshiage, Tokyo Skytree Town Solamachi 1F, Sumida-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "laptopFriendly": true,
+    "businessHours": "Daily 7:00-22:00",
+    "priceBand": "¥",
+    "description": "An Excelsior Caffe on the 1st floor of Tokyo Solamachi, near Tokyo Skytree Station, with free Wi-Fi and outlets at the counter seats.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=5000275",
+      "https://www.skytree-navi.com/solamachi-dengen-cafe/",
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00000813&radius=5"
+    ]
+  },
+  {
+    "name": "Doutor Coffee Shop Kinshicho North Exit",
+    "nameJa": "ドトールコーヒーショップ 錦糸町北口店",
+    "areaSlug": "sumida",
+    "ward": "Sumida",
+    "nearestStation": "Kinshicho",
+    "walkMinutes": 1,
+    "address": "3-2-1 Kinshi, Arca East 1F, Sumida-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Weekdays 6:45-21:30, Sat 7:00-21:30, Sun/Hol 7:00-20:30",
+    "priceBand": "¥",
+    "description": "A small Doutor in Arca East by the north exit of Kinshicho Station, with free Wi-Fi and outlets at some seats, open from 6:45 on weekdays.",
+    "confidence": "medium",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1010607",
+      "https://xn--hckh0ks74xei0b.jp/%E3%83%89%E3%83%88%E3%83%BC%E3%83%AB%E9%8C%A6%E7%B3%B8%E7%94%BA%E5%8C%97%E5%8F%A3%E5%BA%97/",
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00001824&radius=5"
+    ]
+  },
+  {
+    "name": "Doutor Coffee Shop Kinshicho Rakutenchi B1",
+    "nameJa": "ドトールコーヒーショップ 錦糸町楽天地ビル地下店",
+    "areaSlug": "sumida",
+    "ward": "Sumida",
+    "nearestStation": "Kinshicho",
+    "walkMinutes": 1,
+    "address": "4-27-14 Kotobashi, Rakutenchi Bldg B1F, Sumida-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Weekdays 7:00-21:00, Sat 8:00-21:00, Sun/Hol 8:00-20:00",
+    "priceBand": "¥",
+    "description": "A non-smoking Doutor in the basement of the Rakutenchi Building (Kinshicho PARCO) by Kinshicho Station, with free Wi-Fi and power outlets.",
+    "confidence": "medium",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1010568",
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00001824&radius=5"
+    ]
+  },
+  {
+    "name": "Saint Marc Cafe & Cha Ryogoku East Exit",
+    "nameJa": "サンマルクカフェ＆茶 両国東口店",
+    "areaSlug": "sumida",
+    "ward": "Sumida",
+    "nearestStation": "Ryogoku",
+    "walkMinutes": 5,
+    "address": "3-25-8 Ryogoku, Sumida-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Daily 7:00-22:30",
+    "priceBand": "¥",
+    "description": "A new Saint Marc Cafe (opened in October 2026) near the east exit of JR Ryogoku Station, with 75 non-smoking seats, Wi-Fi and power outlets.",
+    "confidence": "medium",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://www.saint-marc-hd.com/saintmarccafe/shop/1009/",
+      "https://www.saint-marc-hd.com/saintmarccafe/news/1584/"
+    ]
+  },
+  {
+    "name": "Starbucks Coffee Kinshicho PARCO",
+    "nameJa": "スターバックス コーヒー 錦糸町パルコ店",
+    "areaSlug": "sumida",
+    "ward": "Sumida",
+    "nearestStation": "Kinshicho",
+    "walkMinutes": 4,
+    "address": "4-27-14 Kotobashi, Rakutenchi Bldg (Kinshicho PARCO) 2F, Sumida-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "laptopFriendly": true,
+    "businessHours": "Daily 7:00-22:30",
+    "priceBand": "¥¥",
+    "description": "A Starbucks on the 2nd floor of Kinshicho PARCO with free Wi-Fi and outlets at the counter seats that face the kitchen.",
+    "confidence": "medium",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://store.starbucks.co.jp/detail-1645/",
+      "https://delicious-experience.info/kinshicho-powercafe/",
+      "https://goworkship.com/magazine/kinshicho-cafe-wifi-dengen/",
+      "https://vokka.jp/16324/"
+    ]
+  },
+  {
+    "name": "ENRICH",
+    "nameJa": "エンリッチ",
+    "areaSlug": "sumida",
+    "ward": "Sumida",
+    "nearestStation": "Oshiage",
+    "walkMinutes": 1,
+    "address": "4-15-9 Narihira, Mitani Bldg 1F, Sumida-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Mon, Wed 9:00-16:00; Tue, Thu-Sun and holidays 9:00-16:00 and 17:30-21:00 (irregular closing days)",
+    "priceBand": "¥¥",
+    "description": "A bright, white-toned brunch cafe one minute from Exit B1 of Oshiage Station, with free Wi-Fi and power outlets; weekend visits may be limited to 90 minutes.",
+    "confidence": "medium",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://enrich-tokyo.com/pages/access",
+      "https://tabelog.com/tokyo/A1312/A131203/13299616/table/",
+      "https://tabelog.com/keywords/wifi/tokyo/C13107/kwdLst/cafe/",
+      "https://tabelog.com/tokyo/A1312/A131203/13299616/dtlrvwlst/"
+    ]
+  },
+  {
+    "name": "McDonald's Kinshicho Ekimae Plaza Bldg",
+    "nameJa": "マクドナルド 錦糸町駅前プラザビル店",
+    "areaSlug": "sumida",
+    "ward": "Sumida",
+    "nearestStation": "Kinshicho",
+    "walkMinutes": 2,
+    "address": "3-8-7 Kotobashi, Kinshicho Ekimae Plaza Bldg 1F-2F, Sumida-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "24 hours (takeout only 3:00-5:00; closed Wednesdays 2:00-5:00 for maintenance)",
+    "priceBand": "¥",
+    "description": "A two-floor McDonald's two minutes from the south exit of Kinshicho Station, open 24 hours with free Wi-Fi and power outlets; from 3:00 to 5:00 it is takeout only.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://map.mcdonalds.co.jp/map/13954",
+      "https://tabelog.com/en/tokyo/A1312/A131201/13247772/",
+      "https://tabelog.com/en/tokyo/A1312/A131201/13247772/dtlrvwlst/",
+      "https://tabelog.com/tokyo/A1312/A131201/13247772/dtlrvwlst/B460107069/?use_type=0&smp=1"
+    ]
+  },
+  {
+    "name": "Manga Land Kinshicho",
+    "nameJa": "まんがランド 錦糸町店",
+    "areaSlug": "sumida",
+    "ward": "Sumida",
+    "nearestStation": "Kinshicho",
+    "walkMinutes": 3,
+    "address": "3-10-7 Kotobashi, Kobayashi Bldg 2F, Sumida-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "24 hours",
+    "description": "A 24-hour manga kissa (a manga and internet cafe) three minutes from Kinshicho Station, with free Wi-Fi, power outlets and private booths; note that smoking is allowed in part of the shop.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://page.line.me/uhs7159l",
+      "https://www.spacemarket.com/spaces/mangalandkinshicho/",
+      "https://www.ekiten.jp/shop_6010955/",
+      "https://spacemarket.com/p/K3hb6zOpMJoRJ1S8"
+    ]
+  },
+  {
+    "name": "Gusto Oshiage",
+    "nameJa": "ガスト 押上店",
+    "areaSlug": "sumida",
+    "ward": "Sumida",
+    "nearestStation": "Oshiage",
+    "walkMinutes": 2,
+    "address": "3-17-9 Narihira, Maruhon Bldg 2F, Sumida-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Daily 7:00-23:30",
+    "priceBand": "¥",
+    "description": "A Gusto famiresu (family restaurant) on the 2nd floor of a building next to the Narihira exit of Oshiage Station, open until 23:30, with free Wi-Fi and outlets at the window seats.",
+    "confidence": "medium",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://store-info.skylark.co.jp/yutaiken/map/018690/",
+      "https://tabelog.com/en/tokyo/A1312/A131203/13183764/",
+      "https://tabelog.com/tokyo/A1312/A131203/13183764/dtlrvwlst/B496173438/?followee_only=false&type=0",
+      "https://www.skylark.co.jp/en/wi-fi/",
+      "https://retty.me/restaurant/100000100561/"
+    ]
+  },
+  {
+    "name": "Denny's Kinshicho Ekimae",
+    "nameJa": "デニーズ 錦糸町駅前店",
+    "areaSlug": "sumida",
+    "ward": "Sumida",
+    "nearestStation": "Kinshicho",
+    "walkMinutes": 3,
+    "address": "3-8-7 Kotobashi, Kinshicho Ekimae Plaza Bldg 3F, Sumida-ku, Tokyo",
+    "hasWifi": null,
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Daily 7:00-23:00 (last order 22:30)",
+    "priceBand": "¥",
+    "description": "A Denny's famiresu (family restaurant) three minutes from the south exit of Kinshicho Station, open until 23:00, with power outlets and counter seats; Wi-Fi is not confirmed.",
+    "confidence": "medium",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://shop.dennys.jp/map/21993/",
+      "https://www.dennys.jp/pdf/charge.pdf?1202=",
+      "https://www.dennys.jp/service/charge/",
+      "https://tabelog.com/en/tokyo/A1312/A131201/13246452/",
+      "https://retty.me/restaurant/100001541227/"
     ]
   }
 ]
