@@ -490,20 +490,23 @@
     "ward": "Nerima",
     "nearestStation": "Ekoda Station",
     "walkMinutes": 1,
-    "address": "Asahigaoka, Nerima-ku, Tokyo",
+    "address": "1-76-8 Asahigaoka, Nerima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "counter",
     "laptopFriendly": true,
-    "businessHours": "Hours vary; check official site",
+    "businessHours": "24 hours (closed Mondays 0:00-6:00 for maintenance)",
     "priceBand": "¥",
-    "description": "In front of Ekoda Station, this branch has free Wi-Fi and power outlets at some seats.",
+    "description": "In front of Ekoda Station, this three-floor McDonald's has free Wi-Fi and power outlets at the counter seats.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://map.mcdonalds.co.jp/map/13944",
       "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/",
-      "https://www.mcdonalds.co.jp/shop/mcdwifi/"
+      "https://www.mcdonalds.co.jp/shop/mcdwifi/",
+      "https://tabelog.com/tokyo/A1321/A132101/13182823/dtlrvwlst/?trailing_slash=true&type=0",
+      "https://www.ekiten.jp/shop_48541958/access/"
     ]
   },
   {
@@ -512,21 +515,23 @@
     "areaSlug": "nerima",
     "ward": "Nerima",
     "nearestStation": "Oizumi-gakuen Station",
-    "walkMinutes": null,
-    "address": "Higashi-Oizumi, Nerima-ku, Tokyo",
+    "walkMinutes": 1,
+    "address": "1-30-6 Higashi-Oizumi, Nerima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
-    "powerDensity": "counter",
+    "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "Hours vary; check official site",
+    "businessHours": "Daily 7:00-23:00",
     "priceBand": "¥",
-    "description": "Near Oizumi-gakuen Station, this McDonald's has free Wi-Fi and power outlets at some seats for work.",
+    "description": "One minute from the north exit of Oizumi-gakuen Station, this three-floor McDonald's has Wi-Fi and some power outlets.",
     "confidence": "medium",
     "lastChecked": "2026-08-01",
     "sources": [
+      "https://map.mcdonalds.co.jp/map/13064",
       "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/",
-      "https://www.mcdonalds.co.jp/shop/mcdwifi/"
+      "https://www.mcdonalds.co.jp/shop/mcdwifi/",
+      "https://tabelog.com/en/tokyo/A1321/A132103/13134738/"
     ]
   },
   {
@@ -675,20 +680,23 @@
     "ward": "Itabashi",
     "nearestStation": "Takashimadaira Station",
     "walkMinutes": 1,
-    "address": "Takashimadaira, Itabashi-ku, Tokyo",
+    "address": "8-5-7 Takashimadaira, Itabashi-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
-    "powerDensity": "counter",
+    "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "Hours vary; check official site",
+    "businessHours": "6:30-1:00 (takeout only after midnight)",
     "priceBand": "¥",
     "description": "By Takashimadaira Station, this branch has free Wi-Fi and power outlets at some seats.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://map.mcdonalds.co.jp/map/13555",
       "https://xn--hckh0ks74xei0b.jp/category/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89/",
-      "https://www.mcdonalds.co.jp/shop/mcdwifi/"
+      "https://www.mcdonalds.co.jp/shop/mcdwifi/",
+      "https://xn--hckh0ks74xei0b.jp/%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E9%AB%98%E5%B3%B6%E5%B9%B3%E9%A7%85%E5%89%8D%E5%BA%97/",
+      "https://tabelog.com/tokyo/A1322/A132205/13093701/dtlmap/"
     ]
   },
   {

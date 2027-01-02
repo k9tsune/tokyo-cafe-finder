@@ -6,20 +6,22 @@
     "ward": "Nerima",
     "nearestStation": "Oizumi-gakuen",
     "walkMinutes": 1,
-    "address": "1-30-4 Higashi-Oizumi, Sanko Sangyo Bldg 1F, Nerima-ku, Tokyo",
+    "address": "1-30-4 Higashi-Oizumi, Sanko Sangyo No. 7 Bldg 1F, Nerima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "",
+    "businessHours": "Weekdays 6:45-22:00, Sat/Sun/Hol 7:00-21:00",
     "priceBand": "¥",
     "description": "A ground-floor Doutor branch seconds from the north exit that two listings agree offers outlet-equipped seating and free Wi-Fi for casual work.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1011903",
       "https://search-maps.com/charge_wifi/wifi_near_station/%E5%A4%A7%E6%B3%89%E5%AD%A6%E5%9C%92/",
-      "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132103/kwdLst/"
+      "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132103/kwdLst/",
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00005669&radius=5"
     ]
   },
   {
@@ -35,14 +37,16 @@
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "",
+    "businessHours": "Weekdays 6:30-22:00, Sat/Sun/Hol 6:45-22:00",
     "priceBand": "¥",
     "description": "A second Doutor essentially at the station side of Oizumi-gakuen that both a charging directory and Tabelog describe as having power outlets and free Wi-Fi.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1011301",
       "https://search-maps.com/charge_wifi/wifi_near_station/%E5%A4%A7%E6%B3%89%E5%AD%A6%E5%9C%92/",
-      "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132103/kwdLst/"
+      "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132103/kwdLst/",
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00005669&radius=5"
     ]
   },
   {
@@ -52,20 +56,21 @@
     "ward": "Nerima",
     "nearestStation": "Oizumi-gakuen",
     "walkMinutes": 4,
-    "address": "1-20-24 Higashi-Oizumi, Nerima-ku, Tokyo",
+    "address": "1-20-24 Higashi-Oizumi, Mikura Bldg 2F, Nerima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "",
+    "businessHours": "Daily 7:00-23:00 (eat-in until 22:30)",
     "priceBand": "¥¥",
     "description": "A roomy Komeda's Coffee where select seats have outlets and the chain-wide Komeda Free Wi-Fi is available, making it a comfortable spot for longer sit-down work.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://www.komeda.co.jp/shop/detail.html?id=782",
       "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132103/kwdLst/",
-      "https://www.komeda.co.jp/shop/detail.html?id=782"
+      "https://search-maps.com/charge_wifi/wifi_near_station/%E5%A4%A7%E6%B3%89%E5%AD%A6%E5%9C%92/"
     ]
   },
   {
@@ -81,12 +86,13 @@
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "Weekdays 7:30-21:00 / Weekends 8:00-21:00",
+    "businessHours": "Weekdays 7:30-22:00, Sat 8:00-22:00, Sun/Hol 8:00-21:00",
     "priceBand": "¥¥",
     "description": "A one-minute-from-the-west-exit Ueshima Coffee inside the Emio complex that Tabelog reports has ample outlets and Wi-Fi, opening early on weekdays for morning work.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://shop.ufs.co.jp/ufs/spot/detail?code=3702",
       "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132103/kwdLst/",
       "https://dengen-cafe.com/cafes/13926"
     ]
@@ -104,14 +110,16 @@
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "",
+    "businessHours": "Weekdays 7:30-22:00 (check the official page for weekend hours)",
     "priceBand": "¥",
     "description": "A Tully's about a two-minute walk from the station that a charging directory and Tabelog agree provides free Tully's Wi-Fi plus multiple outlet-equipped seats.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://shop.tullys.co.jp/detail/1000891",
       "https://search-maps.com/charge_wifi/wifi_near_station/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%85%AC%E5%9C%92/",
-      "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132103/kwdLst/"
+      "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132103/kwdLst/",
+      "https://tabelog.com/matome/25918/"
     ]
   },
   {
@@ -120,20 +128,22 @@
     "areaSlug": "nerima",
     "ward": "Nerima",
     "nearestStation": "Hikarigaoka",
-    "walkMinutes": 3,
+    "walkMinutes": 2,
     "address": "2-10-1 Hikarigaoka, Nerima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "",
+    "businessHours": "Weekdays 7:00-21:30, Sat/Sun/Hol 7:30-20:30",
     "priceBand": "¥",
     "description": "A Doutor branch in the Hikarigaoka area flagged as having power outlets and in-store Wi-Fi, called out as the most work-capable option near the station.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://search-maps.com/charge_wifi/wifi_near_station/%E5%85%89%E3%81%8C%E4%B8%98/"
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1010978",
+      "https://search-maps.com/charge_wifi/wifi_near_station/%E5%85%89%E3%81%8C%E4%B8%98/",
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00002321&radius=5"
     ]
   },
   {
@@ -142,20 +152,23 @@
     "areaSlug": "nerima",
     "ward": "Nerima",
     "nearestStation": "Hikarigaoka",
-    "walkMinutes": 1,
+    "walkMinutes": 5,
     "address": "5-1-1 Hikarigaoka, Hikarigaoka IMA, Nerima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": null,
+    "hasPower": false,
     "powerDensity": "none",
     "laptopFriendly": true,
-    "businessHours": "",
+    "businessHours": "Weekdays 7:00-22:00, Sat/Sun/Hol 8:00-22:00",
     "priceBand": "¥¥",
-    "description": "A Starbucks inside the Hikarigaoka IMA mall right by the station with free Wi-Fi, though no source confirms usable power outlets at this branch.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "description": "A Starbucks in the Hikarigaoka IMA mall near the station with free Wi-Fi but no power outlets, so bring a charged laptop.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://search-maps.com/charge_wifi/wifi_near_station/%E5%85%89%E3%81%8C%E4%B8%98/"
+      "https://store.starbucks.co.jp/detail-1885/",
+      "https://search-maps.com/charge_wifi/wifi_near_station/%E5%85%89%E3%81%8C%E4%B8%98/",
+      "https://tabelog.com/keywords/wifi/tokyo/C13120/kwdLst/SC1001/",
+      "https://search-maps.com/charge_wifi/stores/17d4327944a/"
     ]
   },
   {
@@ -164,20 +177,145 @@
     "areaSlug": "nerima",
     "ward": "Nerima",
     "nearestStation": "Nerima",
-    "walkMinutes": 2,
+    "walkMinutes": 1,
     "address": "1-5-6 Nerima, Crystal Bldg 1F, Nerima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "",
+    "businessHours": "Daily 6:45-21:00",
     "priceBand": "¥",
-    "description": "A Doutor near Nerima station's west exit listed with power outlets and free carrier Wi-Fi, though confirmation comes from a single directory.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "description": "A large Doutor one minute from the west exit of Nerima Station, with free Wi-Fi and power outlets.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1011960",
       "https://search-maps.com/charge_wifi/wifi_near_station/%E7%B7%B4%E9%A6%AC/"
+    ]
+  },
+  {
+    "name": "Maruju Coppe-kan",
+    "nameJa": "マルジュー コッペ館",
+    "areaSlug": "nerima",
+    "ward": "Nerima",
+    "nearestStation": "Nerima",
+    "walkMinutes": 1,
+    "address": "1-5-7 Nerima, Nerima-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Mon-Sat 7:00-21:30 (last order 21:00), Sun/Hol 7:00-21:00 (last order 20:30)",
+    "priceBand": "¥",
+    "description": "A bakery 30 seconds from the west exit of Nerima Station, with an eat-in cafe on the 2nd floor that has free Wi-Fi and power outlets.",
+    "confidence": "medium",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://tabelog.com/en/tokyo/A1321/A132102/13321260/",
+      "https://tabelog.com/tokyo/A1321/A132102/13321260/dtlrvwlst/B529028620/?type=0",
+      "https://tabelog.com/en/tokyo/A1321/A132102/13321260/dtlrvwlst/",
+      "https://tabelog.com/keywords/wifi/tokyo/A1321/A132102/kwdLst/cafe/"
+    ]
+  },
+  {
+    "name": "Must Have Coffee",
+    "nameJa": "マスト ハブ コーヒー",
+    "areaSlug": "nerima",
+    "ward": "Nerima",
+    "nearestStation": "Ekoda",
+    "walkMinutes": 4,
+    "address": "1-56-6 Asahigaoka, Aoki Bldg 1F, Nerima-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "9:30-18:30 (closed Thu and Sun)",
+    "priceBand": "¥",
+    "description": "A small coffee shop four minutes from the south exit of Ekoda Station, with outlets at the wall seats and Wi-Fi mentioned by a reviewer; seats are limited to 90 minutes.",
+    "confidence": "medium",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://tabelog.com/en/tokyo/A1321/A132101/13269720/",
+      "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132101/kwdLst/cafe/",
+      "https://tabelog.com/keywords/wifi/tokyo/C13120/kwdLst/SC1001/",
+      "https://www.tokyoartbeat.com/en/venues/-/must-have-coffee"
+    ]
+  },
+  {
+    "name": "Doutor Coffee Shop Nerima Senkawa-dori",
+    "nameJa": "ドトールコーヒーショップ 練馬千川通り店",
+    "areaSlug": "nerima",
+    "ward": "Nerima",
+    "nearestStation": "Nerima",
+    "walkMinutes": 2,
+    "address": "5-18-9 Toyotama-kita, Kono Bldg 1F, Nerima-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Weekdays 6:30-21:00, Sat/Sun/Hol 7:30-21:00",
+    "priceBand": "¥",
+    "description": "A two-floor Doutor on Senkawa-dori, two minutes from Nerima Station, with free Wi-Fi and outlets at some seats.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1011138",
+      "https://tabelog.com/tokyo/A1321/A132102/13086933/dtlrvwlst/",
+      "https://tabelog.com/keywords/wifi/tokyo/A1321/A132102/kwdLst/cafe/",
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00009060&radius=5"
+    ]
+  },
+  {
+    "name": "Freshness Burger Nerima",
+    "nameJa": "フレッシュネスバーガー 練馬店",
+    "areaSlug": "nerima",
+    "ward": "Nerima",
+    "nearestStation": "Nerima",
+    "walkMinutes": 4,
+    "address": "1-6-6 Nerima, Casa Porta 1F, Nerima-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "some",
+    "laptopFriendly": true,
+    "businessHours": "Daily 8:00-22:00",
+    "priceBand": "¥",
+    "description": "A Freshness Burger four minutes from the west exit of Nerima Station, with free Wi-Fi, power outlets and sofa seats.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://search.freshnessburger.co.jp/fb/spot/detail?code=0000000001",
+      "https://tabelog.com/en/tokyo/A1321/A132102/13121685/",
+      "https://tabelog.com/tokyo/A1321/A132102/13121685/dtlrvwlst/?type=0"
+    ]
+  },
+  {
+    "name": "Tully's Coffee Ekoda",
+    "nameJa": "タリーズコーヒー 江古田店",
+    "areaSlug": "nerima",
+    "ward": "Nerima",
+    "nearestStation": "Ekoda",
+    "walkMinutes": 2,
+    "address": "1-78-3 Asahigaoka, Nerima-ku, Tokyo",
+    "hasWifi": true,
+    "wifiType": "free",
+    "hasPower": true,
+    "powerDensity": "counter",
+    "laptopFriendly": true,
+    "businessHours": "Weekdays 7:30-21:30, Sat/Sun/Hol 8:00-21:00",
+    "priceBand": "¥",
+    "description": "A Tully's two minutes from Ekoda Station with free Wi-Fi and outlets at the counter seats.",
+    "confidence": "medium",
+    "lastChecked": "2027-01-02",
+    "sources": [
+      "https://shop.tullys.co.jp/detail/1000694",
+      "https://tabelog.com/keywords/%E9%9B%BB%E6%BA%90/tokyo/A1321/A132101/kwdLst/cafe/",
+      "https://tabelog.com/en/tokyo/A1321/A132101/13147273/",
+      "https://www.ekiten.jp/g0110/st1248/?f%5B%5D=7"
     ]
   }
 ]

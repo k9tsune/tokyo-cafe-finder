@@ -549,5 +549,363 @@
       ],
       "checked": "2026-11-01"
     }
+  },
+  "medicafe-ochanomizu": {
+    "access": {
+      "en": "About 4 minutes on foot from the Ochanomizu-bashi Exit of JR Ochanomizu Station. The cafe is at the crossing of Hongo-dori and Soccer-dori, on the ground floor (1F) of the Ochanomizu Igaku Kaikan building. It is also about 4 minutes from Ochanomizu Station on the Marunouchi Line.",
+      "ja": "JR御茶ノ水駅の御茶ノ水橋口から徒歩約4分。本郷通りとサッカー通りの交差点にある、お茶の水医学会館の1階です。東京メトロ丸ノ内線の御茶ノ水駅からも徒歩約4分です。",
+      "sources": [
+        {
+          "name": "Workship MAGAZINE (updated 2026-06-24)",
+          "url": "https://goworkship.com/magazine/ochanomizu-cafe-dengen-wifi/"
+        },
+        {
+          "name": "Tabelog",
+          "url": "https://tabelog.com/en/tokyo/A1310/A131002/13194145/"
+        }
+      ],
+      "checked": "2027-01-02"
+    }
+  },
+  "cafe-and-bar-totoru": {
+    "access": {
+      "en": "Leave Myogadani Station (Marunouchi Line) by Exit 1 and walk toward Ochanomizu University. Cross Kasuga-dori at the Otsuka 1-chome crossing, and you will see the cafe. It is about 4 minutes on foot, on the ground floor (1F) of the Kubomachi CK Building.",
+      "ja": "東京メトロ丸ノ内線・茗荷谷駅の1番出口を出て、お茶の水女子大学の方へ進みます。大塚一丁目の交差点で春日通りを渡ると、お店が見えてきます。駅から徒歩約4分、窪町CKビルの1階です。",
+      "sources": [
+        {
+          "name": "cafe&bar totoru official site (access)",
+          "url": "https://totoru.jp/about"
+        }
+      ],
+      "checked": "2027-01-02"
+    }
+  },
+  "jikabaisen-coffee-an": {
+    "access": {
+      "en": "About 1 minute (51 m) from Kasuga Station on the Toei Mita Line; Exit A6 is the closest. From Korakuen Station (Tokyo Metro), it is about 4 minutes on foot from Exit 8. The cafe is on the ground floor (1F) of the Maison Verite building.",
+      "ja": "都営三田線・春日駅のA6出口が最寄りで、駅から徒歩約1分（約51m）。東京メトロ後楽園駅からは、8番出口から徒歩約4分です。メゾンベリテの1階にあります。",
+      "sources": [
+        {
+          "name": "Tabelog",
+          "url": "https://tabelog.com/en/tokyo/A1310/A131004/13058418/"
+        },
+        {
+          "name": "Retty",
+          "url": "https://retty.me/restaurant/100000015001/"
+        }
+      ],
+      "checked": "2027-01-02"
+    }
+  },
+  "maruju-coppe-kan": {
+    "access": {
+      "en": "About 30 seconds on foot from the west exit of Nerima Station (Seibu Ikebukuro Line). The bakery is on the 1st floor, and the eat-in cafe is on the 2nd floor.",
+      "ja": "西武池袋線・練馬駅の西口から徒歩約30秒。1階がパン売り場、2階がイートインのカフェスペースです。",
+      "sources": [
+        {
+          "name": "Tabelog",
+          "url": "https://tabelog.com/en/tokyo/A1321/A132102/13321260/"
+        },
+        {
+          "name": "Tabelog reviews (floors)",
+          "url": "https://tabelog.com/en/tokyo/A1321/A132102/13321260/dtlrvwlst/"
+        }
+      ],
+      "checked": "2027-01-02"
+    }
+  },
+  "must-have-coffee": {
+    "access": {
+      "en": "About 4 minutes on foot from the South Exit of Ekoda Station (Seibu Ikebukuro Line). The cafe is on the 1st floor of the Aoki Building.",
+      "ja": "西武池袋線・江古田駅の南口から徒歩約4分。青木ビルの1階にあります。",
+      "sources": [
+        {
+          "name": "Tokyo Art Beat",
+          "url": "https://www.tokyoartbeat.com/en/venues/-/must-have-coffee"
+        },
+        {
+          "name": "Tabelog",
+          "url": "https://tabelog.com/en/tokyo/A1321/A132101/13269720/"
+        }
+      ],
+      "checked": "2027-01-02"
+    }
+  },
+  "join-cafe": {
+    "access": {
+      "en": "About 10 minutes on foot from the South Exit of JR Kinshicho Station (or Exit 1 of the Hanzomon Line). Walk through the station square, cross at the traffic light in front of Marui Kinshicho, and turn right. Turn left just before the next light. Go under the Shuto Expressway No. 7 (Komatsugawa Line) and turn right at the first light, Mori 1-chome. Go straight through the next light, Kotobashi 5-chome, and the cafe is on your right. It is also about 10 minutes from Sumiyoshi Station (Exit B2) and Kikukawa Station (Exit A3).",
+      "ja": "JR錦糸町駅南口（半蔵門線は1番出口）から徒歩約10分。駅前広場を抜け、丸井錦糸町店前の信号を渡って右へ進み、次の信号の手前で左に曲がります。首都高速7号小松川線の高架下をくぐり、最初の信号［毛利一丁目］を右折。次の信号［江東橋五丁目］を過ぎると右側にあります。住吉駅B2出口、菊川駅A3出口からも、それぞれ徒歩10分ほどです。",
+      "sources": [
+        {
+          "name": "JOIN Cafe official (access)",
+          "url": "https://joincafe.jp/access/index.html"
+        }
+      ],
+      "checked": "2027-01-02"
+    },
+    "menu": {
+      "items": [
+        {
+          "en": "Blend coffee (M)",
+          "ja": "ブレンドコーヒー（M）",
+          "price": "¥500"
+        },
+        {
+          "en": "Café latte (M)",
+          "ja": "カフェラテ（M）",
+          "price": "¥600"
+        },
+        {
+          "en": "Cocoa (M)",
+          "ja": "ココア（M）",
+          "price": "¥600"
+        },
+        {
+          "en": "Black tea (M)",
+          "ja": "紅茶（M）",
+          "price": "¥500"
+        },
+        {
+          "en": "Croissant sandwich, ham and cheese",
+          "ja": "クロワッサンサンド・ハムチーズ",
+          "price": "¥500"
+        },
+        {
+          "en": "Curry rice",
+          "ja": "カレーライス",
+          "price": "¥900"
+        },
+        {
+          "en": "Drink bar",
+          "ja": "ドリンクバー",
+          "price": "¥1,400"
+        },
+        {
+          "en": "Cafe Work Pass (1 day)",
+          "ja": "カフェワークパス（当日）",
+          "price": "¥2,000"
+        }
+      ],
+      "sourceName": "JOIN Cafe official menu (prices include tax)",
+      "sourceUrl": "https://joincafe.jp/menu/index.html",
+      "checked": "2027-01-02",
+      "note": "Prices can change — check in store for the latest."
+    }
+  },
+  "genba-kissaten": {
+    "access": {
+      "en": "About 5 minutes on foot from Exit A1 of Oshiage Station, or about 8 minutes from Exit B3. The shop says the small lanes of Oshiage 1-chome can be hard to follow, so keep a map app open for the last part.",
+      "ja": "押上駅A1出口から徒歩約5分、B3出口からは約8分です。押上一丁目は細い道が多く少し分かりにくいとお店も案内しているので、最後は地図アプリを見ながら向かうと安心です。",
+      "sources": [
+        {
+          "name": "Genba Kissaten official (access)",
+          "url": "https://genbacafe.tokyo/access/"
+        }
+      ],
+      "checked": "2027-01-02"
+    },
+    "menu": {
+      "items": [
+        {
+          "en": "Drip coffee",
+          "ja": "珈琲",
+          "price": "¥649"
+        },
+        {
+          "en": "Latte",
+          "ja": "カフェラテ",
+          "price": "¥759"
+        },
+        {
+          "en": "Matcha latte",
+          "ja": "抹茶ラテ",
+          "price": "¥759"
+        },
+        {
+          "en": "Black tea",
+          "ja": "紅茶",
+          "price": "¥594"
+        },
+        {
+          "en": "Genba curry, chicken (spicy)",
+          "ja": "現場カレー チキン（辛口）",
+          "price": "¥1,210"
+        },
+        {
+          "en": "Genba curry, beef (medium hot)",
+          "ja": "現場カレー ビーフ（中辛）",
+          "price": "¥1,210"
+        },
+        {
+          "en": "Genba rice ball (salt) with hojicha tea",
+          "ja": "現場おにぎり（塩） ほうじ茶付",
+          "price": "¥726"
+        }
+      ],
+      "sourceName": "Genba Kissaten official menu (prices include tax)",
+      "sourceUrl": "https://genbacafe.tokyo/menu/",
+      "checked": "2027-01-02",
+      "note": "Prices can change — check in store for the latest."
+    }
+  },
+  "rcafe192": {
+    "access": {
+      "en": "About 6 minutes on foot from the West Exit of JR Ryogoku Station, or about 3 minutes from Exit A1 of Ryogoku Station on the Toei Oedo Line. The cafe is inside AHBASE, in the low-rise wing of the NTT Docomo Sumida Building (1-9-2 Yokoami).",
+      "ja": "JR両国駅西口から徒歩約6分、都営大江戸線両国駅A1出口からは約3分です。横網1-9-2、NTTドコモ墨田ビル低層棟の「AHBASE」の中にあります。",
+      "sources": [
+        {
+          "name": "Tabelog",
+          "url": "https://ssl.tabelog.com/en/tokyo/A1312/A131201/13226276/dtlratings"
+        },
+        {
+          "name": "yield-marketing (2026-06)",
+          "url": "https://office.yield-marketing.co.jp/coworking/recommended-ryogoku-workcafe/"
+        }
+      ],
+      "checked": "2027-01-02"
+    }
+  },
+  "safn": {
+    "access": {
+      "en": "On the 1st floor of KAIKA Tokyo by THE SHARE HOTELS (2-16-5 Honjo). About 9 minutes on foot from Honjo-Azumabashi Station, about 8 minutes from Asakusa Station (Toei Asakusa Line), and about 9 minutes from Kuramae Station (Toei Oedo Line). There is no parking for cars or bicycles.",
+      "ja": "本所2-16-5、KAIKA東京 by THE SHARE HOTELSの1階です。本所吾妻橋駅から徒歩約9分、都営浅草線・浅草駅から約8分、都営大江戸線・蔵前駅から約9分。車・自転車の駐車場はありません。",
+      "sources": [
+        {
+          "name": "safn° official",
+          "url": "https://safn.jp/"
+        }
+      ],
+      "checked": "2027-01-02"
+    }
+  },
+  "cafe-suu": {
+    "access": {
+      "en": "About 2-3 minutes on foot from Exit A1 of Oshiage Station. The cafe is at 1-29-1 Oshiage, the same address as the stay SUU guesthouse.",
+      "ja": "押上駅A1出口から徒歩2〜3分。押上1-29-1にあり、宿泊施設「stay SUU」と同じ住所です。",
+      "sources": [
+        {
+          "name": "yield-marketing (2025-03)",
+          "url": "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/"
+        },
+        {
+          "name": "Tabelog",
+          "url": "https://tabelog.com/tokyo/A1312/A131203/13294408/dtlrvwlst/B496418442/?followee_only=false"
+        },
+        {
+          "name": "LIVE JAPAN (stay SUU)",
+          "url": "https://livejapan.com/en/spot/lj0069959"
+        }
+      ],
+      "checked": "2027-01-02"
+    }
+  },
+  "cafe-le-monde-kinshicho": {
+    "access": {
+      "en": "Right by the South Exit of JR Kinshicho Station, in the basement (B1F) of the Yamamoto Building at 3-14-10 Kotobashi.",
+      "ja": "JR錦糸町駅南口を出てすぐ、江東橋3-14-10 山本ビルの地下1階です。",
+      "sources": [
+        {
+          "name": "Tabelog",
+          "url": "https://tabelog.com/en/tokyo/A1312/A131201/13088920/"
+        },
+        {
+          "name": "yield-marketing (2025-03)",
+          "url": "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/"
+        },
+        {
+          "name": "Retty",
+          "url": "https://retty.me/area/PRE13/ARE17/SUB1701/100000070611/reports/"
+        }
+      ],
+      "checked": "2027-01-02"
+    }
+  },
+  "moxy-bar-and-lounge-kinshicho": {
+    "access": {
+      "en": "About 5 minutes on foot from the South Exit of JR Kinshicho Station. The bar and lounge is on the 1st floor of Moxy Tokyo Kinshicho (3-4-2 Kotobashi), and the bar also works as the hotel's front desk.",
+      "ja": "JR錦糸町駅南口から徒歩約5分。モクシー東京錦糸町（江東橋3-4-2）の1階にあり、バーがホテルのフロントも兼ねています。",
+      "sources": [
+        {
+          "name": "Workship MAGAZINE",
+          "url": "https://goworkship.com/magazine/kinshicho-cafe-wifi-dengen/"
+        },
+        {
+          "name": "Marriott official",
+          "url": "https://www.marriott.com/ja/hotels/tyoox-moxy-tokyo-kinshicho/overview/"
+        }
+      ],
+      "checked": "2027-01-02"
+    }
+  },
+  "benkyo-cafe-ryogoku-studio": {
+    "access": {
+      "en": "About 30 seconds from the East Exit of JR Ryogoku Station (about 5 minutes from Exit A4 of the Toei Oedo Line). From the East Exit, go into Yokozuna Yokocho, the lane just to your right, and walk straight. The studio is on the 3rd floor of the building with a Lawson, on your right. The entrance is a pink door.",
+      "ja": "JR両国駅東口から徒歩約30秒（都営大江戸線A4出口からは約5分）。東口を出て右手前方の「横綱横丁」に入り、まっすぐ進みます。右手に見えるローソンが入ったビルの3階で、ピンク色の扉が入口です。",
+      "sources": [
+        {
+          "name": "Benkyo Cafe official (Ryogoku Studio)",
+          "url": "https://www.benkyo-cafe.net/studio/ryogoku/"
+        }
+      ],
+      "checked": "2027-01-02"
+    },
+    "menu": {
+      "title": "Pricing",
+      "titleJa": "料金",
+      "items": [
+        {
+          "en": "Visitor ticket, 1 hour",
+          "ja": "ビジター 1時間チケット",
+          "price": "¥880"
+        },
+        {
+          "en": "Visitor ticket, 1 day",
+          "ja": "ビジター 1日チケット",
+          "price": "¥3,300"
+        },
+        {
+          "en": "1-week intensive pass",
+          "ja": "1週間集中パス",
+          "price": "¥12,100"
+        },
+        {
+          "en": "Joining fee (members)",
+          "ja": "入会金",
+          "price": "¥11,000"
+        },
+        {
+          "en": "Full-time plan (monthly)",
+          "ja": "フルタイム（月額）",
+          "price": "¥19,800"
+        },
+        {
+          "en": "Regular plan (monthly)",
+          "ja": "レギュラー（月額）",
+          "price": "¥13,200"
+        },
+        {
+          "en": "Night plan (monthly)",
+          "ja": "ナイト（月額）",
+          "price": "¥8,800"
+        }
+      ],
+      "sourceName": "Benkyo Cafe Ryogoku Studio official (prices include tax)",
+      "sourceUrl": "https://www.benkyo-cafe.net/studio/ryogoku/",
+      "checked": "2027-01-02",
+      "note": "Prices can change — check the official page for the latest."
+    }
+  },
+  "enrich": {
+    "access": {
+      "en": "About 1 minute on foot from Exit B1 of Oshiage Station. The cafe is on the 1st floor of the Mitani Building at 4-15-9 Narihira.",
+      "ja": "押上駅B1出口から徒歩約1分。業平4-15-9にある三谷ビルの1階です。",
+      "sources": [
+        {
+          "name": "ENRICH official (access)",
+          "url": "https://enrich-tokyo.com/pages/access"
+        }
+      ],
+      "checked": "2027-01-02"
+    }
   }
 }

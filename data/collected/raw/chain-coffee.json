@@ -363,7 +363,7 @@
     "areaSlug": "sumida",
     "ward": "Sumida",
     "nearestStation": "Kinshicho",
-    "walkMinutes": null,
+    "walkMinutes": 1,
     "address": "3-4-9 Kinshi, Kinshi Tsumura 3 Building, Sumida-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
@@ -373,10 +373,13 @@
     "businessHours": "Weekdays 6:45-21:00, Sat 7:00-20:00, Sun/Hol 8:00-20:00",
     "priceBand": "¥",
     "description": "A Doutor near Kinshi Park in Kinshicho with free Wi-Fi and power outlets.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://search-maps.com/charge_wifi/stores/16eea719b6f/"
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1011959",
+      "https://search-maps.com/charge_wifi/stores/16eea719b6f/",
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00001824&radius=5",
+      "https://delicious-experience.info/kinshicho-powercafe/"
     ]
   },
   {
@@ -385,20 +388,22 @@
     "areaSlug": "sumida",
     "ward": "Sumida",
     "nearestStation": "Kinshicho",
-    "walkMinutes": 1,
+    "walkMinutes": 3,
     "address": "2-2-1 Kinshi, Arcakit Kinshicho 1F, Sumida-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
-    "powerDensity": "some",
+    "powerDensity": "counter",
     "laptopFriendly": true,
     "businessHours": "Daily 7:00-23:00",
     "priceBand": "¥",
-    "description": "A cafe in the Arcakit mall by Kinshicho Station with free Wi-Fi and outlets, open late.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "description": "An Excelsior Caffe in the Arcakit mall, three minutes from Kinshicho Station, with free Wi-Fi, many outlets at the counter seats and hours until 23:00.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://search-maps.com/charge_wifi/stores/16eea71b3f8/"
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=5000069",
+      "https://search-maps.com/charge_wifi/stores/16eea71b3f8/",
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00001824&radius=5"
     ]
   },
   {
@@ -628,19 +633,20 @@
     "areaSlug": "bunkyo",
     "ward": "Bunkyo",
     "nearestStation": "Hongo-sanchome",
-    "walkMinutes": null,
+    "walkMinutes": 1,
     "address": "2-40-18 Hongo, Bunkyo-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "",
+    "businessHours": "Weekdays 6:45-20:30, Sat 7:00-20:30, Sun/Hol 7:00-20:00",
     "priceBand": "¥",
-    "description": "A Doutor near Hongo-sanchome Station with free Wi-Fi and power outlets.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "description": "A Doutor Coffee Shop one minute from Hongo-sanchome Station, almost next door to the other Doutor there, with free Wi-Fi, power outlets and a smoking booth.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1011406",
       "https://search-maps.com/charge_wifi/stores/16eea719080/"
     ]
   },
@@ -650,20 +656,22 @@
     "areaSlug": "nerima",
     "ward": "Nerima",
     "nearestStation": "Nerima",
-    "walkMinutes": 2,
-    "address": "1-5-6 Nerima, Crystal Building 1F, Nerima-ku, Tokyo",
+    "walkMinutes": 1,
+    "address": "1-5-6 Nerima, Crystal Bldg 1F, Nerima-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "",
+    "businessHours": "Daily 6:45-21:00",
     "priceBand": "¥",
-    "description": "A Doutor by the west exit of Nerima Station with free Wi-Fi and power outlets.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "description": "A large Doutor one minute from the west exit of Nerima Station, with free Wi-Fi and power outlets.",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://search-maps.com/charge_wifi/stores/16eea719b7b/"
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1011960",
+      "https://search-maps.com/charge_wifi/stores/16eea719b7b/",
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00009060&radius=5"
     ]
   },
   {
@@ -679,13 +687,16 @@
     "hasPower": true,
     "powerDensity": "some",
     "laptopFriendly": true,
-    "businessHours": "",
+    "businessHours": "Weekdays 7:00-21:00, Sat 7:30-21:00, Sun/Hol 8:00-21:00",
     "priceBand": "¥",
     "description": "A Doutor in front of Toshimaen Station with free Wi-Fi and power outlets.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://search-maps.com/charge_wifi/stores/16eea719d91/"
+      "https://shop.doutor.co.jp/doutor/spot/detail?code=1012025",
+      "https://search-maps.com/charge_wifi/stores/16eea719d91/",
+      "https://shop.doutor.co.jp/doutor/station/spot/list?node=00008246&radius=5",
+      "https://search-maps.com/charge_wifi/wifi_near_station/%E8%B1%8A%E5%B3%B6%E5%9C%92/"
     ]
   },
   {

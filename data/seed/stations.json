@@ -157,6 +157,14 @@
     "lng": 139.751864
   },
   {
+    "slug": "kasuga-station",
+    "name": "Kasuga Station",
+    "lineNames": [],
+    "areaSlug": "bunkyo",
+    "lat": 35.709598,
+    "lng": 139.75325
+  },
+  {
     "slug": "kamata-station",
     "name": "Kamata Station",
     "lineNames": [],
@@ -308,14 +316,6 @@
     "lng": 139.758025
   },
   {
-    "slug": "kasuga-station",
-    "name": "Kasuga Station",
-    "lineNames": [],
-    "areaSlug": "bunkyo",
-    "lat": 35.709598,
-    "lng": 139.75325
-  },
-  {
     "slug": "edogawabashi-station",
     "name": "Edogawabashi Station",
     "lineNames": [],
@@ -338,6 +338,14 @@
     "areaSlug": "bunkyo",
     "lat": 35.716989,
     "lng": 139.737184
+  },
+  {
+    "slug": "gokokuji-station",
+    "name": "Gokokuji Station",
+    "lineNames": [],
+    "areaSlug": "bunkyo",
+    "lat": 35.719044,
+    "lng": 139.72754
   },
   {
     "slug": "kanda-station",
@@ -1162,6 +1170,14 @@
     "lng": 139.702589
   },
   {
+    "slug": "shin-itabashi-station",
+    "name": "Shin-Itabashi Station",
+    "lineNames": [],
+    "areaSlug": "itabashi",
+    "lat": 35.748785,
+    "lng": 139.720101
+  },
+  {
     "slug": "kameari-station",
     "name": "Kameari Station",
     "lineNames": [],
@@ -1250,14 +1266,6 @@
     "lng": 139.705
   },
   {
-    "slug": "gokokuji-station",
-    "name": "Gokokuji Station",
-    "lineNames": [],
-    "areaSlug": "bunkyo",
-    "lat": 35.719044,
-    "lng": 139.72754
-  },
-  {
     "slug": "hiroo-station",
     "name": "Hiroo Station",
     "lineNames": [],
@@ -1280,14 +1288,6 @@
     "areaSlug": "shinagawa",
     "lat": 35.6013,
     "lng": 139.7031
-  },
-  {
-    "slug": "shin-itabashi-station",
-    "name": "Shin-Itabashi Station",
-    "lineNames": [],
-    "areaSlug": "itabashi",
-    "lat": 35.748785,
-    "lng": 139.720101
   },
   {
     "slug": "ushigome-kagurazaka-station",

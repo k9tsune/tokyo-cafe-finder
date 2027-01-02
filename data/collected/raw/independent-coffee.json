@@ -513,19 +513,21 @@
     "ward": "Sumida",
     "nearestStation": "Oshiage",
     "walkMinutes": 3,
-    "address": "Oshiage, Sumida-ku, Tokyo",
+    "address": "1-29-1 Oshiage, Sumida-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "counter",
     "laptopFriendly": true,
-    "businessHours": "Mon-Fri 10:00-17:00 and 20:00-23:00, Sat-Sun 10:00-18:00 and 20:00-23:00",
+    "businessHours": "Mon, Tue 9:00-16:00; Wed, Thu 9:00-16:00 and 20:00-23:00; Fri 10:00-16:00 and 20:00-23:00; Sat 9:00-17:00 and 20:00-23:00; Sun 9:00-17:00",
     "priceBand": "¥¥",
     "description": "A hidden ocean-themed cafe with barista-picked coffee, free Wi-Fi and power outlets at the counter seats.",
-    "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "confidence": "high",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/"
+      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/",
+      "https://tabelog.com/tokyo/A1312/A131203/13294408/dtlrvwlst/B496418442/?followee_only=false",
+      "https://tabelog.com/en/tokyo/A1312/A131203/13294408/dtlrvwlst/"
     ]
   },
   {
@@ -534,20 +536,21 @@
     "areaSlug": "sumida",
     "ward": "Sumida",
     "nearestStation": "Honjo-Azumabashi",
-    "walkMinutes": 5,
+    "walkMinutes": 4,
     "address": "Mukojima, Sumida-ku, Tokyo (Tokyo Mizumachi)",
     "hasWifi": true,
     "wifiType": "free",
     "hasPower": true,
     "powerDensity": "counter",
     "laptopFriendly": true,
-    "businessHours": "10:00-23:00 (cafe until 20:00)",
+    "businessHours": "9:00-21:00",
     "priceBand": "¥¥",
     "description": "A self-roasting coffee shop with riverside terrace views, free Wi-Fi and power outlets at the counter.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/"
+      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/",
+      "https://en.www.tokyo-mizumachi.jp/"
     ]
   },
   {
@@ -556,20 +559,22 @@
     "areaSlug": "sumida",
     "ward": "Sumida",
     "nearestStation": "Honjo-Azumabashi",
-    "walkMinutes": 8,
-    "address": "Yokokawa, Sumida-ku, Tokyo (KAIKA Tokyo)",
+    "walkMinutes": 9,
+    "address": "2-16-5 Honjo, KAIKA Tokyo by THE SHARE HOTELS 1F, Sumida-ku, Tokyo",
     "hasWifi": true,
     "wifiType": "free",
-    "hasPower": false,
+    "hasPower": null,
     "powerDensity": "none",
     "laptopFriendly": false,
-    "businessHours": "Mon-Fri 7:00-19:00, Sat-Sun 10:00-19:00",
+    "businessHours": "Weekdays 7:00-19:00, Sat/Sun/Hol 10:00-19:00 (cafe menu from 11:00, last order 18:30)",
     "priceBand": "¥¥",
-    "description": "A specialty coffee and vegan cafe in an art-gallery setting with free Wi-Fi but no power outlets, so it suits a short stay.",
+    "description": "A specialty coffee and vegan cafe in a gallery-like space with free Wi-Fi; sources disagree on outlets, so come with a charged laptop.",
     "confidence": "medium",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/"
+      "https://safn.jp/",
+      "https://office.yield-marketing.co.jp/coworking/recommended-oshiage-workcafe/",
+      "https://tabelog.com/tokyo/A1312/A131203/13272227/dtlrvwlst/B504281199/?type=0"
     ]
   },
   {

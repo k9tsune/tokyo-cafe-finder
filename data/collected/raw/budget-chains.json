@@ -236,9 +236,10 @@
     "priceBand": "¥",
     "description": "A budget Veloce near Itabashi-kuyakusho-mae Station with free Wi-Fi and power outlets for working.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://c-united.co.jp/store/detail/000363/"
+      "https://c-united.co.jp/store/detail/000363/",
+      "https://search-maps.com/charge_wifi/stores/19f86544130/"
     ]
   },
   {
@@ -258,9 +259,13 @@
     "priceBand": "¥",
     "description": "A cheap Cafe de Crie by Korakuen Station with free Wi-Fi and customer power outlets for laptop work.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://c-united.co.jp/store/detail/001410/"
+      "https://c-united.co.jp/store/detail/001410/",
+      "https://tabelog.com/tokyo/A1310/A131003/13169332/dtlrvwlst/B447626433/?type=0"
+    ],
+    "nearbyStations": [
+      "Kasuga"
     ]
   },
   {
@@ -346,9 +351,10 @@
     "priceBand": "¥",
     "description": "A cheap Cafe de Crie inside Marui near Kinshicho Station with free Wi-Fi and power outlets.",
     "confidence": "high",
-    "lastChecked": "2026-08-01",
+    "lastChecked": "2027-01-02",
     "sources": [
-      "https://c-united.co.jp/store/detail/071314/"
+      "https://c-united.co.jp/store/detail/071314/",
+      "https://office.yield-marketing.co.jp/coworking/recommended-kinshicho-workcafe/"
     ]
   },
   {
